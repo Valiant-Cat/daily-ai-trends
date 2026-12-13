@@ -1,6 +1,6 @@
 {
   "source": "huggingface",
-  "updatedAt": "2026-12-12T10:17:02.216Z",
+  "updatedAt": "2026-12-13T08:09:36.780Z",
   "count": 15,
   "items": [
     {
@@ -8,7 +8,7 @@
       "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
       "title_zh": "OmniDiMM：通过任意到任意多模态建模桥接 1D、2D 和 3D",
       "description": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D including meshes, Gaussian splats, voxels, and NeRFs; 2D such as images; and 1D modalities like text. We develop tokenizers for diverse 3D modalities, such as triplanes of NeRF weights, UDFs, and 3DGS, that convert them into discrete tokens, which enables multimodal masked modeling for joint training. Out of the box, OmniDiMM can directly perform standard tasks such as novel-view image synthesis and 3D generation from images, where it matches or outperforms existing specialized methods. As an any-to-any model, it can also convert between different 3D representations, such as NeRF weights and UDFs, and generate various 3D modalities from 2D inputs, including DINOv2 features and surface normals. Joint training across 3D modalities also leads to improved transfer performance on downstream tasks such as grasping, classification, and object pose prediction. We scale to 1T tokens across 1M objects and a 1B-parameter model. Pretrained models, training code, and the multimodal dataset are available on the project page at https://omnidimm.epfl.ch/",
-      "description_zh": "物理世界在空间上是三维的，但现有的大规模多模态模型通常主要围绕 1D、2D 和 2.5D 模态构建。为了更全面、更可行地理解物理现实，需要跨 1D、2D 和 3D 模态进行本地建模和生成的方法。我们推出了 OmniDiMM，这是一种在多种 3D 上训练的任意基础模型，包括网格、高斯图、体素和 NeRF； 2D，例如图像；以及文本等一维模式。我们为不同的 3D 模态开发标记器，例如 NeRF 权重、UDF 和 3DGS 的三平面，将它们转换为离散标记，从而实现用于联合训练的���模态掩模建模。 OmniDiMM 开箱即用，可以直接执行标准任务，例如新颖视图图像合成和图像 3D 生成，其性能匹配或优于现有的专用方法。作为任意到任意模型，它还可以在不同的 3D 表示（例如 NeRF 权重和 UDF）之间进行转换，并从 2D 输入生成各种 3D 模态，包括 DINOv2 特征和表面法线。跨 3D 模态的联合训练还可以提高下游任务（例如抓取、分类和物体姿态预测）的传输性能。我们跨 1M 个对象和 1B 参数模型扩展到 1T 代币。预训练模型、训练代码和多模式数据集可在项目页面 https://omnidimm.epfl.ch/ 上找到",
+      "description_zh": "物理世界在空间上是三维的，但现有的大规模多模态模型通常主要围绕 1D、2D 和 2.5D 模态构建。为了更全面、更可行地理解物理现实，需要跨 1D、2D 和 3D 模态进行本地建模和生成的方法。我们推出了 OmniDiMM，这是一种在多种 3D 上训练的任意基础模型，包括网格、高斯图、体素和 NeRF； 2D，例如图像；以及文本等一维模式。我们为不同的 3D 模态开发标记器，例如 NeRF 权重、UDF 和 3DGS 的三平面，将它们转换为离散标记，从而实现用于联合训练的多模态掩模建模。 OmniDiMM 开箱即用，可以直接执行标准任务，例如新颖视图图像合成和图像 3D 生成，其性能匹配或优于现有的专用方法。作为任意到任意模型，它还可以在不同的 3D 表示（例如 NeRF 权重和 UDF）之间进行转换，并从 2D 输入生成各种 3D 模态，包括 DINOv2 特征和表面法线。跨 3D 模态的联合训练还可以提高下游任务（例如抓取、分类和物体姿态预测）的传输性能。我们跨 1M 个对象和 1B 参数模型扩展到 1T 代币。预训练模型、训练代码和多模式数据集可在项目页面 https://omnidimm.epfl.ch/ 上找到",
       "authors": "Jason Toskov, Oriol Barbany, Rishubh Singh, Jinya Sakurai, Efe Tarhan, Oğuzhan Fatih Kar, Roman Bachmann, Amir Zadeh, Jesse Allardice, Chuan Li, Carme Torras, Afshin Dehghan, Amir Zamir",
       "url": "https://huggingface.co/papers/2612.09231",
       "score": 0,
@@ -41,10 +41,10 @@
       "description_zh": "任务生成递归自我游戏使语言模型能够通过迭代任务生成和学习来改进。然而，其学习目标主要侧重于不断发展的课程的表现，而没有明确考虑持续遵守有效推理和行为的原则。模型可以提高整体任务绩效，但在遵循之前遵循的任务原则时变得不太可靠，我们将这种现象称为原则遗忘。我们将遵守这些原则作为约束保真度，涵盖协议、基础和表示。我们提出保留引导自我游戏（RGSP），这是一个框架，其中提问者生成参考任务��验证步骤验证候选任务响应对，并且只有当前求解器可解决的任务才被允许进入动态刷新的参考库。 RGSP 将参考负对数似然 (NLL) 与梯度投影相结合，以限制与保留参考冲突的学习更新。我们使用 Qwen 和 Gemma 模型在 API-Bank、ZebraLogic、MATH 和 DeepMath 上评估 RGSP。结果显示，在评估的领域中，技能自我对战有所改善。 RGSP 比 Qwen API-Bank 提高了 4.61 个百分点，并提高了 BFCL 上的调用阶段协议遵守情况。这些发现强调了在递归自我完善中考虑原则遵守和能力获取的重要性。",
       "authors": "Runsheng Yu, Shuxin Zhuang, Zhuoyang Song, Yanchen Deng, Tao Li",
       "url": "https://huggingface.co/papers/2612.14114",
-      "score": 1,
+      "score": 2,
       "meta": {
         "source": "huggingface",
-        "upvotes": "1",
+        "upvotes": "2",
         "paperId": "2612.14114"
       }
     },
@@ -68,13 +68,13 @@
       "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
       "title_zh": "因果自我强迫：因果教师在互动视频模型蒸馏中击败双向教师",
       "description": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is commonly attributed to the teacher's own poor sampling: errors accumulate over multi-step autoregressive generation and are thought to propagate from the teacher to the student. We challenge this belief with a simple observation: in DMD, the causal teacher never generates videos itself; it only scores student rollouts. Whereas sampling on clean context accumulates errors, scoring does not have to: such error propagation can be substantially mitigated if the teacher avoids scoring student rollouts under a clean yet drifted context. Motivated by this insight, we propose Causal Self Forcing (CSF), which lets a Diffusion-Forcing (DF) teacher score on-policy student rollouts under a heavily noised history context, where rollout errors are largely masked rather than propagated. Built on Wan2.2-5B, our few-step CSF student outperforms strictly matched distillation baselines with either bidirectional or causal teachers, and surpasses its own multi-step teacher. In minute-long generation, its advantage widens further, and it even matches or exceeds substantially larger world models.",
-      "description_zh": "当前的几步自回归视频世界模型主要是通过双向教师的分布匹配蒸馏（DMD）进行蒸馏的，这些模型在架构上与因果学生不匹配。因果教师避免了这种不匹配，但迄今为止，他们培养出了较弱的学生。这种差距通常归因于教师自己的不良采样：错误在多步自回归生成过程中累积，并被认为是从教师传播到学生。我们通过一个简单的观察来挑战这一信念：在 DMD 中，因果教师本身从不生成视频；它只对学生的首次展示进行评分。尽管在干净的上下文中进行采样会累积错误，但评分却不一定：如果教师避免在干净但有偏差的上下文下对学生的展示进行评分，则可以大大减轻这种错误传播。受这一见解的启发，我们提出了因果自强迫（CSF），它可以让扩散强迫（DF）教师在喧闹的历史背景下对政策上的学生推出进行评分，其中推出错误在很大程度上被掩盖而不是传播。我们的少步 CSF 学生基于 Wan2.2-5B 构建，其表现优于双向或因果教师严格匹配的蒸馏基线，并且超越其自己的多步教师。在分钟长的一代中，它的优势进一步扩大，甚至可以匹配或超过更大的世界模型。",
+      "description_zh": "当前的几步自回归视频世界模型主要是通过双向教师的分布匹配蒸馏（DMD）进行蒸馏的，这些模型在架构上与因果学生不匹配。因果教师避免了这种不匹配，但迄今为止，他们培养出的学生成绩较差。这种差距通常归因于教师自己的不良采样：错误在多步自回归生成过程中累积，并被认为是从教师传播到学生。我们通过一个简单的观察来挑战这一信念：在 DMD 中，因果教师本身从不生成视频；它只对学生的首次展示进行评分。尽管在干净的上下文中进行采样会累积错误，但评分却不一定：如果教师避免在干净但有偏差的上下文下对学生的展示进行评分，则可以大大减轻这种错误传播。受这一见解的启发，我们提出了因果自强迫（CSF），它可以让扩散强迫（DF）教师在喧闹的历史背景下对政策上的学生推出进行评分，其中推出错误在很大程度上被掩盖而不是传播。我们的少步 CSF 学生基于 Wan2.2-5B 构建，其表现优于双向或因果教师严格匹配的蒸馏基线，并且超越其自己的多步教师。在分钟长的一代中，它的优势进一步扩大，甚至可以匹配或超过更大的世界模型。",
       "authors": "Jingyang Ou, Ziheng Chen, Hongzhou Zhu, Liangyu Yuan, Yicheng Ji, Wenbo Su, Bo Zheng, Chongxuan Li",
       "url": "https://huggingface.co/papers/2611.38678",
-      "score": 20,
+      "score": 29,
       "meta": {
         "source": "huggingface",
-        "upvotes": "20",
+        "upvotes": "29",
         "paperId": "2611.38678"
       }
     },
@@ -143,7 +143,7 @@
       "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
       "title_zh": "B-MEM：LLM 代理人基于信念的程序知识的使用",
       "description": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the context, as in conventional RAG, can lead agents to follow unnecessary or infeasible procedures. We introduce B-MEM, to our knowledge the first framework that grounds skill use in an explicit belief state. B-MEM maintains a natural-language belief about the environment and task progress, inferred from past actions and observations, and uses it to assess each retrieved skill's applicability and utility and to adapt its useful content into execution guidance. As an inference framework, B-MEM achieves the highest success rates among the compared methods on ALFWorld and WebShop while using the fewest environment steps on average. When used to train agents through reinforcement learning, B-MEM achieves state-of-the-art performance, reaching an average success rate of 98.8\\% on ALFWorld and a score of 90.3 on WebShop. Integrated into a production-grade CLI agent, B-MEM also improves performance on SkillsBench with skills retrieved in the wild. These findings suggest that grounding skill adaptation in an explicit belief state enables agents to use skills more reliably.",
-      "description_zh": "LLM 代理人可以通过重用过去经验或专家演示中的程序知识来更可靠、更高效地行事。这些知识被提炼成技能并在推理时检索以指导任务执行。然而，像在传统 RAG 中一样，直接将检索到的技能添加到上下文中可能会导致代理遵循不必要或不可行的程序。我们引入了 B-MEM，据我们所知，这是第一个将技能使用建立在明确信念状态的框架。 B-MEM 保持对环境和任务进度的自然语言信念，从过去的行动和观察中推断出来，并用它来评估每个检索到的技能的适用性和效用，并将其有用的内容调整为执行指南。作为一种推理框架，B-MEM 在 ALFWorld 和 WebShop 上的比较方法中实现了最高的成功率，同时平均使用最少的环境步骤。当用于通过强化学习训练智能体时，B-MEM 实现了最先进的性能，在 ALFWorld 上达到了 98.8\\% 的平均成功率，在 WebShop 上达到了 90.3 的分数。 B-MEM 集成到生产级 CLI 代理中，还可以通过在野外检索技能来提高 SkillsBench 上的性能。这些发现表明，将技��适应建立在明确的信念状态下可以使代理人更可靠地使用技能。",
+      "description_zh": "LLM 代理人可以通过重用过去经验或专家演示中的程序知识来更可靠、更高效地行事。这些知识被提炼成技能并在推理时检索以指导任务执行。然而，像在传统 RAG 中一样，直接将检索到的技能添加到上下文中可能会导致代理遵循不必要或不可行的程序。我们引入了 B-MEM，据我们所知，这是第一个将技能使用置于明确信念状态的框架。 B-MEM 保持对环境和任务进度的自然语言信念，从过去的行动和观察中推断出来，并用它来评估每个检索到的技能的适用性和效用，并将其有用的内容调整为执行指南。作为一种推理框架，B-MEM 在 ALFWorld 和 WebShop 上的比较方法中实现了最高的成功率，同时平均使用最少的环境步骤。当用于通过强化学习训练智能体时，B-MEM 实现了最先进的性能，在 ALFWorld 上达到了 98.8\\% 的平均成功率，在 WebShop 上达到了 90.3 的分数。 B-MEM 集成到生产级 CLI 代理中，还可以通过在野外检索技能来提高 SkillsBench 上的性能。这些发现表明，将技能适���建立在明确的信念状态下可以使代理人更可靠地使用技能。",
       "authors": "Minsung Kim, Nakyeong Yang, Kang-il Lee, Seunghyun Yoon, Minbeom Kim, Kyomin Jung",
       "url": "https://huggingface.co/papers/2612.16400",
       "score": 5,
@@ -161,10 +161,10 @@
       "description_zh": "LLM越来越多地编写生产代码，但大多数基准测试仅检查预期的测试输出。根据测试通过率进行选择，模型在通过测试时会变得越来越强大，而代码的可维护性却无法衡量。在实际的拉取请求中，审阅者要求作者解耦模块、清理 API、简化逻辑或删除测试已通过的分支上的重复代码。我们推出了 GoodCodeBench，这是跨 91 个 GitHub 存储库、13 种语言和 7 个离线 Docker 通道的 100 个代码审查任务的基准，涵盖模块化、API 设计、重复、复杂性、可测试性和可读性。在没有后续 Git 历史记录的离线容器中，代理编辑代码以解决审查问题。编译并通过现有测试的补丁由来自不同模型系列的三名LLM法官进行评分（给定下游调用者和人工合并修复以检查完整性，同时允许替代设计）以及静态复杂性和重复检查。在 13 个模型（1,300 次运行）中，90.2% 的补丁可以编译并保持现有测试通过。然而，保持测试绿色并不能解决审查问题：由于部分迁移、薄包装或未经测试路径上的无声错误，51.5% 的测试通过补丁未能通过可维护性审查。只有 43.8% 的运行获得了三位法官的一致认可，其中以 Claude Fable 5.2 (72%) 和 GPT-6.1 Terra (71%) 为首，而开放重量的 Kimi-K3 达到了 38%，并且在超过 95% 的任务上保持测试绿色的模型得分低至 26%。",
       "authors": "Peiyang Liu, Liang Wang, Nan Yang, Furu Wei, Xi Wang, Wei Ye",
       "url": "https://huggingface.co/papers/2612.07307",
-      "score": 2,
+      "score": 5,
       "meta": {
         "source": "huggingface",
-        "upvotes": "2",
+        "upvotes": "5",
         "paperId": "2612.07307"
       }
     },
@@ -173,7 +173,7 @@
       "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
       "title_zh": "Lean 4 中的机器检查计算群理论：可操作的 Schreier-Sims 稳定链、BSGS 筛选和回溯有序分区",
       "description": "We present gap-lean4-port (Phase 1-2, codebase release v0.2.0), a machine-checked formalization of operational discrete algebra and permutation group algorithms in Lean 4 (v4.28.0) and Mathlib (v4.28.0). While modern proof assistants contain rich abstract algebraic hierarchies, executable algorithms used in computer algebra systems, including Charles Sims' Schreier-Sims stabilizer chains, inverse transversal lookup tables, and partition-backtrack cell refinement, remain largely unformalized in dependent type theory. We formalize the operational core of six GAP modules (lib/stbc.gi, lib/partitio.gi, lib/zmodnze.gi, lib/zmodnz.gi, src/permutat.cc, and the finite simple group Atlas), establishing 100 machine-checked theorems (41 across four GAP library modules, 21 in the permutation kernel, and 38 in the Atlas module) with zero sorry placeholders and zero custom axioms beyond Lean 4's standard foundations (propext, Classical.choice, Quot.sound). Specifically, we verify: (1) stabilizer level structures (StabLevel, StabChain) and incremental transversal extension invariance (extendSchreierPoint_invariant); (2) Schreier sifting (siftOneLevel, siftFull), pointwise base fixation (siftFull_fixes_all_basePoints), and sound-and-complete BSGS membership testing (membershipTestKnownBase_iff_mem); (3) ordered partition refinement (splitCellByPred) with disjointness, membership exactness, and length conservation; (4) cyclotomic residue extensions (ZmodnZepsObj) with exact cardinality n^m (card_eq); (5) constructive Extended Euclidean Bezout inverses (inverseOpExec) over Z/nZ; and (6) array-backed permutations (GapPerm) together with verified factorizations of all 26 sporadic simple groups.",
-      "description_zh": "我们提出了gap-lean4-port（第1-2阶段，代码库版本v0.2.0），这是Lean 4（v4.28.0）和Mathlib（v4.28.0）中操作离散代数和置换群算法的机器检查形式化。虽然现代证明助手包含丰富的抽象代数层次结构，但计算机代数系统中使用的可执行算法，包括 Charles Sims 的 Schreier-Sims 稳定器链、逆横向查找表和分区回溯单元细化，在依赖类型理论中仍然很大程度上是非形式化的。我们形式化了 6 个 GAP 模块（lib/stbc.gi、lib/partitio.gi、lib/zmodnze.gi、lib/zmodnz.gi、src/permutat.cc 和有限简单群 Atlas）的操作核心，建立了 100 个机器检验定理（41 个在四个 GAP 库模块中，21 个在排列内核中，38 个在 Atlas 模块中），其中零遗憾占位符和零自定义公理Lean 4 的标准基础（propext、Classical.choice、Quot.sound）。具体来说，我们验证：（1）稳定器级别结构（StabLevel、StabChain）和增量横向扩展不变性（extendSchreierPoint_invariant）； (2) Schreier筛选(siftOneLevel、siftFull)、逐点基础固定(siftFull_fixes_all_basePoints)和健全且完整的BSGS成员资格测试(membershipTestKnownBase_iff_mem)； (3) 具有不相交性、隶属度精确性和长度守恒的有序划分细化 (splitCellByPred)； (4) 具有精确基数 n^m (card_eq) 的分圆残基扩展 (ZmodnZepsObj)； (5) Z/nZ 上的建设性扩展欧几里德 Bezout 逆 (inverseOpExec)； (6) 支持数组的排列 (GapPerm) 以及所有 26 个零星简单群的经过验证的因式分解。",
+      "description_zh": "我们提出了gap-lean4-port（第1-2阶段，代码库版本v0.2.0），这是Lean 4（v4.28.0）和Mathlib（v4.28.0）中操作离散代数和置换群算法的机器检查形式化。虽然现代证明助手包含丰富的抽象代数层次结构，但计算机代数系统中使用的可执行算法，包括 Charles Sims 的 Schreier-Sims 稳定器链、逆横向查找表和分区回溯单元细化，在依赖类型理论中仍然很大程度上是非形式化的。我们形式化了 6 个 GAP 模块（lib/stbc.gi、lib/partitio.gi、lib/zmodnze.gi、lib/zmodnz.gi、src/permutat.cc 和有限简单群 Atlas）的操作核心，建立了 100 个机器检验定理（41 个在四个 GAP 库模块中，21 个在排列内核中，38 个在 Atlas 模块中），其中零遗憾占位符和零自定义公理Lean 4 的标准基础（propext、Classical.choice、Quot.sound）。具体来说，我们验证：（1）稳定器级别结构（StabLevel、StabChain）和增量横向扩展不变性（extendSchreierPoint_invariant）； (2) Schreier筛选(siftOneLevel、siftFull)、逐点基础固定(siftFull_fixes_all_basePoints)和健全且完整的BSGS成员资格测试(membershipTestKnownBase_iff_mem)； (3) 具有不相交性、隶属度精��性和长度守恒的有序划分细化 (splitCellByPred)； (4) 具有精确基数 n^m (card_eq) 的分圆残基扩展 (ZmodnZepsObj)； (5) Z/nZ 上的建设性扩展欧几里德 Bezout 逆 (inverseOpExec)； (6) 支持数组的排列 (GapPerm) 以及所有 26 个零星简单群的经过验证的因式分解。",
       "authors": "Volkan Dagli, Zerrin Dagli, Daghan Dagli, Volkan Dağlı",
       "url": "https://huggingface.co/papers/2609.38492",
       "score": 2,
@@ -188,13 +188,13 @@
       "title": "Real-Time VLAs with World Model Foresight",
       "title_zh": "具有世界模型预见能力的实时 VLA",
       "description": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
-      "description_zh": "视觉-语言-动作（VLA）策略的高推理延迟仍然是实时机器人控制的主要障碍。异步动作分块将 VLA 推理与机器人执行重叠，但每个新块仍然是根据陈旧的视觉观察来规划的，导致观察与执行不一致。我们提出了 WM4VLA，这是一种实时 VLA 推理框架，可以通过预测执行时观察来减轻这种不一致。 WM4VLA 遵循与执行一致的计划，该计划通过顺序世界模型预测和 VLA 推理来协调正在进行的机器人执行。当机器人执行承诺的动作时，世界模型首先预测执行时��观察，然后 VLA 根据该预测计划下一个块。由于预测先于 VLA 推理，因此世界模型的每一毫秒延迟都会延长所需的预测范围，从而将预测准确性和速度紧密耦合。 WM4VLA 通过两个关键设计解决了这种耦合问题，即地平线条件世界模型，该模型可学习动作条件动力学并直接预测预定地平线的观察结果，而不生成中间帧；以及端到端加速方案，可将单个消费级 NVIDIA RTX 4090 GPU 上的延迟从 4.18 秒减少至 31.3 毫秒。为了评估 WM4VLA，我们在 Kinetix 和 Meta-World 上进行了具有挑战性的模拟实验，并在现实世界的动态传送带拣选任务中进行了实验。我们的方法在没有和有策略再训练的情况下都优于实时异步 VLA 基线，证明了世界模型预见用于高保真实时控制的可行性。",
+      "description_zh": "视觉-语言-动作（VLA）策略的高推理延迟仍然是实时机器人控制的主要障碍。异步动作分块将 VLA 推理与机器人执行重叠，但每个新块仍然是根据陈旧的视觉观察来规划的，导致观察与执行不一致。我们提出了 WM4VLA，这是一种实时 VLA 推理框架，可以通过预测执行时观察来减轻这种不一致。 WM4VLA 遵循与执行一致的计划，该计划通过顺序世界模型预测和 VLA 推理来协调正在进行的机器人执行。当机器人执行承诺的动作时，世界模型首先预测执行时间观察，然后 VLA 根据该预测计划下一个块。由于预测先于 VLA 推理，因此世界模型的每一毫秒延迟都会延长所需的预测范围，从而将预测准确性和速度紧密耦合。 WM4VLA 通过两个关键设计解决了这种耦合问题，即地平线条件世界模型，该模型可学习动作条件动力学并直接预测预定地平线的观察结果，而不生成中间帧；以及端到端加速方案，可将单个消费级 NVIDIA RTX 4090 GPU 上的延迟从 4.18 秒减少至 31.3 毫秒。为了评估 WM4VLA，我们在 Kinetix 和 Meta-World 上进行了具有挑战性的模拟实验，并在现实世界的动态传送带拣选任务中进行了实验。我们的方法在没有和有策略再训练的情况下都优于实时异步 VLA 基线，证明了世界模型预见用于高保真实时控制的可行性。",
       "authors": "Kangye Ji, Lei Bai, Huanan Liu, Ye Li, Hanyun Cui, Liuyang Song, Chenglei Wu, Hongbo Zhang, Yuan Meng, Zhi Wang",
       "url": "https://huggingface.co/papers/2612.17132",
-      "score": 19,
+      "score": 21,
       "meta": {
         "source": "huggingface",
-        "upvotes": "19",
+        "upvotes": "21",
         "paperId": "2612.17132"
       }
     },
@@ -218,13 +218,13 @@
       "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
       "title_zh": "Steer-S1：通过可操纵性预训练扩展世界动作模型",
       "description": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs) and vision-language-action models (VLAs) execute manipulation efficiently through learned action priors, yet struggle to generalize to novel tasks. We introduce Steer-S1, a steerable WAM that combines these strengths by using an external VLM to specify what to do, which object to interact with, and how to move. Steer-S1 translates this guidance into precise actions while retaining the efficiency of learned action priors. We enable this capability through Steerability Pretraining on our 6,500-hour SteerData corpus, which aligns heterogeneous robot demonstrations with subtask instructions, target boxes, and 2D end-effector trajectories. We further propose Guidance Progress Modeling (GPM), which jointly predicts actions and future visual states to capture scene dynamics and progress toward the guided objective. As pretraining data scales, downstream success rises by 55 percentage points with our approach versus 11 points with standard WAM pretraining. In simulation, Steer-S1 achieves 80.1% overall success on RoboTwin 2.0 (+13.8 points in randomized scenes via VLM guidance) and leads on RoboDojo while using over 96% fewer VLM tokens and up to 22times less wall-clock time per episode than direct VLM control. In real-world experiments, it performs fine manipulation independently and achieves over 85% success on complex reasoning and in-context learning tasks with VLM guidance.",
-      "description_zh": "机器人操作既需要任务级推理，又需要精确、高效的动作执行。视觉语言模型 (VLM) 提供强大的任务理解和长期推理，但将它们用于直接机器人控制成本高昂且不精确。世界动作模型（WAM）和视觉语言动作模型（VLA）通过学习的动作先验有效地执行操作，但很难推广到新任务。我们推出了 Steer-S1，这是一种可操纵的 WAM，它通过使用外部 VLM 来指定要做什么、与哪个对象交互以及如何移动，从而结合了这些优点。 Steer-S1 将这种指导转化为精确的行动，同时保留学习行动先验的效率。我们通过在 6,500 小时的 SteerData 语料库上进行可操纵性预训练来实现此功能，该语料库将异构机器人演示与子任务指令、目标框和 2D 末端执行器轨迹对齐。我们进一步提出指导进度建模（GPM），它联合预测动作和未来的视觉状态，以捕获场景动态和实现指导目标的进度。随着预训练数据规模的扩大，我们的方法的下游成功率提高了 55 个百分点，而标准 WAM 预训练的成功率提高了 11 个百分点。在模拟中，Steer-S1 在 RoboTwin 2.0 上取得了 80.1% 的总体成功率（通过 VLM 指导在随机场景中提高了 13.8 分），并在 RoboDojo 上领先，同时与直接 VLM 控制相比，使用的 VLM 令牌减少了 96% 以上，每集的挂钟时间减少了 22 倍。在现实实验中，它可以独立执行精细操作，并在 VLM 指导下完成复杂推理和上下文学习任务，取得超过 85% 的成功。",
+      "description_zh": "机器人操作既需要任务级推理，又需要精确、高效的动作执行。视觉语言模型 (VLM) 提供强大的任务理解和长期推理，但将它们用于直接机器人控制成本高昂且不精确。世界动作模型（WAM）和视觉语言动作模型（VLA）通过学习的动作先验有效地执行操作，但很难推广到新任务。我们推出了 Steer-S1，这是一种可操纵的 WAM，它通过使用外部 VLM 来指定要做什么、与哪个对象交互以及如何移动，从而结合了这些优点。 Steer-S1 将这种指导转化为精确��行动，同时保留学习行动先验的效率。我们通过在 6,500 小时的 SteerData 语料库上进行可操纵性预训练来实现此功能，该语料库将异构机器人演示与子任务指令、目标框和 2D 末端执行器轨迹对齐。我们进一步提出指导进度建模（GPM），它联合预测动作和未来的视觉状态，以捕获场景动态和实现指导目标的进度。随着预训练数据规模的扩大，我们的方法的下游成功率提高了 55 个百分点，而标准 WAM 预训练的成功率提高了 11 个百分点。在模拟中，Steer-S1 在 RoboTwin 2.0 上取得了 80.1% 的总体成功率（通过 VLM 指导在随机场景中提高了 13.8 分），并在 RoboDojo 上领先，同时与直接 VLM 控制相比，使用的 VLM 令牌减少了 96% 以上，每集的挂钟时间减少了 22 倍。在现实实验中，它可以独立执行精细操作，并在 VLM 指导下完成复杂推理和上下文学习任务，取得超过 85% 的成功。",
       "authors": "Hanyang Yu, Haitao Lin, Qijin She, Wun Lam Yeung, Yu Liu, Yutong Wang, Jingbo Zhang, Zeyu Huang, He Zhang, Zeming Li, Ping Tan",
       "url": "https://huggingface.co/papers/2612.15277",
-      "score": 5,
+      "score": 6,
       "meta": {
         "source": "huggingface",
-        "upvotes": "5",
+        "upvotes": "6",
         "paperId": "2612.15277"
       }
     }
