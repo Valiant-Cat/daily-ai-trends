@@ -1,168 +1,24 @@
 {
   "source": "github",
-  "updatedAt": "2026-12-16T08:58:42.651Z",
-  "count": 11,
+  "updatedAt": "2026-12-17T01:01:14.947Z",
+  "count": 12,
   "items": [
     {
-      "id": "BitterSecurity-Decepticon",
-      "title": "Decepticon",
-      "title_zh": "Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "description_zh": "红队自主黑客代理",
-      "authors": "BitterSecurity",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "score": 16910,
+      "id": "openai-plugins",
+      "title": "plugins",
+      "title_zh": "plugins",
+      "description": "OpenAI Plugins",
+      "description_zh": "OpenAI 插件",
+      "authors": "openai",
+      "url": "https://github.com/openai/plugins",
+      "score": 10094,
       "meta": {
         "source": "github",
-        "stars": "16,910",
-        "language": "Python",
-        "repo": "BitterSecurity/Decepticon",
-        "owner": "BitterSecurity",
-        "repoName": "Decepticon"
-      }
-    },
-    {
-      "id": "heygen-com-hyperframes",
-      "title": "hyperframes",
-      "title_zh": "hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "description_zh": "开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和重新制作任何视频。编写 HTML，渲染 MP4。作者：HeyGen。",
-      "authors": "heygen-com",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "score": 107543,
-      "meta": {
-        "source": "github",
-        "stars": "107,543",
-        "language": "TypeScript",
-        "repo": "heygen-com/hyperframes",
-        "owner": "heygen-com",
-        "repoName": "hyperframes"
-      }
-    },
-    {
-      "id": "NousResearch-hermes-agent",
-      "title": "hermes-agent",
-      "title_zh": "hermes-agent",
-      "description": "The agent that grows with you",
-      "description_zh": "与您共同成长的代理商",
-      "authors": "NousResearch",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 273265,
-      "meta": {
-        "source": "github",
-        "stars": "273,265",
-        "language": "Python",
-        "repo": "NousResearch/hermes-agent",
-        "owner": "NousResearch",
-        "repoName": "hermes-agent"
-      }
-    },
-    {
-      "id": "horizon-rust-horizon",
-      "title": "horizon",
-      "title_zh": "horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "description_zh": "Minecraft 26.3 用 Rust 重写。",
-      "authors": "horizon-rust",
-      "url": "https://github.com/horizon-rust/horizon",
-      "score": 14341,
-      "meta": {
-        "source": "github",
-        "stars": "14,341",
-        "language": "Rust",
-        "repo": "horizon-rust/horizon",
-        "owner": "horizon-rust",
-        "repoName": "horizon"
-      }
-    },
-    {
-      "id": "twobirdsfly-Hentai-Park",
-      "title": "Hentai-Park",
-      "title_zh": "Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "description_zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 |跨平台成人内容客户端，涵盖图片、视频、asmr、小说和游戏资源；统一搜索、排名、阅读、播放、订阅、离线下载和隐私控制",
-      "authors": "twobirdsfly",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "score": 18047,
-      "meta": {
-        "source": "github",
-        "stars": "18,047",
-        "language": "TypeScript",
-        "repo": "twobirdsfly/Hentai-Park",
-        "owner": "twobirdsfly",
-        "repoName": "Hentai-Park"
-      }
-    },
-    {
-      "id": "obra-superpowers",
-      "title": "superpowers",
-      "title_zh": "superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "description_zh": "有效的代理技能框架和软件开发方法。",
-      "authors": "obra",
-      "url": "https://github.com/obra/superpowers",
-      "score": 338829,
-      "meta": {
-        "source": "github",
-        "stars": "338,829",
-        "language": "Shell",
-        "repo": "obra/superpowers",
-        "owner": "obra",
-        "repoName": "superpowers"
-      }
-    },
-    {
-      "id": "mksglu-context-mode",
-      "title": "context-mode",
-      "title_zh": "context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "description_zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。",
-      "authors": "mksglu",
-      "url": "https://github.com/mksglu/context-mode",
-      "score": 41479,
-      "meta": {
-        "source": "github",
-        "stars": "41,479",
+        "stars": "10,094",
         "language": "JavaScript",
-        "repo": "mksglu/context-mode",
-        "owner": "mksglu",
-        "repoName": "context-mode"
-      }
-    },
-    {
-      "id": "shiyu-coder-Kronos",
-      "title": "Kronos",
-      "title_zh": "Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "description_zh": "Kronos：金融市场语言的基础模型",
-      "authors": "shiyu-coder",
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "score": 49597,
-      "meta": {
-        "source": "github",
-        "stars": "49,597",
-        "language": "Python",
-        "repo": "shiyu-coder/Kronos",
-        "owner": "shiyu-coder",
-        "repoName": "Kronos"
-      }
-    },
-    {
-      "id": "mattpocock-skills",
-      "title": "skills",
-      "title_zh": "skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。",
-      "authors": "mattpocock",
-      "url": "https://github.com/mattpocock/skills",
-      "score": 348805,
-      "meta": {
-        "source": "github",
-        "stars": "348,805",
-        "language": "Shell",
-        "repo": "mattpocock/skills",
-        "owner": "mattpocock",
-        "repoName": "skills"
+        "repo": "openai/plugins",
+        "owner": "openai",
+        "repoName": "plugins"
       }
     },
     {
@@ -173,10 +29,10 @@
       "description_zh": "快速、原生的 Microsoft Teams 聊天客户端。",
       "authors": "danieldaeschle",
       "url": "https://github.com/danieldaeschle/rusty-teams",
-      "score": 2127,
+      "score": 2611,
       "meta": {
         "source": "github",
-        "stars": "2,127",
+        "stars": "2,611",
         "language": "Rust",
         "repo": "danieldaeschle/rusty-teams",
         "owner": "danieldaeschle",
@@ -184,21 +40,183 @@
       }
     },
     {
-      "id": "openai-plugins",
-      "title": "plugins",
-      "title_zh": "plugins",
-      "description": "OpenAI Plugins",
-      "description_zh": "OpenAI 插件",
-      "authors": "openai",
-      "url": "https://github.com/openai/plugins",
-      "score": 9410,
+      "id": "heygen-com-hyperframes",
+      "title": "hyperframes",
+      "title_zh": "hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "description_zh": "开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和重新制作任何视频。编写 HTML，渲染 MP4。作者：HeyGen。",
+      "authors": "heygen-com",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "score": 108577,
       "meta": {
         "source": "github",
-        "stars": "9,410",
-        "language": "JavaScript",
-        "repo": "openai/plugins",
-        "owner": "openai",
-        "repoName": "plugins"
+        "stars": "108,577",
+        "language": "TypeScript",
+        "repo": "heygen-com/hyperframes",
+        "owner": "heygen-com",
+        "repoName": "hyperframes"
+      }
+    },
+    {
+      "id": "shanraisshan-claude-code-best-practice",
+      "title": "claude-code-best-practice",
+      "title_zh": "claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "description_zh": "从氛围编码到代理工程 - 实践使克劳德变得完美",
+      "authors": "shanraisshan",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "score": 71307,
+      "meta": {
+        "source": "github",
+        "stars": "71,307",
+        "language": "HTML",
+        "repo": "shanraisshan/claude-code-best-practice",
+        "owner": "shanraisshan",
+        "repoName": "claude-code-best-practice"
+      }
+    },
+    {
+      "id": "mattpocock-skills",
+      "title": "skills",
+      "title_zh": "skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。",
+      "authors": "mattpocock",
+      "url": "https://github.com/mattpocock/skills",
+      "score": 349610,
+      "meta": {
+        "source": "github",
+        "stars": "349,610",
+        "language": "Shell",
+        "repo": "mattpocock/skills",
+        "owner": "mattpocock",
+        "repoName": "skills"
+      }
+    },
+    {
+      "id": "BitterSecurity-Decepticon",
+      "title": "Decepticon",
+      "title_zh": "Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "description_zh": "红队自主黑客代理",
+      "authors": "BitterSecurity",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "score": 17950,
+      "meta": {
+        "source": "github",
+        "stars": "17,950",
+        "language": "Python",
+        "repo": "BitterSecurity/Decepticon",
+        "owner": "BitterSecurity",
+        "repoName": "Decepticon"
+      }
+    },
+    {
+      "id": "Zaneris-passenger",
+      "title": "passenger",
+      "title_zh": "passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "description_zh": "用于 C# 和 .NET 的开源 IDE，使用 Avalonia 构建，适用于 Windows、macOS 和 Linux：Roslyn 支持的编辑器、带热重载功能的调试器、CPU 和内存分析器、适用于 Avalonia 和 WPF 的 XAML 工具以及用于编码代理的 MCP 服务器。",
+      "authors": "Zaneris",
+      "url": "https://github.com/Zaneris/passenger",
+      "score": 1896,
+      "meta": {
+        "source": "github",
+        "stars": "1,896",
+        "language": "C#",
+        "repo": "Zaneris/passenger",
+        "owner": "Zaneris",
+        "repoName": "passenger"
+      }
+    },
+    {
+      "id": "horizon-rust-horizon",
+      "title": "horizon",
+      "title_zh": "horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "description_zh": "Minecraft 26.3 用 Rust 重写。",
+      "authors": "horizon-rust",
+      "url": "https://github.com/horizon-rust/horizon",
+      "score": 14817,
+      "meta": {
+        "source": "github",
+        "stars": "14,817",
+        "language": "Rust",
+        "repo": "horizon-rust/horizon",
+        "owner": "horizon-rust",
+        "repoName": "horizon"
+      }
+    },
+    {
+      "id": "jamwithai-production-agentic-rag-course",
+      "title": "production-agentic-rag-course",
+      "title_zh": "production-agentic-rag-course",
+      "description": "No description available",
+      "description_zh": "无可用描述",
+      "authors": "jamwithai",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "score": 10900,
+      "meta": {
+        "source": "github",
+        "stars": "10,900",
+        "language": "Python",
+        "repo": "jamwithai/production-agentic-rag-course",
+        "owner": "jamwithai",
+        "repoName": "production-agentic-rag-course"
+      }
+    },
+    {
+      "id": "vllm-project-vllm-ascend",
+      "title": "vllm-ascend",
+      "title_zh": "vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "description_zh": "社区维护的华为 Ascend 上的 vLLM 硬件插件",
+      "authors": "vllm-project",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "score": 3365,
+      "meta": {
+        "source": "github",
+        "stars": "3,365",
+        "language": "Python",
+        "repo": "vllm-project/vllm-ascend",
+        "owner": "vllm-project",
+        "repoName": "vllm-ascend"
+      }
+    },
+    {
+      "id": "aquasecurity-trivy",
+      "title": "trivy",
+      "title_zh": "trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "description_zh": "查找容器、Kubernetes、代码存储库、云等中的漏洞、错误配置、秘密、SBOM",
+      "authors": "aquasecurity",
+      "url": "https://github.com/aquasecurity/trivy",
+      "score": 40487,
+      "meta": {
+        "source": "github",
+        "stars": "40,487",
+        "language": "Go",
+        "repo": "aquasecurity/trivy",
+        "owner": "aquasecurity",
+        "repoName": "trivy"
+      }
+    },
+    {
+      "id": "gofiber-fiber",
+      "title": "fiber",
+      "title_zh": "fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "description_zh": "⚡️ 用 Go 编写的受 Express 启发的 Web 框架",
+      "authors": "gofiber",
+      "url": "https://github.com/gofiber/fiber",
+      "score": 40688,
+      "meta": {
+        "source": "github",
+        "stars": "40,688",
+        "language": "Go",
+        "repo": "gofiber/fiber",
+        "owner": "gofiber",
+        "repoName": "fiber"
       }
     }
   ]

@@ -1,8 +1,203 @@
 {
   "source": "huggingface",
-  "updatedAt": "2026-12-16T08:58:47.050Z",
+  "updatedAt": "2026-12-17T01:01:20.012Z",
   "count": 15,
   "items": [
+    {
+      "id": "2612.22634",
+      "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+      "title_zh": "AS1Bench：评估整个​​代理生命周期的系统一决策",
+      "description": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness, but an agent-native benchmark spanning this entire lifecycle is missing. We present AS1Bench, a benchmark organized around the agent lifecycle with a common interface. The benchmark contains 15,696 text items across 8 domains and 80 tasks, with each item typed as categorical selection, binary judgment, or ordinal scoring. The tasks are adapted from established benchmarks, generated from programmatic rules, or extracted from agent trajectories and open-environment rollouts. For dataset quality control, we use two frontier language models to verify items through unanimous agreement, enforcing three-way agreement with reference labels where available. We evaluate 18 open-weight and proprietary decision models, with aggregate accuracy ranging from 44.3% to 76.2% with substantial headroom across both open and proprietary systems. Seventeen of the 18 decision models score lower on agent-native items than on adapted items, with the gap concentrated in long-trajectory completion verification. Multi-step failure localization and execution reflection triggering also remain key bottlenecks. At four matched parameter scales from 2B to 27B, the strongest dedicated decision model exceeds the corresponding direct-output Qwen3.5 judge by 6.0-8.3 percentage points. We release the benchmark, predictions, and scoring code to support evaluation of System-One models for agents.",
+      "description_zh": "代理系统在执行过程中做出大量本地决策，例如技能选择、记忆相关性、评分标准、响应验证和安全检查。 System-One 决策模型的兴起为代理在效率和有效性方面带来了新的机会，但缺少跨越整个生命周期的代理本机基准。我们推出 AS1Bench，这是一个围绕代理生命周期组织的基准测试，具有通用接口。该基准测试包含跨 8 个领域和 80 个任务的 15,696 个文本项，每个项目都以分类选择、二元判断或序数评分的形式键入。这些任务根据已建立的基准进行调整，根据编程规则生成，或者从智能体轨迹和开放环境部署中提取。对于数据集质量控制，我们使用两种前沿语言模型通过一致协议来验证项目，并在可用的情况下与参考标签强制执行三向协议。我们评估了 18 个开放权重和专有决策模型，总体准确度范围为 44.3% 到 76.2%，开放和专有系统都有很大的空间。 18 个决策模型中有 17 个在智能体原生项目上的得分低于在适应项目上的得分，差距集中在长轨迹完成验证上。多步骤故障定位和执行反射触发仍然是关键瓶颈。在2B到27B的四个匹配参数尺度上，最强的专用决策模型超过相应的直接输出Qwen3.5判断6.0-8.3个百分点。我们发布了基准、预测和评分代码，以支持对代理的 System-One 模型进行评估。",
+      "authors": "Zifei Shan, Yao Zhou, Haolin Yan, Dahai Peng, Lifan Zhao, Jizhan Fang, Qian Chen",
+      "url": "https://huggingface.co/papers/2612.22634",
+      "score": 10,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "10",
+        "paperId": "2612.22634"
+      }
+    },
+    {
+      "id": "2612.19799",
+      "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects",
+      "title_zh": "FullDexArt：铰接物体的全身灵巧操作",
+      "description": "Synthesizing human-object interactions with articulated objects is a challenging task due to the need to coordinate whole-body motion with dexterous manipulation of moving object parts. We present FullDexArt, a pipeline for full-body dexterous manipulation of articulated objects in furnished scenes. Our approach combines an analytical grasp search, guided by an articulation-aware affordance field and a learned wrist comfort model, with learned body pose and motion priors and a deformable hand model simulation for realistic forces and contacts during manipulation. On ParaHome, our pipeline almost triples simulation replay success, achieving 87% compared to 30% with the best baseline. Using our pipeline, we generate a synthetic dataset FullDexArt-Synth with 6.8 hours of interactions spanning 2566 objects across 36 categories and show that it is useful as training data on downstream tasks. Finally, we demonstrate that our grasp synthesis can be adapted to real-world robot grasp planning",
+      "description_zh": "由于需要协调全身运动与移动物体部分的灵巧操纵，因此综合人与铰接物体的交互是一项具有挑战性的任务。我们推出了 FullDexArt，这是一个用于在布置好的场景中对铰接对象进行全身灵巧操作的管道。我们的方法结合了分析性抓握搜索，以关节感知的可供性场和学习的手腕舒适度模型为指导，与学习的身体姿势和运动先验以及可变形的手部模型模拟相结合，以在操作过程中实现真实的力和接触。在 ParaHome 上，我们的流程几乎使模拟重放成功率提高了三倍，达到 87%，而最佳基线的成功率为 30%。使用我们的管道，我们生成了一个合成数据集 FullDexArt-Synth，其中包含 36 个类别的 2566 个对象，经过 6.8 小时的交互，并表明它可用作下游任务的训练数据。最后，我们证明我们的抓取综合可以适应现实世界的机器人抓取规划",
+      "authors": "Denys Iliash, Weikun Peng, Qirui Wu, Sicheng He, Unnat Jain, Rao Fu, Manolis Savva, Angel X. Chang",
+      "url": "https://huggingface.co/papers/2612.19799",
+      "score": 1,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "1",
+        "paperId": "2612.19799"
+      }
+    },
+    {
+      "id": "2612.24939",
+      "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+      "title_zh": "RehearseBot：在物理沙箱中进行基于规范的代理操作排练",
+      "description": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible. We introduce RehearseBot, a multi-agent framework that reconstructs observed scenes into physical sandboxes, environments isolated from the real world in which a robot rehearses a program, predicts its outcome, and receives feedback before acting. A shared formal task specification unifies task-relevant modeling, deterministic checks of task conditions and safety constraints during rehearsal, and vision-corroborated progress assessment; fast-slow synchronization updates object poses and asynchronously refines physics to curb drift; and repairs that work become skills for later episodes. We evaluate RehearseBot on eight long-horizon tasks and twelve safety tasks across three simulated benchmarks. On the long-horizon tasks, it achieves 75% task success versus 40% for the strongest baseline, while requiring 27% fewer robot executions per completed subtask than a no-sandbox variant. Formal task specifications improve rehearsal feedback and task success over natural-language specifications in these experiments. On ManiGuard, RehearseBot achieves 68.3% safe success versus 11.7% for the best fine-tuned policy.",
+      "description_zh": "编码代理通过在廉价、可重置的沙箱中测试程序来快速迭代。对于机器人来说，真实场景中的试错可能代价高昂且不可逆转。我们引入了 RehearseBot，这是一个多代理框架，它将观察到的场景重建到物理沙箱中，这是一个与现实世界隔离的环境，机器人在其中排练程序、预测其结果并在行动前接收反馈。共享的正式任务规范统一了任务相关建模、排练期间任务条件和安全约束的确定性检查以及视觉验证的进度评估；快慢同步更新对象姿势并异步细化物理以抑制漂移；有效的修复将成为后续剧集的技能。我们通过三个模拟基准测试八项长期任务和十二项安全任务来评估 RehearseBot。在长期任务中，它实现了 75% 的任务成功率，而最强基线的任务成功率为 40%，同时每个完成的子任务所需的机器人执行次数比无沙箱变体减少了 27%。在这些实验中，正式的任务规范比自然语言规范更能提高排练反馈和任务成功率。在 ManiGuard 上，RehearseBot 实现了 68.3% 的安全成功率，而最佳微调策略的安全成功率为 11.7%。",
+      "authors": "Jixin Yan, Simon Sinong Zhan, Yiyan Peng, Feishi Wang, Changhe Chen, Xiangyu Shi, Philip Wang, Ruohan Zhang, Manling Li, Qi Zhu",
+      "url": "https://huggingface.co/papers/2612.24939",
+      "score": 1,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "1",
+        "paperId": "2612.24939"
+      }
+    },
+    {
+      "id": "2612.25016",
+      "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+      "title_zh": "IDEdit：忠实视频编辑的身份保留后培训",
+      "description": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes. Vision-language models often overlook subtle spatial and temporal distortions, while pixel-based metrics penalize legitimate appearance transformations. To address these limitations, we introduce IDEdit, a task-aware, 4D-informed preservation score that explicitly evaluates regional appearance preservation and spatiotemporal structural consistency. By leveraging spatial masking, monocular depth estimation, and optical flow, IDEdit provides preservation signals that remain reliable under substantial appearance transformations. Moreover, beyond evaluation, we leverage these signals to improve video editing through preservation-guided data curation and reinforcement fine-tuning (RFT), where our 4D preservation score serves as a reward alongside instruction-following feedback. Across roughly 2,000 edited videos, IDEdit achieves the highest preservation failure detection AUROC among automatic metrics (0.835 overall), while showing stronger alignment with human preservation judgments across local and global edits. At the same training budget of 200K video pairs, filtering with IDEdit raises Kiwi-Edit's FiVE-Bench editing accuracy from 42.4% to 58.2% and reduces perceptual error in unedited regions. As an RFT reward, IDEdit nearly halves structure distance relative to base Kiwi-Edit (85.48 to 43.57). Human evaluators also favor the resulting edits for preservation, with a net preference margin of 35.8 percentage points over the base model.",
+      "description_zh": "基于指令的视频编辑需要执行所需的转换，同时保留源视频的底层内容、结构和运动。然而，现有的评估和奖励信号很难区分有意的编辑和无意的更改。视觉语言模型通常会忽略微妙的空间和时间扭曲，而基于像素的指标会惩罚合法的外观转换。为了解决这些限制，我们引入了 IDEdit，这是一种任务感知、4D 信息保存评分，可明确评估区域外观保存和时空结构一致性。通过利用空间掩蔽、单目深度估计和光流，IDEdit 提���在大量外观变换下仍然可靠的保留信号。此外，除了评估之外，我们还利用这些信号通过保存引导的数据管理和强化微调 (RFT) 来改进视频编辑，其中我们的 4D 保存分数与指令跟踪反馈一起作为奖励。在大约 2,000 个编辑的视频中，IDEdit 在自动指标中实现了最高的保存失败检测 AUROC（总体为 0.835），同时在本地和全局编辑中显示出与人类保存判断更强的一致性。在 200K 视频对的相同训练预算下，使用 IDEdit 进行过滤将 Kiwi-Edit 的 FiVE-Bench 编辑精度从 42.4% 提高到 58.2%，并减少了未编辑区域的感知误差。作为 RFT 奖励，IDEdit 相对于基础 Kiwi-Edit 几乎将结构距离减半（85.48 至 43.57）。人类评估者也倾向于对保存结果进行编辑，净偏好幅度比基本模型高 35.8 个百分点。",
+      "authors": "Yidong Huang, Subhojyoti Mukherjee, Krishna Kumar Singh, Trung Bui, Branislav Kveton, Yong Jae Lee, Mohit Bansal",
+      "url": "https://huggingface.co/papers/2612.25016",
+      "score": 3,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "3",
+        "paperId": "2612.25016"
+      }
+    },
+    {
+      "id": "2612.22969",
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "title_zh": "SkillRefiner：根据历史特工痕迹进行离线技能精炼",
+      "description": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner summarizes long trajectories, clusters recurring behaviors and failure modes, and derives targeted edits from each cluster. Successful clusters reinforce effective behavior, while failure clusters produce guardrails and procedural corrections that are checked against supporting evidence. We evaluate SkillRefiner on spreadsheet manipulation, mathematical reasoning, and production pull-request review. SkillRefiner improves over both LLM- and human-authored skills across all settings while using 1.4-42x fewer refinement tokens than competing refinement methods.",
+      "description_zh": "技能捕获帮助代理解决复杂任务的程序知识。现有的技能细化方法通过生成具有候选技能的新部署来改进这些指令，当环境不可重播或监督仅在部署后到达时，这可能成本高昂或不切实际。我们引入了 SkillRefiner，这是一种离线方法，可以根据历史执行跟踪和观察到的结果来完善已部署的代理技能。 SkillRefiner 总结长轨迹、对重复行为和故障模式进行聚类，并从每个聚类中进行有针对性的编辑。成功的集群强化了有效的行为，而失败的集群则产生护栏和程���修正，并根据支持证据进行检查。我们在电子表格操作、数学推理和生产拉请求审查方面评估 SkillRefiner。 SkillRefiner 改进了所有设置中的 LLM 和人类创作的技能，同时使用比竞争的细化方法少 1.4-42 倍的细化标记。",
+      "authors": "Anirudh Khatry, Calvin Smith, Greg Durrett, Isil Dillig, Graham Neubig",
+      "url": "https://huggingface.co/papers/2612.22969",
+      "score": 2,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "2",
+        "paperId": "2612.22969"
+      }
+    },
+    {
+      "id": "2612.25075",
+      "title": "Theta: A Foundation Model of Neural Networks",
+      "title_zh": "Theta：神经网络的基础模型",
+      "description": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters), each pretrained without labels on 170B weight tokens from 50,000 open-weight models, which we curate from a pool of more than 3.2 million models on Hugging Face. It compresses the weights of an arbitrary network 2x into a smooth, differentiable latent space and decodes latents back into functional weights. Although Theta is only pretrained with a reconstruction objective, it shows several capabilities out of the box: (i) Embedding, (ii) Reconstruction and refinement, and (iii) Latent optimization. Larger Theta models are better on most tasks, and at equal compute a larger model helps more than more training tokens.",
+      "description_zh": "今天的神经网络从文本、图像或代码中学习。我们引入了 Theta，这是一种基础模型，它通过直接编码和解码神经网络的权重来学习神经网络本身。 Theta 是一个 Transformer 自动编码器系列（200M、1B 和 3B 参数），每个都在来自 50,000 个开放权重模型的 170B 个权重标记上进行了没有标签的预训练，这些模型是我们从 Hugging Face 上超过 320 万个模型的池中精心挑选的。它将任意网络的权重压缩 2 倍到平滑、可微的潜在空间中，并将潜在空间解码回函数权重。尽管 Theta 仅使用重建目标进行了预训练，但它显示了多种开箱即用的功能：(i) 嵌入、(ii) 重建和细化以及 (iii) 潜在优化。更大的 Theta 模型在大多数任务上表现更好，并且在同等计算量下，更大的模型比更多的训练标记更有帮助。",
+      "authors": "Boris Knyazev, Urban Lutz, Damian Falk, David Jin, Aron Asefaw, Léo Meynent, Moritz Grävinghoff, Tobias Ettling, Konstantinos Tzevelekakis, Rico Städeli, Damian Borth",
+      "url": "https://huggingface.co/papers/2612.25075",
+      "score": 6,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "6",
+        "paperId": "2612.25075"
+      }
+    },
+    {
+      "id": "2612.12715",
+      "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning",
+      "title_zh": "用于面向目标的多模式规划的状态感知自适应任务综合",
+      "description": "Goal-oriented multimodal planning aims to predict actions that carry the world from its current state to a desired goal state, where states and actions are represented as video, images or text. However, continuously improving such planners remains challenging: existing approaches rely on either costly simulation environments that suffer from sim-to-real gaps or fixed annotated video datasets that cannot adapt to a planner's evolving weaknesses. We propose STAMP, a two-stage proposer-planner co-evolution framework that adaptively synthesizes training tasks to address these limitations. In Stage 1, we optimize the proposer's task distribution using two complementary rewards: a difficulty-anchor reward that prioritizes feasible tasks near the planner's current capability, and a state-aware reward that identifies tasks whose difficulty stems from insufficient understanding of the underlying world state. In Stage 2, we sample targeted tasks from the adapted distribution and train the planner using a Thought-Action-State format that explicitly models action reasoning and state transitions. By alternating these stages, STAMP progressively adapts its training distribution to the planner's evolving capabilities. We evaluate STAMP on five datasets spanning three domains: video-based goal-oriented planning, visual puzzle solving, and embodied robot manipulation. Without directly training the planner on annotated benchmark videos, STAMP consistently outperforms untargeted task synthesis and achieves competitive or superior performance against strong baselines. Ablation studies further demonstrate the contributions of the proposed components and the benefits of iterative co-evolution. These results establish adaptive, state-aware task synthesis as a promising direction for continually improving multimodal planning beyond fixed annotated training datasets.",
+      "description_zh": "面向目标的多模式规划旨在预测将世界从当前状态带到期望目标状态的行动，其中状态和行动以视频、图像或文本表示。然而，不断改进此类规划器仍然具有挑战性：现有方法要么依赖于存在模拟与真实差距的昂贵模拟环境，要么依赖于无法适应规划器不断变化的弱点的固定注释视频数据集。我们提出了 STAMP，一个两阶段提议者-规划者协同进化框架，它自适应地综合训练任务来解决这些限制。在第一阶段，我们使用两种互补的奖励来优化提议者的任务分配：难度锚奖励，优先考虑接近规划者当前能力的可行任务；状态感知奖励，识别其难度源于对底层世界状态理解不足的任务。在第二阶段，我们从适应的分布中抽取目标任务，并使用思想-行动-状态格式来训练规划器，该格式明确地模拟了动作推理和状态转换。通过交替这些阶段，STAMP 逐渐调整其训练分布以适应规划者不断发展的能力。我们在跨越三个领域的五个数据集上评估 STAMP：基于视频的目标导向规划、视觉谜题解决和具体机器人操作。在不直接对带注释的基准视频进行训练的情况下，STAMP 始终优于无目标的任务合成，并根据强大的基线实现有竞争力或卓越的性能。消融研究进一步证明了所提出的组件的贡献和迭代共同进化的好处。这些结果将自适应、状态感知的任务合成作为持续改进多模态规划（超越固定注释训练数据集）的有希望的方向。",
+      "authors": "Barry Menglong Yao, Zaishuo Xia, Dechen Gao, Gang Cheng, Lifu Huang",
+      "url": "https://huggingface.co/papers/2612.12715",
+      "score": 1,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "1",
+        "paperId": "2612.12715"
+      }
+    },
+    {
+      "id": "2612.25078",
+      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+      "title_zh": "估计训练数据附近和之外的 LLM 服务延迟",
+      "description": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment's configuration differs from the training data, and how much one measured run on the target GPU improves them. We predict time per output token (TPOT) with a roofline bound computed from public specifications and with learned corrections to it. We hold out GPUs, GPU families, models, and attention designs from 3,286 runs of the public InferenceX benchmark. We then test the methods blind on five batches of our own measurements on eleven GPUs, released as ServeRoofline-Bench. Near the training data, the learned methods have median TPOT errors of 11.7 to 12.4%, against 68.5% for the bound. On our runs, corrections trained on InferenceX alone overestimate latency on about nine runs in ten. Most InferenceX runs serve large models on four or eight GPUs and stay far below the bound, while most of ours use one or two GPUs and come close to it. Adding 530 of our runs to the InferenceX training data reduces the correction's median error from 63.0% to 11.5% on three GPUs absent from all training data, with models that are in our training runs. Scored on held-out InferenceX runs, the same addition significantly lowers the error at three of the six hold-out levels and raises it by 2.7 points at one. With one short run on the target GPU, rescaling the bound gives a median error below 7% in every blind test on NVIDIA GPUs, and 21.7 to 23.3% on AMD MI350X. On our NVIDIA runs, a correction trained on similar runs has a lower median error than the bound alone in every blind test where it was scored. We also release ServeRoofline, a tool that estimates TPOT before a deployment is measured, with or without one run on the target GPU.",
+      "description_zh": "选择服务大型语言模型 (LLM) 的硬件需要对 GPU 和尚未测量的模型进行延迟估计。在这项工作中，我们研究了当 GPU、模型或部署的配置与训练数据不同时，此类估计的误差如何变化，以及在目标 GPU 上测量的运行对它们的改进程度。我们使用根据公共规范计算的屋顶线界限并对其进行学习修正来预测每个输出令牌的时间（TPOT）。我们提供了公共 InferenceX 基准测试的 3,286 次运行中的 GPU、GPU 系列、模型和注意力设计。然后，我们在 11 ��� GPU 上进行了 5 批我们自己的测量，并以 ServeRoofline-Bench 的形式发布了这些方法。在训练数据附近，学习方法的中位 TPOT 误差为 11.7% 到 12.4%，而界限误差为 68.5%。在我们的运行中，仅在 InferenceX 上训练的校正在十次运行中大约有九次高估了延迟。大多数 InferenceX 运行在 4 个或 8 个 GPU 上运行大型模型，并且远低于界限，而我们的大多数运行使用 1 个或 2 个 GPU 并接近该界限。将我们的 530 次运行添加到 InferenceX 训练数据中，可以将所有训练数据中均不存在的三个 GPU 上的校正中值误差从 63.0% 降低到 11.5%，而模型也在我们的训��运行中。在保留 InferenceX 运行中得分，相同的添加显着降低了 6 个保留级别中的 3 个级别的错误，并在第 1 个保留级别中将错误提高了 2.7 分。在目标 GPU 上进行一次短期运行后，重新调整界限后，在 NVIDIA GPU 上的每次盲测中，中位误差均低于 7%，在 AMD MI350X 上则为 21.7% 至 23.3%。在我们的 NVIDIA 运行中，在类似运行中训练的校正的中值误差比在每次盲测中单独评分的界限要低。我们还发布了 ServeRoofline，这是一种在测量部署之前估算 TPOT 的工具，无论是否在目标 GPU 上运行。",
+      "authors": "Yasmin Moslem, John D. Kelleher",
+      "url": "https://huggingface.co/papers/2612.25078",
+      "score": 2,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "2",
+        "paperId": "2612.25078"
+      }
+    },
+    {
+      "id": "2612.12963",
+      "title": "WildTrack3D: Metric 3D Tracking in the Wild",
+      "title_zh": "WildTrack3D：野外公制 3D 跟踪",
+      "description": "To understand the physical world, vision models must reason about objects not just as they appear in individual 2D frames, but as they persist and evolve through 3D space and time. Although it is possible today to track 3D objects by combining 2D tracking methods with single-frame 3D detection, independently estimating geometry in each frame fails to exploit information accumulated across observations. We introduce WildTrack3D, a model for promptable in-the-wild 3D object tracking that maintains both object identity and geometric information over time. WildTrack3D combines a promptable video tracker with a depth-anchored 3D prediction head and an object-centric 3D memory of earlier frames, which keeps the predicted boxes consistent over time. To support training across diverse objects and motion patterns, we introduce WildTrack3D-2M, a collection of 238K videos and 2.29M object tracks from fourteen sources, including four newly constructed datasets. WildTrack3D substantially outperforms the strongest baseline, a promptable 2D tracker whose masks are lifted to 3D boxes with depth in every frame, achieving 37.4 vs. 26.6 3D AUC with depth input on evaluation datasets drawn from training domains and 49.0 vs. 30.5 on datasets excluded from video training. We will release our code, models, and the newly constructed datasets.",
+      "description_zh": "为了理解物理世界，视觉模型必须不仅对出现在单个 2D 帧中的对象进行推理，而且还必须对它们在 3D 空间和时间中持续存在和演化的情况进行推理。尽管如今可以通过将 2D 跟踪方法与单帧 3D 检测相结合来跟踪 3D 对象，但独立估计每帧中的几何形状无法利用观察中积累的信息。我们推出了 WildTrack3D，这是一种用于快速野外 3D 对象跟踪的模型，可以随着时间的推移保持对象身份和几何信息。 WildTrack3D 将快速视频跟踪器与深度锚定 3D 预测头和以对象为中心的早期帧 3D 内存相结合，从而使预测框随着时间的推移保持一致。为了支持跨不同对象和运动模式的训练，我们引入了 WildTrack3D-2M，它是来自 14 个来源的 238K 视频和 229M 对象轨迹的集合，其中包括四个新构建的数据集。 WildTrack3D 大大优于最强的基线，这是一种快速的 2D 跟踪器，其掩模被提升到每帧都有深度的 3D 框，在从训练域提取的评估数据集上获得深度输入的 3D AUC 为 37.4 比​​ 26.6，在从视频训练中排除的数据集上达到 49.0 比 30.5。我们将发布我们的代码、模型和新构建的数据集。",
+      "authors": "Weikai Huang, Jieyu Zhang, Sijun Li, Bowen Wen, Baicheng Wu, Gehao Zhang, Bharath Hariharan, Zhongzheng Ren, Ranjay Krishna",
+      "url": "https://huggingface.co/papers/2612.12963",
+      "score": 3,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "3",
+        "paperId": "2612.12963"
+      }
+    },
+    {
+      "id": "2612.21921",
+      "title": "Fish Audio Automatic Turn Detection Technical Report",
+      "title_zh": "鱼音自动转向检测技术报告",
+      "description": "Natural spoken interaction with a voice agent requires knowing when to speak, wait, and yield the floor based on semantics, prosody, and conversational context. To enable this, we introduce Fish Audio Automatic Turn Detection (ATD), an open-weight multilingual streaming turn detector built to drop cleanly into modular voice-agent pipelines. Across multiple languages, ATD triggers revocable speculative reply drafting after semantically complete utterances and waits through brief mid-sentence pauses. During assistant playback, it separates backchannels such as \"mm-hmm\" from true barge-ins while filtering out third-party voices and background sounds. ATD combines a causal audio encoder with a 4B-parameter hybrid language-model backbone. It streams the user's audio in 320 ms chunks alongside a binary assistant-state token, predicting a turn token per chunk in a single forward pass. On one NVIDIA H200, our internal multi-session serving engine reaches 7.5 ms median per-chunk latency for a single session and 53.3 ms 99th-percentile latency across 640 concurrent real-time sessions under sustained load. We release ATD's model weights on Hugging Face (https://huggingface.co/fishaudio/realtime1-mini-atd). Readers can also explore and build voice agents at https://fish.ai.",
+      "description_zh": "与语音代理的自然语音交互需要根据语义、韵律和对话上下文知道何时说话、等待和让出发言权。为了实现这一点，我们引入了 Fish Audio 自动转弯检测 (ATD)，这是一种开放式多语言流式转弯检测器，旨在干净地放入模块化语音代理管道中。在多种语言中，ATD 在语义完整的话语后触发可撤销的推测性回复起草，并等待短暂的句子中间停顿。在助理播放期间，它将“mm-hmm”等反向通道与真正的插入声音分开，同时过滤掉第三方声音和背景声音。 ATD 将因果音频编码器与 4B 参数混合语言模型主干相结合。它将用户的音频以 320 毫秒的块与二进制辅助状态令牌一起进行流式传输，在单次前向传递中预测每个块的轮次令牌。在一台 NVIDIA H200 上，我们的内部多会话服务引擎在持续负载下，单个会话的每块延迟中值达到 7.5 毫秒，并且在 640 个并发实时会话中达到 53.3 毫秒的 99% 延迟。我们在 Hugging Face 上发布了 ATD 的模型权重 (https://huggingface.co/fishaudio/realtime1-mini-atd)。读者还可以在 https://fish.ai 上探索和构建语音代理。",
+      "authors": "Yifan Cheng, Shijia Liao, Jiahua Liu, Qingzheng Wang, Chang Zeng, Haoyang Zhang, Xiangyu Zhang, Xin Chen, Zeyuan Cui, Tianyi Guan, Shidong Li, Tianyu Li, Songting Liu, Gangin Park, Xuehao Yang",
+      "url": "https://huggingface.co/papers/2612.21921",
+      "score": 3,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "3",
+        "paperId": "2612.21921"
+      }
+    },
+    {
+      "id": "2612.20089",
+      "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+      "title_zh": "基础模型中的视觉推理：统一的决策理论框架、实证分析和研究路线图",
+      "description": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the curves? The answer depends on which evidence the model has retained and how it uses that evidence. We survey visual reasoning as compute-constrained active perceptual inference, a sequence of decisions about what to observe, what to retain, and when to answer. This perspective connects five areas of research across multimodal training, latent reasoning, agentic vision, video understanding, and inference efficiency. We analyze how training signals can favor shortcuts, when latent states lose visual information, what bounded memory can preserve for future queries, and when another reasoning step can reduce accuracy. Our survey draws on 48 selected foundational works, 991 preprints indexed from May to November 2026, and 127 open-source repositories. Across 20 benchmarks, we distinguish tests of text-only performance from comparisons that change the visual evidence while keeping the question fixed. We propose measuring whether predictions respond correctly to changes in visual evidence and comparing methods under matched compute budgets. We close with six testable research questions for 2026-2028 and beyond, including when adaptive allocation of compute outperforms a tuned fixed policy. The corpus and analysis tools are available at https://github.com/isLinXu/awesome-visual-reasoning.",
+      "description_zh": "当模型误读绘图时，它应该以更高分辨率检查图例还是花更多时间推理曲线？答案取决于模型保留了哪些证据以及它如何使用这些证据。我们将视觉推理视为计算约束的主动感知推理，即一系列关于观察什么、保留什么以及何时回答的决策。这一观点将多模态训练、潜在推理、代理视觉、视频理解和推理效率等五个研究领域联系起来。我们分析训练信号如何有利于捷径，当潜在状态丢失视觉信息时，有界内存可以为未来的查询保留什么，以及另一个推理步骤何时会降低准确性。我们的调查借鉴了 48 个选定的基础著作、2026 年 5 月至 11 月索引的 991 个预印本以及 127 个开源存储库。在 20 个基准测试中，我们将纯文本性能测试与在保持问题固定的情况下改变视觉证据的比较区分开来。我们建议衡量预测是否正确响应视觉证据的变化，并比较匹配计算预算下的方法。我们以 2026 年至 2028 年及以后的六个可测试研究问题作为结束语，包括计算的自适应分配何时优于调整后的固定策略。语料库和分析工具可在 https://github.com/isLinXu/awesome-visual-reasoning 获取。",
+      "authors": "Xu Lin, Zhifeng Shen, Weifu Fu, Jinlong Peng, Zixu Wang, Zehai Niu, Yanfei Zhang, Ming Ma, Ruilin Yao, Haoran Xu, Zixiang Wang, Chonghan Liu, Yunhang Shen, Xiawu Zheng, Yong Liu",
+      "url": "https://huggingface.co/papers/2612.20089",
+      "score": 3,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "3",
+        "paperId": "2612.20089"
+      }
+    },
+    {
+      "id": "2612.18018",
+      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+      "title_zh": "不再需要引擎支持：将任何 PyTorch 模型转变为快速 LLM 推理",
+      "description": "Efficient inference is essential to both developing and deploying large language models (LLMs). However, existing inference engines rely on model-specific implementations that struggle to keep pace with rapidly evolving model architectures, leaving many models without efficient inference support even when their definitions and trained weights are available. This calls for ad hoc inference: the ability to run efficient inference on demand without developing a dedicated inference implementation for each model.\n  We present InferGen, a compiler and runtime for model-agnostic ad hoc inference. By analyzing operator semantics and dependencies, InferGen automatically transforms the forward computation used for training into incremental execution, derives state management semantics, and lowers the resulting program to existing inference engines including vLLM, SGLang, and HuggingFace Transformers, as well as a standalone native runtime. InferGen requires no modifications to the original model implementation. Across nine diverse models, InferGen generates efficient inference implementations in under 30 seconds. For models without native engine support, InferGen improves throughput by up to 789.1x over compiled full-prefix execution. For models already supported by vLLM, InferGen achieves 1.00x native vLLM throughput on geometric average; the same compiled plans also transfer to SGLang and Transformers, tracking native Qwen3-8B within 1% and reaching 1.09x-1.18x native SGLang throughput on hybrid LFM2-2.6B.",
+      "description_zh": "高效推理对于开发和部署大型语言模型 (LLM) 至关重要。然而，现有的推理引擎依赖于特定于模型的实现，这些实现很难跟上快速发展的模型架构的步伐，导致许多模型即使在定义和训练权重可用的情况下也无法获得有效的推理支持。这就需要临时推理：能够按需运行高效推理，而无需为每个模型开发专用的推理实现。\n  我们推出了 InferGen，一个用于与模型无关的临时推理的编译器和运行时。通过分析运算符语义和依赖性，InferGen 自��将用于训练的前向计算转换为增量执行，派生状态管理语义，并将生成的程序降低为现有推理引擎（包括 vLLM、SGLang 和 HuggingFace Transformers）以及独立的本机运行时。 InferGen 不需要对原始模型实现进行任何修改。 InferGen 在 9 种不同的模型中在 30 秒内生成高效的推理实现。对于没有本机引擎支持的模型，InferGen 的吞吐量比编译的全前缀执行提高了 789.1 倍。对于 vLLM 已经支持的模型，InferGen 的几何平均吞吐量���到原生 vLLM 的 1.00 倍；相同的编译计划还转移到 SGLang 和 Transformers，将原生 Qwen3-8B 跟踪在 1% 以内，并在混合 LFM2-2.6B 上达到原生 SGLang 吞吐量的 1.09 倍至 1.18 倍。",
+      "authors": "Ting Sun, Yixuan Qiu, Yanru Li, Quzhe Huang, Miaolei Zhang, Guangrong He, Xupeng Miao, ChonLam Lao",
+      "url": "https://huggingface.co/papers/2612.18018",
+      "score": 3,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "3",
+        "paperId": "2612.18018"
+      }
+    },
+    {
+      "id": "2612.20218",
+      "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+      "title_zh": "EgoShift：限制视觉语言模型以自我为中心的空间更新中仅采取行动的捷径",
+      "description": "Robots and augmented-reality systems must track objects as their cameras move. A model may name an object correctly yet place it in the wrong direction after the camera turns. Recent benchmarks test this ability. They report one pooled accuracy per model, and guard against guessing with balanced answers, human references and text-only controls. By that measure the strongest models look close to solving the task. We show that a pooled score hides a failure those guards do not catch. These benchmarks ask where an object will be after a stated camera turn, and that turn alone rules out some answers. A model can therefore score well from the turn and never use the image. We call this an action-only shortcut. We present EgoShift, a benchmark of 12,786 questions in simulated indoor scenes. A model must match an object across two views, say where it lies after a stated turn, and judge whether it is visible, out of view, or hidden. Our main contribution is a test for the shortcut. The camera geometry determines which answers each turn can produce. We compute the highest score the shortcut can reach, then build every turn to sit exactly there. The test catches what the usual guards miss. An earlier version of our data looked balanced, yet a system that saw only the stated turn scored 72.3%. Across 36 systems, accuracy does not fall as the turn grows larger. At 90^circ and 180^circ no frontier configuration scores above 50%, and most give the same answer they give with no image. Trained annotators score far higher. A benchmark whose questions state an action should report accuracy per action. A pooled number reports progress that has not happened. The benchmark, model responses and audit code are public at https://github.com/UTSA-VIRLab/EgoShift.",
+      "description_zh": "机器人和增强现实系统必须在相机移动时跟踪物体。模型可能会正确命名一个物体，但在相机转动后将其放置在错误的方向。最近的基准测试测试了这种能力。他们报告每个模型的汇总准确性，并通过平衡答案、人工参考和纯文本控件来防止猜测。通过这种衡量标准，最强大的模型看起来已经接近解决该任务。我们表明，综合得分隐藏了守卫没有发现的失败。这些基准测试询问一���物体在指定的相机转动后将在哪里，而仅该转动就排除了一些答案。因此，模型可以从转弯处获得很好的分数，并且无需使用该图像。我们称其为仅执行操作的快捷方式。我们推出了 EgoShift，这是模拟室内场景中 12,786 个问题的基准。模型必须在两个视图中匹配一个对象，说出在规定的转弯后它所在的位置，并判断它是可见的、在视图之外还是隐藏的。我们的主要贡献是对快捷方式的测试。相机的几何形状决定了每个回合可以产生哪些答案。我们计算捷径可以达到的最高分，然后在每个转弯处都准确地坐在那里。该测试抓住了通常警卫所错过的东西。我们的数据的早期版本看起来很平衡，但仅看到规定转弯的系统得分为 72.3%。在 36 个系统中，精度不会随着转弯变大而下降。在 90^circ 和 180^circ 处，没有边界配置得分超过 50%，并且大多数人给出的答案与没有图像时给出的答案相同。训练有素的注释者得分要高得多。其问题陈述某项操作的基准测试应报告每个操作的准确性。汇总数字报告尚未发生的进展。基准、模型响应和审计代码在 https://github.com/UTSA-VIRLab/EgoShift 上公开。",
+      "authors": "Faisal Ahmed, John Quarles, Kevin Desai",
+      "url": "https://huggingface.co/papers/2612.20218",
+      "score": 2,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "2",
+        "paperId": "2612.20218"
+      }
+    },
     {
       "id": "2612.24482",
       "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
@@ -23,209 +218,14 @@
       "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
       "title_zh": "AGX Cave：用于自主重型机械和移动机器人的基于物理的学习框架",
       "description": "Robot learning for machines operating in complex physical environments requires simulation of coupled dynamics, contact, and material deformation. Integrating such models into learning environments, however, demands expertise in both computational physics and robotics. AGX Cave is a framework that connects physics-based simulation with configurable robot-learning environments. Built on AGX Dynamics and OpenPLX, it separates reusable physical models and robot assets from scene composition, task definitions, and learning workflows. The framework supports articulated machines interacting with objects and deformable terrain, as illustrated through RL and imitation learning in applications ranging from robotic manipulation and locomotion to forestry, space robotics, and excavation. In simulation, excavation experiments show how soil properties affect learned bucket-filling behaviour and rock-capturing success. For repeated truck loading, a high-level policy selects among independently trained RL policies to solve a long-horizon task in which each scoop reshapes the pile for the next. For humanoid locomotion, training on yielding ground produces a gait better adapted to changes in support as the foot deforms the ground. AGX Cave thus provides a common framework for investigating robot learning in settings where physical interactions are central to the task.\n  AGX Cave is open source on GitHub: https://github.com/Algoryx/agxcave",
-      "description_zh": "在复杂物理环境中运行的机器的机器人学习需要模拟耦合动力学、接触和材料变形。然而，将此类模型集成到学习环境中需要计算物理和机器人技术方面的专业知识。 AGX Cave 是一个将基于物理的模拟与可配置的机器人学习环境连接起来的框架。它基于 AGX Dynamics 和 OpenPLX 构建，将可重复使用的物理模型和机器人资产与场景构成、任务定义和学习工作流程分开。该框架支持铰接式机器与物体和可变形地形交互，如通过强化学习和模仿学习在机器人操纵和运动、林业、空间机器人和挖掘等应用中所展示的那样。在模拟中，挖掘实验显示了土壤特性如何影响学习的铲斗填充行为和岩石捕获的成功。对于重复的卡车装载，高级策略会在独立训练的 RL 策略中进行选择，以解决长期任务，其中每个铲子都会为下一个铲子重塑堆垛形状。对于人形运动，在屈服地面上进行训练会产生更好地适应脚使地面变形时支撑变化的步态。因此，AGX Cave 提供了一个通用框架，��于在物理交互为任务核心的环境中研究机器人学习。\n  AGX Cave 在 GitHub 上开源：https://github.com/Algoryx/agxcave",
+      "description_zh": "在复杂物理环境中运行的机器的机器人学习需要模拟耦合动力学、接触和材料变形。然而，将此类模型集成到学习环境中需要计算物理和机器人技术方面的专业知识。 AGX Cave 是一个将基于物理的模拟与可配置的机器人学习环境连接起来的框架。它基于 AGX Dynamics 和 OpenPLX 构建，将可重复使用的物理模型和机器人资产与场景构成、任务定义和学习工作流程分开。该框架支持铰接式机器与物体和可变形地形交互，如通过强化学习和模仿学习在机器人操纵和运动、林业、空间机器人和挖掘���应用中所展示的那样。在模拟中，挖掘实验显示了土壤特性如何影响学习的铲斗填充行为和岩石捕获的成功。对于重复的卡车装载，高级策略会在独立训练的 RL 策略中进行选择，以解决长期任务，其中每个铲子都会为下一个铲子重塑堆垛形状。对于人形运动，在屈服地面上进行训练会产生更好地适应脚使地面变形时支撑变化的步态。因此，AGX Cave 提供了一个通用框架���用于在物理交互为任务核心的环境中研究机器人学习。\n  AGX Cave 在 GitHub 上开源：https://github.com/Algoryx/agxcave",
       "authors": "Karam Daaboul, Viktor Wiberg, Erik Wallin, Daniel Lindmark, Anna Johansson, Nikolaos Iakovidis, Gerhard Neumann, Martin Servin",
       "url": "https://huggingface.co/papers/2612.15111",
-      "score": 0,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "0",
-        "paperId": "2612.15111"
-      }
-    },
-    {
-      "id": "2612.24280",
-      "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
-      "title_zh": "更多代理，更多回声：为什么 LLM 多代理系统会忽略只有一个代理知道的事情",
-      "description": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology knows this failure of human groups as the hidden-profile trap. Viewing the decision as truth discovery over the agents' messages, we trace the failure to echo, a dependence among sources that the system creates itself: agents spend their messages on what recipients already hold, and each added agent repeats every shared fact once more, so shared facts gain weight as the system grows; scripted confederates confirm that repeating shared facts lowers accuracy while repeating a hidden fact raises it. Existing remedies decide what to say from the sender's side, without seeing who holds what. We introduce a back-channel that makes holdings visible, so that each fact reaches the decision once: agents broadcast 8-byte fingerprints of their facts and relay only what some recipient lacks. It needs no training and plugs into any protocol, textual or latent. Across four models, it raises accuracy from 30.0% to 93.8% with Gemma, above all ten baselines, and from 20.7% to 96.6% with Qwen3.6-Plus, using fewer tokens; with 17 Gemma agents, it stays above 91% while the default falls to 10.2%. The trap and the remedy carry over to orchestrator-worker systems, latent communication and real web documents. Code and data are available at https://github.com/EonHao/AgentEcho.",
-      "description_zh": "当有利于正确答案的事实分布在各个代理之间，而它们共享的事实都指向其他地方时，LLM 多代理系统会遵循共享的事实，而添加代理会使情况变得更糟。社会心理学将人类群体的这种失败视为隐藏形象陷阱。将决策视为对代理消息的真相发现，我们追踪回显失败，这是系统自身创建的来源之间的依赖：代理将其消息花在接收者已经持有的内容上，每个添加的代理都会再次重复每个共享事实，因此共享事实随着系统的增长而增加；有脚本的同盟者证实，重复共享的事实会降低准确性，而重复隐藏的事实��提高准确性。现有的补救措施从发送者的角度决定要说什么，而不看谁持有什么。我们引入了一个使持有可见的反向通道，以便每个事实都达到决策一次：代理广播其事实的 8 字节指纹，并仅转发某些接收者缺少的内容。它不需要培训，并且可以插入任何协议，无论是文本协议还是潜在协议。在四个模型中，Gemma 的准确率从 30.0% 提高到 93.8%（高于所有 10 个基线），Qwen3.6-Plus 的准确率从 20.7% 提高到 96.6%，使用更少的令牌；拥有 17 个 Gemma 代理后，违约率保持在 91% 以上，而违约率则降至 10.2%。陷阱和补救措施会延续到协调员-工作人员系统、潜在通信和真实的网络文档中。代码和数据可在 https://github.com/EonHao/AgentEcho 获取。",
-      "authors": "Enhao Huang, Nanjun Zhou, Yiming Li, Mengze Hong, Benying Tan, Zhan Qin, Kui Ren",
-      "url": "https://huggingface.co/papers/2612.24280",
-      "score": 3,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "3",
-        "paperId": "2612.24280"
-      }
-    },
-    {
-      "id": "2612.24625",
-      "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
-      "title_zh": "CertMem：通过某些答案为 LLM 代理提供可靠的长期记忆",
-      "description": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction. However, existing agent memories rely on an implicit assumption that every conflict among remembered facts has a single winner: they let the model pick one version, overwrite older entries with newer ones, or resolve conflicts at read time into one value. We show that this assumption breaks whenever the evidence only partially orders the versions (a fact recorded late, an unverified report, an undated statement) or when a fact depends on another that has since changed; the memory then returns a confident but unsupported answer. To address this issue, we propose CertMem, a memory that answers with certain answers, a notion from the theory of inconsistent databases. Specifically, CertMem stores what an LLM extracts from each session as versions under key constraints, dependency rules and deletions, orders them by a partial priority derived from source and valid time, and returns a value only if it holds in every preferred repair of the memory; otherwise it reports that the answer is not determined and why. Certain answers over this memory are sound, independent of the order in which facts are written, and computable in polynomial time for rooted path queries. Extensive experiments on three benchmarks, two agent harnesses and three LLM backbones show that CertMem cuts wrong answers by a wide margin under dependency changes, deletions and partially ordered evidence, matches the strongest baselines on standard conflicts, and reads several times fewer tokens per question than full-context reading. Code and data are available at https://github.com/EonHao/CertMem.",
-      "description_zh": "长期记忆已成为 LLM 代理的重要组成部分，这些代理与用户以及彼此之间经过数周的交互。然而，现有的代理记忆依赖于一个隐含的假设，即记住的事实之间的每一个冲突都有一个赢家：它们让模型选择一个版本，用新的条目覆盖旧的条目，或者在读取时将冲突解决为一个值。我们表明，只要证据仅部分地排序版本（迟到记录的事实、未经验证的报告、未注明日期的陈述）或当一个事实依赖于另一个已发生变化的事实时，这种假设就会被打破；然后，记忆会返回一个自信但不受支持的答案。为了解决这个问题，我们提出了 CertMem，一种可以回答某些答案的存储器，这是不一致数据库理论的概念。具体来说，CertMem 将 LLM 从每个会话中提取的内容存储为关键约束、依赖规则和删除下的版本，按照从源和有效时间派生的部分优先级对它们进行排序，并且仅当它在内存的每个首选修复中都保留时才返回一个值；否则，它会报告答案尚未确定以及原因。该内存上的某些答案是合理的，与事实写入的顺序无关，并且可以在多项式时间内计算出有根路径查询。对三个基准、两个代理工具和三个 LLM 主干的广泛实验表明，CertMem 在依赖性变化、删除和部分有序证据下大幅减少了错误答案，匹配了标准冲突的最强基线，并且每个问题读取的标记比全上下文阅读少了几倍。代码和数据可在 https://github.com/EonHao/CertMem 获取。",
-      "authors": "Enhao Huang, Kaichun Hu, Yiming Li, Mengze Hong, Di Jiang, Wangze Ni, Zhan Qin, Kui Ren",
-      "url": "https://huggingface.co/papers/2612.24625",
-      "score": 3,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "3",
-        "paperId": "2612.24625"
-      }
-    },
-    {
-      "id": "2612.24502",
-      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
-      "title_zh": "TileStream：用于离线和流媒体视频理解的编解码器引导 Omni 模型",
-      "description": "Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization makes long videos costly to process. Codec-based methods exploit video predictability to reduce tokens, yet patch selection omits spatial regions and motion/residual interfaces introduce dedicated encoders and alignment stages. We present TileStream, a codec-based omni VLM for both offline video QA and streaming audio-visual interaction. TileStream interleaves visual tiles, aligned audio, and text in causal one-second windows, so one model handles offline QA and incremental streaming, and its language model decides when to respond and at what output rate. To keep this video input efficient, its tokenizer uses codec bitcost to set the spatial granularity of RGB observations: predictable neighboring regions are merged into coarse tiles, while regions with higher coding cost retain finer granularity. This preserves full spatial coverage of every sampled frame and reuses the pretrained RGB vision encoder, allowing a single post-training stage on approximately 10.2B tokens to adapt Qwen3.5-9B to both settings. Across six benchmarks, TileStream uses 2.5--3.5 fewer visual tokens than dense input, and for a 256-frame prefix its time to first token falls from 10.50,s to 3.51,s. It achieves 63.08 on OVO-Bench and 57.51 on StreamingBench, outperforming codec-based models by over 9 points and matching its base model on OVO-Bench (+0.46), while improving StreamingBench by 9.28 points and Video-MME-v2 accuracy by 4.28 points.",
-      "description_zh": "离线视频理解和流媒体交互需要广泛的时间覆盖，但密集的帧标记化使得长视频的处理成本很高。基于编解码器的方法利用视频可预测性来减少标记，但补丁选择忽略了空间区域，并且运动/残差接口引入了专用编码器和对齐阶段。我们推出了 TileStream，这是一种基于编解码器的全向 VLM，适用于离线视频 QA 和流媒体视听交互。 TileStream 在因果一秒窗口中交错视觉图块、对齐的音频和文本，因此一种模型可以处理离线 QA 和增量流，并且其语言模型决定何时响应以及以什么输出速率。为了保持视频输入的效率，其标记器使用编解码器比特成本来设置 RGB 观察的空间粒度：可预测的相邻区域被合并为粗图块，而编码成本较高的区域则保留更细的粒度。这保留了每个采样帧的完整空间覆盖，并重用了预训练的 RGB 视觉编码器，允许在大约 10.2B 令牌上进行单个后训练阶段，以使 Qwen3.5-9B 适应这两种设置。在六个基准测试中，TileStream 使用的视觉标记比密集输入少 2.5--3.5 个，对于 256 帧前缀，其第一个标记的时间从 10.50 秒下降到 3.51 秒。它在 OVO-Bench 上获得 63.08 分，在 StreamingBench 上获得 57.51 分，比基于编解码器的模型高出 9 分以上，并与 OVO-Bench 上的基本模型相匹配 (+0.46)，同时将 StreamingBench 提高 9.28 分，将 Video-MME-v2 准确度提高 4.28 分。",
-      "authors": "Kaichen Zhang, Wei Liu, Wei Huang, Peixian Chen, Weibo Gu, Xing Sun, Xiaojuan Qi",
-      "url": "https://huggingface.co/papers/2612.24502",
-      "score": 1,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "1",
-        "paperId": "2612.24502"
-      }
-    },
-    {
-      "id": "2612.24271",
-      "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
-      "title_zh": "从国家到转型：重新审视世界行动模型中的表征一致性",
-      "description": "World-Action Models (WAMs) adapt pretrained video generators for robot manipulation, but pixel-level future prediction entangles action-induced visual changes with scene appearances unrelated to the action, making control brittle under visual distribution shifts. Aligning policies with future static representation, such as semantic or geometric features, offers an alternative source of supervision, but these representations may still retain irrelevant background information. We propose DRAWAM, which disentangles physical dynamics from visual appearance through Dynamic Representation Alignment. DRAWAM uses learnable action queries to predict latent action targets provided by a pretrained Unified Latent Action Model (UniLAM). UniLAM integrates semantic and geometric transitions into a single latent action space for alignment, providing the policy with comprehensive and robust dynamic guidance. Experiments show that DRAWAM achieves strong in-distribution performance on the standard LIBERO benchmark and robust zero-shot OOD generalization on LIBERO-Plus and real-world robot deployments. In particular, DRAWAM attains an 83.7% average success rate on LIBERO-Plus, improving over the Fast-WAM-Joint baseline by 9.7%. Code will be released.",
-      "description_zh": "世界动作模型（WAM）采用预先训练的视频生成器来进行机器人操作，但像素级的未来预测将动作引起的视觉变化与与动作无关的场景外观纠缠在一起，使得视觉分布变化下的控制变得脆弱。将策略与未来的静态表示（例如语义或几何特征）保持一致，提供了替代的监督来源，但这些表示可能仍然保留不相关的背景信息。我们提出了 DRAWAM，它通过动态表示对齐将物理动力学与视觉外观分开。 DRAWAM 使用可学习的动作查询来预测由预训练的统一潜在动作模型 (UniLAM) 提供的潜在动作目标。 UniLAM 将语义和几何转换集成到单个潜在行动空间中进行对齐，为政策提供全面且强大的动态指导。实验表明，DRAWAM 在标准 LIBERO 基准上实现了强大的分布性能，并在 LIBERO-Plus 和现实世界的机器人部署上实现了强大的零样本 OOD 泛化。特别是，DRAWAM 在 LIBERO-Plus 上获得了 83.7% 的平均成功率，比 Fast-WAM-Joint 基线提高了 9.7%。代码将被发布。",
-      "authors": "Zhihao Xie, Yuanhao Wang, Jingxin Wang, Yuxin Cheng, Ziyang Ye, Haobo Li, Yanzhe Wu, Boyao Han, Evelyn Zhang, Junchao Huang, Junfeng Wu, Xinting Hu, Li Jiang",
-      "url": "https://huggingface.co/papers/2612.24271",
-      "score": 5,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "5",
-        "paperId": "2612.24271"
-      }
-    },
-    {
-      "id": "2612.07945",
-      "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
-      "title_zh": "CutTex：通过可学习的切口和高度获得锐利的热内核纹理",
-      "description": "Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion. However, their approximately elliptical footprints and gradually decaying responses leak color across sharp boundaries, resulting in blur and artifacts. HKTex uses signed color residuals to compensate for this leakage, but doing so can trigger chains of compensatory updates among overlapping kernels, propagating errors into surrounding regions; clamping out-of-range RGB values further blocks gradients. We introduce CutTex, which learns a cut line for each kernel to cut away unwanted color influence and capture sharp transitions in text, barcodes, and high-contrast graphics. Instead of signed color residuals, CutTex blends directly learned RGB colors in [0,1]. To retain flexible control over this blend, we introduce learnable virtual heights: higher kernels suppress lower kernels' color contributions, providing layer-like control without changing geometry. We adapt HKTex's optimization to the augmented kernels and store cut parameters only for kernels that use them, limiting storage overhead. Experiments demonstrate improved reconstruction quality on both objects with sharp texture boundaries and general textured objects. Our code is publicly available at https://github.com/lhyfst/CutTex.",
-      "description_zh": "热核纹理 (HKTex) 使用可学习的各向异性热核直接在表面上表示网格外观，避免 UV 接缝和参数化失真。然而，它们近似椭圆形的足迹和逐渐衰减的响应会在锐利的边界上泄漏颜色，从而导致模糊和伪影。 HKTex 使用带符号的颜色残差来补偿这种泄漏，但这样做可能会触发重叠内核之间的补偿更新链，将错误传播到周围区域；限制超出范围的 RGB 值会进一步阻止渐变。我们引入了 CutTex，它可以学习每个内核的切割线，以消除不需要的颜色影响并捕获文本、条形码和高对比度图形中的锐利过渡。 CutTex 不是带符号的颜色残差，而是直接在 [0,1] 中混合学习到的 RGB 颜色。为了保持对这种混合的灵活控制，我们引入了可学习的虚拟高度：较高的内核抑制较低的内核的颜色贡献，从而在不改变几何形状的情况下提供分层控制。我们将 HKTex 的优化调整为增强内核，并仅为使用它们的内核存储剪切参数，从而限制存储开销。实验表明，具有清晰纹理边界的对象和一般纹理对象的重建质量都有所提高。我们的代码可在 https://github.com/lhyfst/CutTex 上公开获取。",
-      "authors": "Heyuan Li, Xiaoning Huang, Shujian Yu, Fan Yang, Xiao Cao, Haolin Liu, Chunchao Guo, Yuda Qiu, Xiaoguang Han",
-      "url": "https://huggingface.co/papers/2612.07945",
-      "score": 0,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "0",
-        "paperId": "2612.07945"
-      }
-    },
-    {
-      "id": "2612.23625",
-      "title": "Finding scientific opportunities for artificial intelligence",
-      "title_zh": "寻找人工智能的科学机会",
-      "description": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation. Among 5,261 records that met our AI readiness criteria and showed limited AI progress, 47.2% showed substantial progress when all scientific methods were considered. Most literature-supported proposals for AI addressed specific scientific subgoals. Task-specific evidence assembled by AI Science Navigator improved ratings of model-generated research plans. Studies of four questions selected from its candidate list yielded measurable performance gains. Our approach makes scientific target selection a systematic, evidence-informed step in AI-driven discovery.",
-      "description_zh": "人工智能 (AI) 主要通过解决预定义的任务来推进科学发展，但确定人工智能可以在哪些方面进一步推进科学知识仍然具有挑战性。我们开发了 AI Science Navigator 来识别科学文献中的研究机会。在 24 个领域的 24,349 条问题记录中，大多数研究计划优先考虑建立学习和验证的条件。在 5,261 条符合我们的人工智能准备标准并显示人工智能进展有限的记录中，当考虑所有科学方法时，47.2% 的记录显示出实质性进展。大多数文献支持的人工智能提案都涉及特定的科学��目标。 AI Science Navigator 收集的特定任务证据提高了模型生成的研究计划的评级。对从候选列表中选出的四个问题的研究产生了可衡量的性能提升。我们的方法使科学目标选择成为人工智能驱动发现中一个系统的、有证据支持的步骤。",
-      "authors": "Zhongxiang Sun, Jiahao Zhao, Haolang Lu, Jiayuan Ding, Qi Li, Liang Pang, Kun Wang, Jun Xu, Ji-Rong Wen",
-      "url": "https://huggingface.co/papers/2612.23625",
-      "score": 16,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "16",
-        "paperId": "2612.23625"
-      }
-    },
-    {
-      "id": "2612.24195",
-      "title": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body",
-      "title_zh": "UniBody：一个解码器足以实现 SAM 3D Body 的无标签加速",
-      "description": "Whole-body 3D human mesh recovery pipelines such as SAM~3D~Body have set a strong standard for accurate 3D reconstruction from a single image. Their accelerated successors have aimed at speeding up this reconstruction without sacrificing accuracy. However, they remain architecturally bottlenecked: by decoupling body and hand estimation, these methods encode two high-resolution hand crops per person, decode them separately, and then combine their outputs through heuristic functions. This per-person branching limits not only the throughput, but also the scaling to multi-person scenes. We present UniBody, a unified, single-decoder design that discards the separate hand decoder and heuristic fusion, feeding tokens from one body crop and two low-resolution hand crops directly into the body decoder. UniBody is distilled from Fast SAM~3D~Body on unlabeled images and reads around a third of the vision tokens, while outperforming or matching its teacher within a small pre-defined margin on all metrics and benchmarks. We demonstrate that single-decoder unification enables aggressive token reductions: UniBody runs 1.8times faster than Fast SAM~3D~Body for one person and 3.1times for 16 (8.9times and 7.5times faster than SAM~3D~Body). It also needs 2.3times less GPU energy per frame than its teacher for one person and 3.3times for 16, exceeding the corresponding speedups, and it processes four people for about the energy that its teacher spends on one. No baseline we evaluate is both more energy-efficient and more accurate.",
-      "description_zh": "全身 3D 人体网格恢复管道（例如 SAM~3D~Body）为从单个图像进行精确 3D 重建设定了强有力的标准。他们的加速后继者的目标是在不牺牲准确性的情况下加快这一重建。然而，它们在架构上仍然存在瓶颈：通过解耦身体和手部估计，这些方法对每个人的两个高分辨率手部作物进行编码，分别对其进行解码，然后通过启发式函数组合它们的输出。这种每人分支不仅限制了吞吐量，还限制了多人场景的扩展。我们提出了 UniBody，一种统一的单解码器设计，它放弃了单独的手部解码器和启发式融合，将来自一个身体裁剪和两个低分辨率手部裁剪的令牌直接输入到身体解码器中。 UniBody 在未标记的图像上从 Fast SAM~3D~Body 中提炼出来，并读取大约三分之一的视觉标记，同时在所有指标和基准上在一个小的预定义范围内优于或匹配其老师。我们证明单解码器统一可以大幅减少令牌：UniBody 对于 1 人来说比 Fast SAM~3D~Body 快 1.8 倍，对于 16 人来说比 Fast SAM~3D~Body 快 3.1 倍（比 SAM~3D~Body 快 8.9 倍和 7.5 倍）。对于一个人来说，它每帧��要的 GPU 能量比老师少 2.3 倍，对于 16 人来说，需要的 GPU 能量比老师少 3.3 倍，超过了相应的加速比，并且它处理四个人的能量大约是老师在一个人身上花费的能量。我们评估的任何基线都比它更节能、更准确。",
-      "authors": "Dara Varam, Taraneh Aminosharieh Najafi, David Atienza",
-      "url": "https://huggingface.co/papers/2612.24195",
-      "score": 2,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "2",
-        "paperId": "2612.24195"
-      }
-    },
-    {
-      "id": "2612.24370",
-      "title": "AstroWM: Recursive World Modeling for Astronomical Transient Forecasting",
-      "title_zh": "AstroWM：天文瞬态预测的递归世界建模",
-      "description": "We present AstroWM, an astronomical world model for transient forecasting. We build a recursive update-predict loop conditioned on elapsed time (when to observe) and observing configuration (how to measure). To sustain this loop as the observation history grows, we continually reconfigure an updatable, bounded memory layer. This memory operates at two timescales: short-term buffering keeps recent contents, while long-term consolidation preserves a summary of the past. The reconfigured memory corrects the predicted state for subsequent forecasts. To explicitly regularize latent dynamics within this loop, we introduce two self-consistency principles: next-hop prediction aligns the predicted state with the next observation-updated state, while multi-hop invariance encourages direct and composed forecasts from the same initial state to agree at the same future time. To evaluate transient forecasting, we establish a benchmark using data from the Zwicky Transient Facility. Across four benchmark tasks, AstroWM achieves superior performance in comparisons involving 21 baselines. Further evaluation shows more stable and consistent latent evolution as the prediction interval increases.",
-      "description_zh": "我们推出 AstroWM，一种用于瞬态预测的天文世界模型。我们构建一个以经过时间（何时观察）和观察配置（如何测量）为条件的递归更新预测循环。为了随着观察历史的增长维持这个循环，我们不断地重新配置一个可更新的、有界的内存层。这种记忆在两个时间尺度上运行：短期缓冲保留最近的内容，而长期整合保留过去的摘要。重新配置的内存会纠正后续预测的预测状态。为了明确地规范该循环中的潜在动态，我们引入了两个自一致性原则：下一跳预测将预测状态与下一个观察更新状态对齐，而多跳不变性鼓励来自相同初始状态的直接和组合预测在相同的未来时间一致。为了评估瞬态预测，我们使用来自兹威基瞬态设施的数据建立了基准。在四个基准任务中，AstroWM 在涉及 21 个基线的比较中实现了卓越的性能。进一步的评估表明，随着预测间隔的增加，潜在演化更加稳定和一致。",
-      "authors": "Jingyi Liu, Ge-Peng Ji, Yulian Wu, Chong-Chong He, Salman Khan, Fahad Shahbaz Khan, Rao Muhammad Anwer",
-      "url": "https://huggingface.co/papers/2612.24370",
-      "score": 5,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "5",
-        "paperId": "2612.24370"
-      }
-    },
-    {
-      "id": "2612.12933",
-      "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
-      "title_zh": "稀疏 MoE 预训练的泊松核注意力初始化",
-      "description": "Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in pretraining as expert sparsity grows under AdamW. We address this issue with a simple, hyperparameter-free multi-scale attention initialization based on the Poisson kernel. Given standard rotary attention, our method initializes rotary query-key biases via RoPE's frequency hierarchy into local-to-global lookback windows across heads, and rescales each head's output projection to match the initial variance of uniform attention. On a 5B-parameter MoE activating 8 of 512 routed experts per token, our initialization reaches the 20k-step validation loss of standard, local-convolution, and auxiliary-loss baselines using 39%, 26%, and 18% fewer tokens, respectively. It also activates attention across all layers and keeps shallow experts actively learning without altering the model architecture or training objective. This approach is motivated by our finding that in bias-free rotary attention, purely positional scoring starts at a zero-gradient saddle point that deeper layers escape first. Once deeper layers monopolize local context, earlier attention layers stay idle and pass only single-token inputs to shallow experts, starving them of learnable signal.",
-      "description_zh": "稀疏专家混合 (MoE) 架构极大地提高了语言模型的扩展性，但随着 AdamW 下专家稀疏性的增长，我们观察到浅层中的路由专家会在预训练中停止更新并提前收缩。我们通过基于泊松核的简单、无超参数的多尺度注意力初始化来解决这个问题。给定标准旋转注意力，我们的方法通过 RoPE 的频率层次结构将旋转查询键偏差初始化为跨头的局部到全局回溯窗口，并重新调整每个头的输出投影以匹配均匀注意力的初始方差。在每个令牌激活 512 个路由专家中的 8 个的 5B 参数 MoE 上，我们的初始化达到了标准、��部卷积和辅助损失基线的 20k 步验证损失，使用的令牌分别减少了 39%、26% 和 18%。它还激活了所有层的注意力，并使浅层专家在不改变模型架构或训练目标的情况下积极学习。这种方法的动机是我们发现在无偏差旋转注意力中，纯粹的位置评分从零梯度鞍点开始，更深的层首先逃逸。一旦更深的层垄断了局部上下文，早期的注意力层就会保持空闲状态，只将单标记输入传递给浅层专家，使他们缺乏可学习的信号。",
-      "authors": "Jiang Wu, Yutong Song, Hongbo Wang, Guanghe Cao, Jeff Lei Liang",
-      "url": "https://huggingface.co/papers/2612.12933",
-      "score": 3,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "3",
-        "paperId": "2612.12933"
-      }
-    },
-    {
-      "id": "2612.24780",
-      "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
-      "title_zh": "无限 SVG 作品：Trace On - 将视觉世界投影到 SVG-Anything",
-      "description": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic. Through fine-grained visual perception, Unlimited SVG accurately localizes visual elements even in crowded scenes, capturing shapes, colors, text, and fine lines across the canvas. Building on this perception, explicit visual logic organizes visual elements into interpretable graphical primitives and compositional layers, making their attributes and spatial relationships explicit. To develop these capabilities, we employ a quality-guided recursive improvement framework that combines rendering-based verification, positive-negative feedback learning, and reinforcement learning. We further introduce Unlimited SVG Bench, covering 500 images across 15 visual categories with 22,796 fine-grained evaluation questions. Unlimited SVG achieves an overall score of 68.6, outperforming Claude Opus 5.5 (46.6) and Qwen4 Max (45.8) and ranking behind only GPT-6.2 Astra (77.7) and Gemini 4 Carbon (76.4). The project page is available at~https://unlimited-svg.github.io.",
-      "description_zh": "我们引入了 Unlimited SVG，这是一种具有 0.5B 活动参数的 3B 专家混合 (MoE) 模型，可将复杂的视觉世界投影到结构化的 SVG 表示中。为了实现这一目标，我们的方法提供了两个核心功能：细粒度的视觉感知和明确的视觉逻辑。通过细粒度的视觉感知，Unlimited SVG 即使在拥挤的场景中也能准确定位视觉元素，捕获画布上的形状、颜色、文本和细线。建立在这种感知的基础上，显式视觉逻辑将视觉元素组织成可解释的图形基元和组合层，使它们的属性和空间关系变得明确。为了开发这些功能，我们采用了质量引导的递归改进框架，该框架结合了基于渲染的验证、正负反馈学习和强化学习。我们进一步引入了 Unlimited SVG Bench，涵盖 15 个视觉类别的 500 张图像，以及 22,796 个细粒度评估问题。 Unlimited SVG 的总体得分为 68.6，优于 Claude Opus 5.5 (46.6) 和 Qwen4 Max (45.8)，仅落后于 GPT-6.2 Astra (77.7) 和 Gemini 4 Carbon (76.4)。项目页面位于~https://unlimited-svg.github.io。",
-      "authors": "Fanfan Liu, Youyang Yin, Mingxin Huang, Jinyue Chen, Xin Zhao, Kangheng Lin, Yichen Zhang, Zefeng Zhang, Shuaiyi Nie, Zhenyu Zhang, YY",
-      "url": "https://huggingface.co/papers/2612.24780",
-      "score": 5,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "5",
-        "paperId": "2612.24780"
-      }
-    },
-    {
-      "id": "2612.24932",
-      "title": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
-      "title_zh": "循环 Delta N 元语法：作为正向写入 N 元语法存储器的地址进行复述",
-      "description": "Delta N-gram (arXiv:2610.31125) showed that a language model can write new facts into a sparse N-gram table with forward passes alone while keeping backbone weights frozen; the challenge is reading a fact back without repeating its write-time phrasing. We close the loop by using autoregressive generation as the memory address. In Looped Delta N-gram, a frozen backbone encodes evidence in 128-token blocks and writes bounded vectors into normalized 1-3-gram rows under a frequency-scaled radial cap and a differentiable frequency-priced quadratic program with budget B. At question time, with no evidence in context, a recite-then-answer readout restates supporting facts; each generated token forms the next 1-3-gram address before decoder layer 2, pulling stored continuations into the residual stream. We formalize the discounted least-squares write family, the budget's cross-row competition Jacobian, Bucket-Delta as bucket-local linear delta-attention, and a frozen expert-code fallback via binary cosine equivalence and a bivariate-normal surrogate. On frozen Qwen3-8B across 3,095 unseen questions, Mean-Slot answers 499/1,307 memory questions vs. 21 closed-book and 916 full-context (53.4% of full-context memory gain), outperforming direct readout by 17.5 pp and full context on two-hop bAbI QA2 (66.7% vs. 40.0%), with unwritten-text drift within check lines overall (0.0037 nats/token, 2.16% flips). Frozen-checkpoint diagnostics reveal a single-write vs. 16-round overwrite trade-off (Bucket-Delta 95.8% vs. Mean-Slot 25.0%) and isolate the three-condition failure boundary on natural text (HotpotQA, LoCoMo, 35,000-write chain). On Qwen3.8-Flash-Next's native table, the loop lifts memory answers from 38 closed-book to 135/1,307 (9.1% of the 1,065 net full-context gain from 38 to 1,103), with weaker 2%-step writes, above-line drift (0.0211 / 5.89%), and replicated HotpotQA derailment (38 -> 29/97).",
-      "description_zh": "Delta N-gram (arXiv:2610.31125) 表明，语言模型可以仅通过前向传递将新事实写入稀疏 N-gram 表，同时保持主干权重冻结；挑战在于读回一个事实而不重复其写入时的措辞。我们通过使用自回归生成作为内存地址来关闭循环。在 Looped Delta N-gram 中，冻结主干将证据编码为 128 个令牌块，并将有界向量写入归一化的 1-3-gram 行，并采用频率缩放径向上限和预算为 B 的可微频率定价二次程序。在提问时，在上下文中没有证据的情况下，先背诵然后回答的读数会重述支持事实；每个生成的令牌在解码器第 2 层之前形成下一个 1-3-gram 地址，将存储的延续拉入剩余流。我们将折扣最小二乘写入系列、预算的跨行竞争雅可比行列式、Bucket-Delta 形式化为存储桶局部线性增量注意力，以及通过二元余弦等价和二元正态代理的冻结专家代码回退。在冻结的 Qwen3-8B 上，跨越 3,095 个未见过的问题，Mean-Slot 回答了 499/1,307 个记忆问题，对比 21 个闭卷和 916 个全上下文（全上下文记忆增益的 53.4%），在两跳 bAbI QA2 上比直接读出高 17.5 pp 和完整上下文（66.7% 对 40.0%），总体检查线内的未书写文本漂移（0.0037 nats/token，2.16% 翻转）。冻结检查点诊断揭示了单次写入与 16 轮覆盖的权衡（Bucket-Delta 95.8% 与 Mean-Slot 25.0%），并隔离自然文本上的三条件故障边界（HotpotQA、LoCoMo、35,000 写入链）。在 Qwen3.8-Flash-Next 的本机表上，循环将内存答案从 38 个闭卷提升到 135/1,307（1,065 个净全上下文增益的 9.1% 从 38 提升到 1,103），2% 步长写入较弱，线上漂移 (0.0211 / 5.89%) 和复制的 HotpotQA 脱轨 (38 -> 29/97）。",
-      "authors": "Hao Wu",
-      "url": "https://huggingface.co/papers/2612.24932",
-      "score": 3,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "3",
-        "paperId": "2612.24932"
-      }
-    },
-    {
-      "id": "2612.24999",
-      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
-      "title_zh": "灵巧操作的分层策略学习：现状与未来",
-      "description": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent years, simulation-based reinforcement learning, learning from demonstration, and foundation models such as vision-language-action (VLA) models and world action models (WAMs) have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have rarely examined them from a system perspective. This survey divides a dexterous manipulation system into System~2 for task decision-making, System~1 for motion generation, and System~0 for contact execution. We review representative methods at each layer and the interfaces linking adjacent layers, then examine how task annotations, motion trajectories and contact data support training at each layer. On this basis, we put forward three views: a dexterous manipulation system should be layered by responsibility and feedback-loop structure, with System~1 and System~0 separated by the interaction-feedback loop and System~2 and System~1 separated by responsibility; the capability bottleneck of dexterous manipulation is moving down from task understanding at the upper layers to contact execution at the lowest layer; and contact data will become the key resource constraining further progress. Finally, we discuss the construction of a reusable contact-execution layer and the corresponding data and evaluation infrastructure, with the aim of informing future research.",
-      "description_zh": "多指灵巧手以人手为模型，可以直接重复使用为人手设计的工具和操纵策略，因此无论安装在仿人机器人还是机器人手臂上，都被视为通用实体操纵的关键末端执行器。近年来，基于模拟的强化学习、演示学习以及视觉-语言-动作（VLA）模型和世界动作模型（WAM）等基础模型都推动了灵巧操作的发展。然而，这些工作作用于系统的不同层面，现有的调查很少从系统的角度来审视它们。本次调查将灵巧操纵系统分为用于任务决策的System~2、用于运动生成的System~1和用于接触执行的System~0。我们回顾了每一层的代表性方法以及连接相邻层的接口，然后检查任务注释、运动轨迹和接触数据如何支持每一层的训练。在此基础上，我们提出了三种观点：灵巧的操控系统应该由责任和反馈环结构分层，System~1和System~0由交互反馈环分开，System~2和System~1由责任分开；灵巧操控的能力瓶颈正在从上层的任务理解下移到最底层的接触执行；而联系人数据将成为制约进一步进展的关键资源。最后，我们讨论了可重用的接触执行层以及相应的数据和评估基础设施的构建，旨在为未来的研究提供信息。",
-      "authors": "Yunsong Zhou, Kailin Li, Xiaosong Jia, Xuekun Jiang, Hangxu Liu, Chaojian Shi, Kaipeng Fang, Jinchuan Shi, Kaifeng Zhang, Yunzhe Pan, Guanqi He, Xinyu Chen, Letian Wang, Jianyu Chen, Lixin Xu, Hongyang Li, Dong Wang, Lue Fan, Lixin Yang, Hongzi Zhu, Minyi Guo, Cewu Lu, Junchi Yan, Yugang Jiang, Zhaoxiang Zhang, Bin Zhao, Weinan Zhang",
-      "url": "https://huggingface.co/papers/2612.24999",
-      "score": 12,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "12",
-        "paperId": "2612.24999"
-      }
-    },
-    {
-      "id": "2612.21700",
-      "title": "Connecting the Dots: Turning Video Collections into Illustrated Learning Reports",
-      "title_zh": "连接点：将视频集转变为图解学习报告",
-      "description": "Video understanding systems answer questions about individual videos and retrieve evidence across large collections. Learning from educational collections requires coherent, illustrated resources that connect dispersed knowledge. Generating such reports presents two challenges: organizing this dispersed knowledge and recovering fine-grained visual evidence, such as boardwork and example explanations. To address these challenges, we introduce Educational Video Agent (EVA), a multimodal deep research framework with two complementary agents. The Memorizer dynamically synthesizes concepts, derivations, and examples scattered across videos into a source-linked hierarchy that serves as both a knowledge memory and an evolving report outline. Guided by this memory, the Researcher generates the report while selectively revisiting original video segments and frames to recover fine-grained visual evidence missing from the memory. To evaluate this task, we introduce Video2ReportBench, comprising 240 educational video collections with independently constructed, source-localized knowledge references and exam questions. On Video2ReportBench, EVA achieves 100.0%, 90.9%, and 73.1% overall preference over adapted STORM, AutoSurvey, and WebWeaver, respectively. Shared memory boosts knowledge coverage by +6.18 percentage points, and up to +10.36 pp on highly complementary collections, while transferring across writer models. Just-intime source inspection and visual presentation earn 64.6% and 93.9% preference over their respective ablations. Across 14 model readers, reports generated with memory improve average exam accuracy by 7.14 percentage points over reports generated without memory.",
-      "description_zh": "视频理解系统回答有关单个视频的问题并检索大量视频中的证据。从教育馆藏中学习需要连贯的、有插图的资源来连接分散的知识。生成此类报告面临两个挑战：组织这些分散的知识并恢复细粒度的视觉证据，例如木板和示例解释。为了应对这些挑战，我们引入了教育视频代理（EVA），这是一个具有两个互补代理的多模式深度研究框架。 Memorizer 动态地将分散在视频中的概念、推导和示例合成到源链接的层次结构中，该层次结构既充当知识存储器又充当不断发展的报告大纲。在这种记忆的指导下，研究人员生成报告，同时有选择地重新访问原始视频片段和帧，以恢复记忆中丢失的细粒度视觉证据。为了评估这项任务，我们引入了 Video2ReportBench，其中包含 240 个教育视频集，其中包含独立构建的、源本地化的知识参考和考试问题。在 Video2ReportBench 上，EVA 比改编后的 STORM、AutoSurvey 和 WebWeaver 分别获得了 100.0%、90.9% 和 73.1% 的总体偏好。共享内存将知识覆盖率提高了 6.18 个百分点，在高度互补的集合上提高了 10.36 个百分点，同时跨编写器模型进行了传输。及时源检查和视觉呈现比各自的消融获得了 64.6% 和 93.9% 的偏好。在 14 个模型阅读器中，使用内存生成的报告比不使用内存生成的报告将平均检查准确度提高了 7.14 个百分点。",
-      "authors": "Zhengyang Liang, Ming Li, Kun Zhu, Lizi Liao",
-      "url": "https://huggingface.co/papers/2612.21700",
       "score": 6,
       "meta": {
         "source": "huggingface",
         "upvotes": "6",
-        "paperId": "2612.21700"
+        "paperId": "2612.15111"
       }
     }
   ]
