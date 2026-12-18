@@ -1,231 +1,231 @@
 {
   "source": "huggingface",
-  "updatedAt": "2026-12-17T23:02:46.307Z",
+  "updatedAt": "2026-12-18T23:02:55.008Z",
   "count": 15,
   "items": [
     {
-      "id": "2612.25282",
-      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-      "title_zh": "RoVerRSI：通过批量数据流中的噪声反馈进行滚动验证的递归自我改进",
-      "description": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs and operating conditions change. Providing high-quality feedback for such ongoing evolution can require costly human review or specialized evaluation infrastructure. A more natural choice is to leverage feedback that is generated through everyday user and system interactions and can reflect the evolving needs and conditions of the deployment environment. Yet these readily available signals are often noisy, e.g., incomplete, inconsistent, or incorrect. Although many RSI methods have demonstrated gains by repeatedly optimizing agents against reliable feedback on fixed task sets, applying the same process to noisy feedback can reward a modification for reproducing an error in the feedback that motivated it, even when it does not help on subsequent tasks. To tackle the challenge of continual improvement from noisy feedback, we introduce RoVeRSI in this work, a ROlling-VErified workflow for Recursive Self-Improvement. RoVeRSI proposes changes from incoming feedback and evaluates their effects on subsequent tasks that did not inform their generation or selection. Evidence accumulated across these tasks guides merging, while continued verification of merged changes supports their retention, revision, or removal. Both learning and verification use the same noisy feedback stream, without requiring a separate source of clean supervision. Experiments on an internal industrial dataset and a public continual-learning benchmark show that \\roversi can evolve incrementally as new batches of noisy feedback arrive, achieving higher held-out performance than the evaluated RSI baselines while preserving most of its clean-feedback gains.",
-      "description_zh": "递归自我改进 (RSI) 使 AI 代理能够利用行为反馈来修改自己的配置，从而提供一条以更少的手动工程实现自动改进的途径。在工业系统中，随着用户需求和操作条件的变化，这种改进必须继续下去。为这种持续的发展提供高质量的反馈可能需要昂贵的人工审查或专门的评估基础设施。更自然的选择是利用通过日常用户和系统交互生成的反馈，并且可以反映部署环境不断变化的需求和条件。然而，这些容易获得的信号通常是有噪声的，例如不完整、不一致或不正确。尽管许多 RSI 方法已经通过针对固定任务集上的可靠反馈反复优化代理来展示收益，但将相同的过程应用于嘈杂的反馈可以奖励在激励它的反馈中重现错误的修改，即使它对后续任务没有帮助。为了应对噪音反馈带来的持续改进的挑战，我们在这项工作中引入了 RoVereRSI，这是一种用于递归自我改进的滚动验证工作流程。 RoVerRSI 根据传入的反馈提出更改，并评估它们对后续任务的影响，而这些任务不会通知其生成或选择。这些任务中积累的证据指导合并，而对合并更改的持续验证支持它们的保留、修订或删除。学习和验证都使用相同的噪声反馈流，而不需要单独的干净监督源。对内部工业数据集和公共持续学习基准的实验表明，随着新一批噪声反馈的到来，\\roversi 可以逐步发展，实现比评估的 RSI 基线更高的保留性能，同时保留大部分干净反馈增益。",
-      "authors": "Hui Liu, Ziwei Wu, Ziwei Dong, Yan Han, Juanhui Li, Xing Wu, Hongye Sun, Rui Mao, Zhiji Liu, Qi He",
-      "url": "https://huggingface.co/papers/2612.25282",
-      "score": 9,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "9",
-        "paperId": "2612.25282"
-      }
-    },
-    {
-      "id": "2612.21142",
-      "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
-      "title_zh": "在开放式计算机架构设计上评估人工智能代理",
-      "description": "Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has to beat strong existing designs in simulation, and finding such a design takes domain expertise. Can AI agents produce designs as strong as the best known designs? Answering this question requires a benchmark, and building such a benchmark faces three challenges: published designs appear in the training data of LLMs, agents exploit loopholes in the evaluation, and each task takes heavy engineering to construct. To address these challenges, we present ArchEval Infrastructure, a research tool with which task authors can specify design tasks. Using ArchEval Infrastructure, PhD students in computer architecture built ArchEval-Bench, a suite of fifteen tasks in ten areas of computer architecture, most of which compare agents against published baselines and against improved baselines that the agents cannot have seen.\n  We evaluate six off-the-shelf coding agents on ArchEval-Bench and make two observations. Our first finding is that today's agents are better coders than architects. Agents produce correct designs in most runs and beat the published baselines in up to two thirds of their runs, but no agent beats the improved baselines in more than half of its runs. Our second finding is that AI assistance makes it feasible for a small team to build a rigorous architecture benchmark. Coding agents did most of the engineering for each task, and automated checks closed most loopholes before any agent ran. In architecture research, we suggest that researchers let agents write the code but keep guiding the design themselves.\n  Project website: https://comp-archeval.org.",
-      "description_zh": "自主人工智能代理正在改变软件工程，但架构设计对于代理来说更加困难。设计必须在模拟中击败强大的现有设计，而找到这样的设计需要领域专业知识。人工智能代理能否产生与最著名的设计一样强大的设计？回答这个问题需要一个基准，而构建这样的基准面临三个挑战：已发表的设计出现在LLM的训练数据中，代理利用评估中的漏洞，以及每项任务都需要繁重的工程来构建。为了应对这些挑战，我们推出了 ArchEval 基础设施，这是一种研究工具，任务作者可以使用它来指定设计任务。使用 ArchEval 基础设施，计算机架构专业的博士生构建了 ArchEval-Bench，这是计算机架构十个领域的一套包含 15 个任务的套件，其中大多数任务将代理与已发布的基线以及代理无法看到的改进基线进行比较。\n  我们在 ArchEval-Bench 上评估了六种现成的编码代理，并做出了两项观察。我们的第一个发现是，今天的代理是比架构师更好的编码员。智能体在大多数运行中产生了正确的设计，并在多达三分之二的运行中击败了已发布的基线，但没有一个智能体在��过一半的运行中击败了改进的基线。我们的第二个发现是，人工智能辅助使小团队可以构建严格的架构基准。编码代理完成了每项任务的大部分工程设计，并且在任何代理运行之前自动检查堵住了大部分漏洞。在架构研究中，我们建议研究人员让智能体编写代码，但继续自己指导设计。\n  项目网站：https://comp-archeval.org。",
-      "authors": "Chenyu Wang, Zishen Wan, Andrew Cheng, Minxing Chu, Steven Dillmann, Haebin Do, Varun Gohil, Haiyue Ma, Jeffrey Ma, Shvetank Prakash, Zhenting Qi, Jiahe Shi, Genhao Zhang, Yichong Zhang, Yiwei Zhao, David Brooks, Gu-Yeon Wei, Abraham Gonzalez, Akanksha Jain, Parthasarathy Ranganathan, Yilun Du, Vijay Janapa Reddi",
-      "url": "https://huggingface.co/papers/2612.21142",
-      "score": 2,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "2",
-        "paperId": "2612.21142"
-      }
-    },
-    {
-      "id": "2612.25388",
-      "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
-      "title_zh": "保幅判别器实现高效 GAN",
-      "description": "GANs are appealing because they generate sharp images with a single forward execution. Recent works have stabilized GAN training, but FID may still plateau on diverse datasets like ImageNet-256 even as training remains stable. We identify severe growth of discriminator activation magnitudes as a hidden pathology accompanying this plateau. Our analysis shows that adversarial training permits the discriminator to increase empirical real-fake separation by amplifying already-discriminative responses, without necessarily improving the underlying representation. Motivated by this observation, we redesign R3GAN's network components to preserve activation magnitudes statistically. Across a roadmap of configurations, we perform diagnostic ablations showing that the gains depend primarily on the discriminator redesign. We train all generators and discriminators from scratch, without pretrained discriminator features. The resulting R3GAN2 models reach FIDs of 2.12 with 17M parameters, 1.60 with 61M, and 1.52 with 131M on class-conditional ImageNet-256. At 1 NFE, this is substantially more efficient than competing diffusion and autoregressive methods, and than prior GAN baselines too (e.g., 10x fewer parameters than StyleGAN-XL for similar FID). We also train directly in pixel space, achieving FIDs of 1.65 on CIFAR-10 and 2.19 on FFHQ 256x256, where our generator achieves comparable FID to StyleGAN-XL with fewer than half as many parameters. In sum, identifying and removing this discriminator magnitude pathology yields a new SOTA in FID/parameter efficiency for GANs. Code: https://github.com/brownvc/R3GAN2",
-      "description_zh": "GAN 很有吸引力，因为它们通过一次前向执行即可生成清晰的图像。最近的工作已经稳定了 GAN 训练，但即使训练保持稳定，FID 也可能在 ImageNet-256 等不同数据集上保持稳定。我们将鉴别器激活幅度的严重增长视为伴随该平台的隐藏病理学。我们的分析表明，对抗性训练允许判别器通过放大已经具有判别性的反应来增加经验性的真假分离，而不必改善潜在的表征。受这一观察的启发，我们重新设计了 R3GAN 的网络组件，以统计方式保留激活幅度。在配置路线图上，我们执行诊断消融，表明增益主要取决于鉴别器的重新设计。我们从头开始训练所有生成器和鉴别器，没有预先训练鉴别器特征。在类条件 ImageNet-256 上，生成的 R3GAN2 模型在 17M 参数下达到 FID 2.12，在 61M 参数下达到 1.60，在 131M 参数下达到 1.52。在 1 NFE 下，这比竞争扩散和自回归方法以及之前的 GAN 基线更有效（例如，对于类似的 FID，参数比 StyleGAN-XL 少 10 倍）。我们还直接在像素空间中进行训练，在 CIFAR-10 上实现了 1.65 的 FID，在 FFHQ 256x256 上实现了 2.19 的 FID，其中我们的生成器以不到一半的参数实现了与 StyleGAN-XL 相当的 FID。总之，识别并消除这种鉴别器幅度病理学可以为 GAN 的 FID/参数效率带来新的 SOTA。代码：https://github.com/brownvc/R3GAN2",
-      "authors": "Nick Yiwen Huang, Jackson Woodleigh, Aaron Gokaslan, Xinjie Yi, James Tompkin",
-      "url": "https://huggingface.co/papers/2612.25388",
-      "score": 7,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "7",
-        "paperId": "2612.25388"
-      }
-    },
-    {
-      "id": "2612.24873",
-      "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
-      "title_zh": "内存使生物医学人工智能体能够持续改进",
-      "description": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience. This challenge is particularly prominent in biomedical science, where feedback is often missing, noisy or delayed, and where apparently plausible analytical decisions may only be shown to be incorrect through later independent or experimental validation. An agent must therefore decide what to keep from its experience before knowing whether it was correct. Here we introduce Distilled Memory Evolution (DiME), an external memory with which fixed language-model agents continually improve from scientific experience, without model retraining or correct-answer labels. DiME scores each attempt with a language model that never sees the answer and distils well-supported experience into human-readable principles that describe analysis strategies and checks rather than answers. On BioMysteryBench's open-ended bioinformatics problems on real data, DiME raises Claude Opus 5.5 to 85.6%, above the best leaderboard entry, Claude Fable 5.2 (83.7%), and lifts DeepSeek V4.1 Flash from 67.8% to 76.7%. Gains hold on six further benchmarks, and memory transfers between agents. In Crohn's disease, principles learned on practice tasks change how the same agent analyses a published study's unseen data, and blinded experts prefer its interpretations to those made without DiME. Most drug targets it nominates keep their direction of change in an independent cohort of over 3,000 patients. Because the memory is readable and checkable, DiME could help agents accumulate methodology in biomedical and other sciences where confirmation comes late.",
-      "description_zh": "科学研究是一项累积的努力，每次调查都会产生方法论知识，为下一次调查提供信息。然而，当前的人工智能科学代理基本上都是从头开始每项调查，并且从自己的经验中可靠地积累能力的能力有限。这一挑战在生物医学科学中尤为突出，因为反馈经常缺失、有噪音或延迟，而且看似合理的分析决策可能只能通过后来的独立或实验验证来证明是不正确的。因此，在知道经验是否正确之前，代理人必须决定从其经验中保留什么。在这里，我们介绍蒸馏记忆进化（DiME），这是一种外部记忆，固定语言模型智能体可以利用它从科学经验中不断改进，而无需模型重新训练或正确答案标签。 DiME 使用永远看不到答案的语言模型对每次尝试进行评分，并将得到充分支持的经验提炼成人类可读的原则，描述分析策略和检查而不是答案。在 BioMysteryBench 的真实数据开放式生物信息学问题上，DiME 将 Claude Opus 的成绩提高了 5.5% 至 85.6%，高于排行榜上最好的 Claude Fable 5.2 (83.7%)，并将 DeepSeek V4.1 Flash 从 67.8% 提升至 76.7%。六个进一步的基准测试以及代理之间的内存传输都取得了进展。在克罗恩病中，在实践任务中学到的原理改变了同一个代理分析已发表的研究中看不见的数据的方式，并且盲目的专家更喜欢它的解释而不是没有 DiME 的解释。它提名的大多数药物靶标在超过 3,000 名患者的独立队列中都保持着变化的方向。由于内存是可读和可检查的，DiME 可以帮助智能体积累生物医学和其他科学领域的方法论，而这些科学的确认是较晚的。",
-      "authors": "Chen Jin, Kexin Xu, Hossein A. Rahmani, Mozhgan Saeidi, Colleen McGregor, Chloe Hyun-Jung Lee, David Fawkner-Corbett, Chaeeun Lee, Meng Zhou, Liqun Zhao, Jamie Albert Park, Yishu Malhotra, Amrutha Saseendran, Emine Yilmaz, Dino Oglic, Tom Diethe, Chris Rands, Sergio Arredondo, Greet De Baets, Daniel Muthas, Daniel J. B. Marks, Daniel C. Alexander, Mihaela van der Schaar, Agne Antanaviciute, Ryutaro Tanno, Philip Teare",
-      "url": "https://huggingface.co/papers/2612.24873",
-      "score": 2,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "2",
-        "paperId": "2612.24873"
-      }
-    },
-    {
-      "id": "2612.15943",
-      "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
-      "title_zh": "展望未来，说一次：从长期视觉谜题的特权求解器计划中提取的潜在推理",
-      "description": "Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning incurs thousands of tokens per move, and fine-tuning agents to write out their reasoning generalizes poorly. Latent reasoning is far cheaper, yet it is unclear what latent steps should contain, and agents often ignore them. In puzzles and games, however, the correct reasoning is available during training: the game engine knows the true state, and an exact solver knows the optimal plan. We introduce PLAR, which distills this privileged reasoner into the latent reasoning of a visual agent. Each group of latents is trained to decode the board after one more planned move, forming a multi-step lookahead. A latent bottleneck, an attention mask that lets the action attend only to the latents, forces the agent to act through it. For puzzles that show the full board only on the first screen, such as a maze whose map is visible at the start but afterwards only around the agent, a few latents are carried across moves as a memory, and reinforcement learning refines the agent on its own play. On harder puzzles unseen in training, PLAR with Qwen3-VL-4B reaches 60% success with only 10 latents per move, versus 49% for action-only fine-tuning and 32% for a text world model writing 486 tokens per move, and outperforms latent reasoning without step targets (e.g., Coconut) and latents that predict future screen features, across five models from three families. With the same number of latents, the gain comes from looking ahead: latents that only encode the current board help little, and success grows with more lookahead steps at test time. On memory puzzles, the memory raises success from 34% to 72% over the same training without it, and reinforcement learning lifts the harder puzzles from 60% to 67%.",
-      "description_zh": "视觉语言智能体在行动前推理时可以更好地解决长视野视觉难题，但明确的推理每次移动都会产生数千个标记，而微调智能体以写出推理的概括性很差。潜在推理的成本要低得多，但尚不清楚潜在步骤应包含哪些内容，并且智能体经常忽略它们。然而，在谜题和游戏中，训练期间可以进行正确的推理：游戏引擎知道真实状态，并且精确的求解器知道最佳计划。我们引入 PLAR，它将这种特权推理机提炼为视觉代理的潜在推理。每��潜伏者都经过训练，在一次计划好的移动后解码棋盘，形成多步前瞻。潜在的瓶颈，即让行动只关注潜在的注意力掩模，迫使代理通过它采取行动。对于仅在第一个屏幕上显示整个棋盘的谜题，例如地图在开始时可见但随后仅在智能体周围可见的迷宫，一些潜在变量会作为记忆跨动作进行，强化学习会根据智能体自身的玩法来完善智能体。在训练中未见过的更难的难题上，使用 Qwen3-VL-4B 的 PLAR 在每次移动仅 10 个潜在变量的情况下达到了 60% 的成功率，而仅动作微调的成功率为 49%，每次移动写入 486 个标记的文本世界模型的成功率为 32%，并且在来自三个系列的五个模型中，其性能优于��有步骤目标（例如椰子）和预测未来屏幕特征的潜在推理的潜在推理。在相同数量的潜在变量的情况下，增益来自于前瞻：仅对当前板进行编码的潜在变量几乎没有帮助，并且成功会随着测试时更多的前瞻步骤而增长。在记忆谜题中，与没有记忆的相同训练相比，记忆将成功率从 34% 提高到 72%，强化学习将更难的谜题从 60% 提升到 67%。",
-      "authors": "Amirhossein Abaskohi, Yuhang He, Neel Joshi, Peter West, Giuseppe Carenini, Vibhav Vineet",
-      "url": "https://huggingface.co/papers/2612.15943",
-      "score": 3,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "3",
-        "paperId": "2612.15943"
-      }
-    },
-    {
-      "id": "2612.25636",
-      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
-      "title_zh": "Apriel Agent 预览：企业代理的高效后期培训",
-      "description": "We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget (approximately 12,500 GPU-hours) while retaining the base model's broader capabilities. Our approach focuses on choosing the right tasks and maximizing their supervision signal. We use AutoSynthData, an agentic task generation pipeline that creates verifiable problems targeting specific capability gaps, prioritizing tasks with controlled difficulty to maximize the learnable signals. Using tasks with different difficulties, we stage training so that harder and more specialized tasks build on a shared foundation. Distillation and merging then combine specialist improvements into one model. Apriel Agent outperforms Gemma on single- and cross-application workflows, policy-governed customer service, knowledge-grounded technical support, and spreadsheet analysis. Across workflow automation, enterprise operations, and customer service benchmarks, it surpasses both a peer-sized and a much larger Western open-weight model while retaining Gemma's broader capabilities on control evaluations. We release the model weights under the MIT license alongside an interactive playground for testing Apriel Agent on enterprise applications.",
-      "description_zh": "我们引入了 Apriel Agent Preview，这是一个从 google/gemma4-26B-A4B-it 进行后训练的开放式企业代理。我们的训练后配方可以在适度的计算预算（大约 12,500 GPU 小时）的情况下增强企业性能，同时保留基础模型更广泛的功能。我们的方法侧重于选择正确的任务并最大化它们的监督信号。我们使用 AutoSynthData，这是一种代理任务生成管道，它可以针对特定的能力差距创建可验证的问题，对难度可控的任务进行优先级排序，以最大化可学习信号。我们利用具有不���难度的任务，分阶段进行培训，以便在共同的基础上构建更困难、更专业的任务。然后进行蒸馏和合并，将专业改进整合到一个模型中。 Apriel Agent 在单一和跨应用程序工作流程、策略管理的客户服务、基于知识的技术支持和电子表格分析方面优于 Gemma。在工作流程自动化、企业运营和客户服务基准方面，它超越了同行规模和更大的西方开放权重模型，同时保留了 Gemma 在控制评估方面更广泛的能力。我们在 MIT 许可下发布了模型权重��并提供了一个交互式游乐场，用于在企业应用程序上测试 Apriel Agent。",
-      "authors": "Shruthan Radhakrishna, Esakkivel Esakkiraja, Masoud Hashemi, Khalil Slimi, Akintunde Oladipo, Pulkit Pattnaik, Kelechi Ogueji, Jagath Sai Narayana Kakaraparty, Shashank Maiya, Saloni Mittal, Avi Bhattacharya, Dhruv Jhamb, Sagar Davasam, Aman Tiwari, Akshay Kalkunte, Jash Shah, Tara Bogavelli, Hoang Nguyen, Nishanth Madhusudhan, Vishal Juneja, Anusha Nadigepu, Graciella Hu, Sai Rajeswar Mudumba, Nitin Aggarwal, Sridhar Krishna Nemala, Srinivas Sunkara",
-      "url": "https://huggingface.co/papers/2612.25636",
-      "score": 23,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "23",
-        "paperId": "2612.25636"
-      }
-    },
-    {
-      "id": "2612.27029",
-      "title": "Fast Weight External Memory",
-      "title_zh": "快速称重外部存储器",
-      "description": "Language models memorize vast amounts of world knowledge in their parameters during training. Yet they cannot form new memories or learn continually from experience. We propose a method for augmenting pretrained language models with an external neural memory via fast weight programming. Experiments on long-context benchmarks show that our fast weight memory allows fixed-window language models to recall evicted information across long horizons without test-time gradients, enabling efficient, constant-memory inference. We openly release our code and weights at https://github.com/sdkyuanpanda/FWEM",
-      "description_zh": "语言模型在训练期间在其参数中记住大量的世界知识。然而他们无法形成新的记忆或不断地从经验中学习。我们提出了一种通过快速权重编程使用外部神经记忆增强预训练语言模型的方法。长上下文基准测试表明，我们的快速权重记忆允许固定窗口语言模型在长范围内回忆被逐出的信息，而无需测试时间梯度，从而实现高效、恒定记忆的推理。我们在 https://github.com/sdkyuanpanda/FWEM 公开发布我们的代码和权重",
-      "authors": "Samuel Yuan, Hongning Wang, Kaku Benti",
-      "url": "https://huggingface.co/papers/2612.27029",
-      "score": 2,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "2",
-        "paperId": "2612.27029"
-      }
-    },
-    {
-      "id": "2612.26372",
-      "title": "Online Context Distillation: Learning from a Single Forward Pass",
-      "title_zh": "在线上下文蒸馏：从单个前向传递中学习",
-      "description": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called online-context-distillation that simultaneously learns a LoRA adapter at the same time as serving inference in an online fashion. Initially we keep a document in-context, then as queries arrive we mask those (document) tokens in the attention computation and use the block-wise residual as the target for ridge regression. By using a fused kernel we are able to simultaneously perform inference with the document in-context but doing direct adapter updates, thus keeping the VRAM and compute to a minimum during the training phase. Thus, we learn the adapter using predominantly a single forward pass (something that would be performed anyway as part of normal inference serving), eliminating the need for a separate training infrastructure. Across 3 classification tasks using Mistral-7B, our method reaches 81.6% accuracy with 10% document-free passes, compared with 81.9% with the document in-context. During training, our fused kernel cost ~4% more compute than the pure inference pass on vLLM. But already after ~50 requests, the model is close to convergence and the document can be removed from in-context and purely be served as an adapter. After which point our method is 26.6%-46.9% cheaper than a statically KV-cached document, and 75.5%-90% cheaper under more realistic production cache-hit scenarios. This means that the training is breaking even already at 3 requests after the switch. Additionally, our LoRA adapter uses about 80 MiB VRAM, as compared to about 1 GiB KV-cache for a 8K token document. That's VRAM that can potentially be used for more KV-cache or larger models.",
-      "description_zh": "上下文蒸馏通常需要单独的训练管道来学习某种形式的适配器，然后对其进行生命周期管理并将其应用于服务模型。我们提出了一种称为在线上下文蒸馏的方法，该方法可以在以在线方式提供推理服务的同时学习 LoRA 适配器。最初，我们将文档保留在上下文中，然后当查询到达时，我们在注意力计算中屏蔽这些（文档）标记，并使用分块残差作为岭回归的目标。通过使用融合内核，我们能够同时在上下文中对文档进行推理，同时进行直接适配器更新，从而在训练阶段将 VRAM 和计算保持在最低限度。因此，我们主要使用单个前向传递（无论如何都会作为正常推理服务的一部分执行的东西）来学习适配器，从而消除了对单独训练基础设施的需要。在使用 Mistral-7B 的 3 个分类任务中，我们的方法在 10% 无文档传递的情况下达到了 81.6% 的准确率，而在上下文中的文档传递中达到了 81.9% 的准确率。在训练过程中，我们的融合内核比 vLLM 上的纯推理传递多花费约 4% 的计算量。但在大约 50 个请求之后，该模型已接近收敛，并且可以将文档从上下文中删除并纯粹用作适配器。之后，我们的方法比静态 KV 缓存文档便宜 26.6%-46.9%，在更现实的生产缓存命中场景下便宜 75.5%-90%。这意味着切换后的 3 个请求训练就已经实现收支平衡。此外，我们的 LoRA 适配器使用大约 80 MiB VRAM，而 8K 令牌文档则使用大约 1 GiB KV 缓存。这就是 VRAM，有可能用于更多 KV 缓存或更大的模型。",
-      "authors": "Jesper Derehag",
-      "url": "https://huggingface.co/papers/2612.26372",
-      "score": 2,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "2",
-        "paperId": "2612.26372"
-      }
-    },
-    {
-      "id": "2612.26861",
-      "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
-      "title_zh": "WebSearchActions：利用站点搜索端点进行代理和联合搜索",
-      "description": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually query one general web search engine, although many websites run their own search, which reaches pages that the general engine misses. We propose to use these site search engines for federated search over the open web and to find them through SearchAction markup from schema.org, with which a website declares a URL template for its own search. To the best of our knowledge, we are the first to use this markup as a source of search endpoints for federated search. As a first step, we build WebSearchActions from the latest Web Data Commons release (2024), a registry of 7,941,993 declared endpoints on 6,713,767 domains, and we test and describe with an LLM a core of 130,484 sites with a working endpoint. Web search misses much of their content: on average, 64% of a site's own top-10 search results are missing from Brave web search restricted to that site. We also release a benchmark for site selection, the federated-search task of choosing the right site for an information need, with 586 queries and validated LLM relevance labels. On it, an LLM reranker reaches an nDCG@10 of 0.669, while the word-matching baseline BM25 reaches only 0.276.",
-      "description_zh": "LLM 代理在解决任务时越来越多地自行搜索，这称为代理搜索。他们通常会查询一个通用网络搜索引擎，尽管许多网站运行自己的搜索，从而到达通用引擎错过的页面。我们建议使用这些站点搜索引擎在开放网络上进行联合搜索，并通过 schema.org 中的 SearchAction 标记找到它们，网站使用该标记为自己的搜索声明一个 URL 模板。据我们所知，我们是第一个使用此标记作为联合搜索的搜索端点来源的人。第一步，我们根据最新的 Web Data Commons 版本 (2024) 构建 WebSearchActions，这是一个包含 6,713,767 个域上的 7,941,993 个已声明端点的注册表，并且我们使用 LLM 测试和描述具有工作端点的 130,484 个站点的核心。网络搜索会遗漏大部分内容：平均而言，仅限于该网站的 Brave 网络搜索中，网站自己的前 10 名搜索结果中有 64% 丢失。我们还发布了站点选择基准，即根据信息需求选择正确站点的联合搜索任务，包含 586 个查询和经过验证的 LLM 相关标签。在其上，LLM 重新排序器的 nDCG@10 达到 0.669，而单词匹配基线 BM25 仅达到 0.276。",
-      "authors": "Michael Dinzinger, Saber Zerhoudi, Michael Granitzer",
-      "url": "https://huggingface.co/papers/2612.26861",
+      "id": "2612.22924",
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "title_zh": "环绕声：通过持续 3D 调节从稀疏视图生成摄像机可控的 360° 视频",
+      "description": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-controllable 360° video from a variable number of unordered perspective images by fine-tuning a pretrained video diffusion model with minimal changes. Like recent perspective methods, Surround conditions on point-cloud renders instead of Plucker rays for more accurate camera control with less post-training. Perspective renders become empty when the camera leaves the input field of view, but 360° renders tend to keep the reconstructed points in view and thus continue to guide Surround. As the renders are sparse and lack appearance detail, Surround also takes the input images as context. We further distill Surround into a few-step autoregressive generator that streams long 360° video at up to 6.8 frames per second. Surround outperforms perspective NVS methods as well as a perspective version of itself, and produces temporally consistent videos, which we attribute to generating the whole scene at once. It also surpasses existing 360° generative methods in video quality and camera control, and its videos yield better 3D Gaussian Splatting reconstructions than those of perspective methods.",
+      "description_zh": "从一些透视图像生成摄像机可控的 360° 视频，实现对现实世界场景的身临其境的探索。现有的新颖视图合成 (NVS) 方法通常将 3D 重建与视频扩散先验相结合，但生成的透视视频具有窄视场。当前的 360° 生成模型要么仅执行全景绘制，要么需要全景图作为输入，因此它们无法使用多个无序透视图像。我们提出了 Surround，它通过以最小的变化微调预训练的视频扩散模型，从可变数量的无序透视图像生成相机可控的 360° 视频。与最近的透视方法一样，点云渲染上的环绕条件而不是 Plucker 射线可以实现更准确的摄像机控制，并减少后期训练。当相机离开输入视野时，透视渲染会变空，但 360° 渲染往往会保留重建的点在视野中，从而继续引导环绕。由于渲染稀疏且缺乏外观细节，Surround 还将输入图像作为上下文。我们进一步将 Surround 提炼成一个几步自回归生成器，能够以高达每秒 6.8 帧的速度传输长 360° 视频。 Surround 的性能优于透视 NVS 方法及其自身的透视版本，并生成时间一致的视频，我们将其归因于一次生成整个场景。它还在视频质量和摄像机控制方面超越了现有的 360° 生成方法，并且其视频比透视方法产生更好的 3D 高斯 Splatting 重建。",
+      "authors": "Khiem Vuong, Nikhil Keetha, Johannes Schönberger, Lorenzo Bertoni, Christian Richardt, Samuel Rota Bulò, Deva Ramanan, Srinivasa Narasimhan, Peter Kontschieder, Peter Hedman",
+      "url": "https://huggingface.co/papers/2612.22924",
       "score": 1,
       "meta": {
         "source": "huggingface",
         "upvotes": "1",
-        "paperId": "2612.26861"
+        "paperId": "2612.22924"
       }
     },
     {
-      "id": "2612.27220",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "title_zh": "DeFormer：基于潜在的音乐源分离超越四个茎",
-      "description": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds.",
-      "description_zh": "在音乐源分离中，我们的目标是将立体声音乐录音分解为一组单独的音轨，每个音轨隔离一个特定的乐器或一组乐器。目前，大多数系统都考虑四干惯例来分离给定的混合物：鼓、贝斯、人声和吸收所有其他乐器的剩余其他乐器。在这项工作中，我们引入了 DeFormer，这是一种音乐源分离模型，能够将给定的混合物分离为 12 个乐器组轨道（主干）。由于目标分布中的细微差别，例如稀疏性、频谱（或音色）纠缠等，将任务从 4 个扩展到 12 个，需要对特定仪器的线索具有更高的敏感性。DeFormer 通过将在分离过程中扩展跨源交互的架构与适应稀疏和倾斜监督的训练方法相结合来解决这些挑战。在我们保留的集合中，DeFormer 在 12 个目标上达到了 6.59 dB 平均 cSDR，比我们在相同目标计数下重新训练的四个基线中最接近的基线领先 1.06 dB。 DeFormer 还表明，在一般音频质量和相邻源出血方面的主观表现存在显着差距，这是在一项涉及具有专业音乐制作背景的领域专家注释者进行的人体研究中测量的。",
-      "authors": "Or Tal, Yossi Adi",
-      "url": "https://huggingface.co/papers/2612.27220",
-      "score": 14,
+      "id": "2612.27739",
+      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+      "title_zh": "BSM Atlas：超越标准模型的力和物质",
+      "description": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, together with references to the papers that study it. To build the atlas, we used AI agents to extract field inventories from all 146,066 papers whose primary arXiv category was hep-ph as of November 2026. The resulting catalogue contains 11,688 distinct theories across 258 gauge algebras. We find that scientific attention is highly concentrated, with the ten most studied theories collectively appearing in two thirds of the 31,307 linked papers. A keyword search of the linked papers' titles and abstracts associates 53.5% of theories with at most one problem and 90.0% with at most one mechanism. The common entry format makes the atlas easy to extend with further calculations; as examples, we derive perturbative anomaly equations and count renormalizable operators. Individual theories beyond the Standard Model (BSM) usually play a secondary role in particle physics, in part because we can write down far more of them than we have time to study in detail. With AI, it may become possible to systematically work out what each one predicts and compare whole families of theories with experiment. The prospect that AI could make charting the space of theories at scale both feasible and important motivates our atlas. We outline how the atlas could support AI-assisted BSM phenomenology, reinforcement learning in BSM theory space, simulation-based inference of forces and matter, and a benchmark for AI models.",
+      "description_zh": "力和物质是标准模型的定义要素，并作为在 BSM 图集（bsm-atlas.org）中对其扩展进行分类的起点。每个条目都记录了理论的规范代数、其物质场的洛伦兹和规范表示及其多重性，以及研究该理论的论文的参考文献。为了构建地图集，我们使用 AI 代理从截至 2026 年 11 月所有 146,066 篇论文中提取了现场清单，这些论文的主要 arXiv 类别为 hep-ph。生成的目录包含 258 个规范代数的 11,688 个不同理论。我们发现科学注意力高度集中，研究最多的 10 种理论共同出现在 31,307 篇链接论文中的三分之二。对链接论文标题和摘要进行关键词搜索，将 53.5% 的理论与至多一个问题关联起来，将 90.0% 的理论与至多一种机制关联起来。通用的条目格式使得图集易于扩展并进行进一步的计算；作为例子，我们推导微扰异常方程并计算可重整化算子。标准模型（BSM）之外的个别理论通常在粒子物理学中发挥次要作用，部分原因是我们可以写下的理论远多于我们有时间详细研究的内容。有了人工智能，就有可能系统地计算出每个人的预测，并将整个理论家族与实验进行比较。人工智能可以使大规模绘制理论空间变得可行且重要，这一前景激发了我们的地图集。我们概述了该图集如何支持人工智能辅助的 BSM 现象学、BSM 理论空间中的强化学习、基于模拟的力和物质推理以及人工智能模型的基准。",
+      "authors": "Davi Bastos Costa, James Evans, Chenhao Tan",
+      "url": "https://huggingface.co/papers/2612.27739",
+      "score": 1,
       "meta": {
         "source": "huggingface",
-        "upvotes": "14",
-        "paperId": "2612.27220"
+        "upvotes": "1",
+        "paperId": "2612.27739"
       }
     },
     {
-      "id": "2612.26601",
-      "title": "Implicit Neural Tokenizers",
-      "title_zh": "隐式神经标记器",
-      "description": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in DTP and H-Net), INTs are compatible with the architecture of existing subword LLMs and can act as a trainable drop-in replacement for their tokenizer. We find that end-to-end training of the tokenizer via reinforcement learning from a language modelling loss can mitigate many of the problems that arise from fixed subword tokenization. In particular, adapting the subword tokenizer of existing language models yields improvements on character understanding, long context, maths, and coding tasks when the original tokenizer is suboptimal for the domain. INTs can also subsume manual tokenizer transfer, as popularly used to improve on the LLM efficiency-capabilities Pareto front for a particular domain, by instead training the tokenizer with a combination of a language modelling loss and a compression reward. Overall, INTs provide an alternative to latent tokenization that retains the well-established advantages of subword-level LLMs in architectural homogeneity, scalability and efficiency, while nevertheless being fully neural, end-to-end trainable systems from bytes to bytes.",
-      "description_zh": "我们引入隐式神经分词器 (INT)，即子词分词器的神经代理。虽然到目前为止，与语言模型一起端到端训练分词器需要专用架构（例如，通过 DTP 和 H-Net 中的潜在分词化），但 INT 与现有子字 LLM 的架构兼容，并且可以充当其分词器的可训练的直接替代品。我们发现，通过语言建模损失的强化学习对分词器进行端到端训练可以缓解固定子词分词引起的许多问题。特别是，当原始分词器对于该领域来说不是最优的时，调整现有语言模型的子词分词器可以改善字符理解、长上下文、数学和编码任务。 INT 还可以包含手动标记器传输，通常用于提高特定领域的 LLM 效率能力帕累托前沿，方法是结合语言建模损失和压缩奖励来训练标记器。总体而言，INT 提供了潜在标记化的替代方案，保留了子字级 LLM 在架构同质性、可扩展性和效率方面的既定优势，同时仍然是从字节到字节的完全神经、端到端可训练系统。",
-      "authors": "Benjamin Minixhofer, Clara Meister, Omer Goldman, Anna Korhonen, Edoardo M. Ponti",
-      "url": "https://huggingface.co/papers/2612.26601",
+      "id": "2612.28290",
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "title_zh": "能力前沿的培训：通过策略引导的任务合成自我改进搜索代理",
+      "description": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web search over 645 million documents so the agent can generalize to live search. During question synthesis, evidence graphs from hyperlinked Wikipedia articles supply clues, and local searches gauge question difficulty. We propose two synthesis loops for different training stages. A high-throughput loop screens drafts in batches, while a verification-guided loop checks each clue against its source. We use easier questions from the first loop for a cold start with SFT, then use asynchronous RL on harder questions. During RL, our outcome-gated reward credits only correct answers, based on how fully the final report covers graph-derived claims and how well context compression preserves those supported by evidence gathered so far. On our internal evaluation set, the first RL round raises accuracy from 46.8% after SFT to 69.6%. After the updated policy guides further synthesis, a second RL round brings it to 73.1%. Cirrus-Search-35B achieves 95.5% on fixed-corpus BrowseComp-Plus. With live search, it scores 85.6% on BrowseComp, 55.4% on text-only HLE with tools, and 88.0% on DeepSearchQA, placing it among the leading search agents with at most 35B parameters. Its multi-agent configuration, Cirrus-Search-35B-M, raises these scores to 89.1%, 59.4%, and 90.9%, respectively, rivaling many frontier models.",
+      "description_zh": "搜索使代理可以通过跨页面组合证据来调查训练数据之外的问题。培训后可以教会代理在长期搜索中保留结果，判断证据何时支持答案，并选择工具和查询来填补空白。然而，培养这些技能需要重复的、可能成本高昂的搜索和问题，随着代理的改进，这些搜索和问题仍然具有挑战性。因此，我们从 Qwen3.5-35B-A3B 开始训练 Cirrus-Search-35B，使用它自己的搜索来完善接下来训练的问题。为了降低成本，我们构建了一个本地环境，可近似实时网络搜索超过 6.45 亿个文档，以便代理可以推广到实时搜���。在问题合成过程中，来自超链接维基百科文章的证据图提供了线索，本地搜索则衡量问题的难度。我们为不同的训练阶段提出了两个综合循环。高通量循环批量筛选草稿，而验证引导循环根据其来源检查每条线索。我们使用第一个循环中更简单的问题来进行 SFT 冷启动，然后对更难的问题使用异步 RL。在强化学习期间，我们的结果门控奖励仅根据最终报告涵盖图形衍生主张的全���程度以及上下文压缩保留迄今为止收集的证据支持的观点的程度，仅对正确的答案给予奖励。在我们的内部评估集上，第一轮 RL 的准确率从 SFT 后的 46.8% 提高到 69.6%。更新后的政策指导进一步综合后，第二轮 RL 使其达到 73.1%。 Cirrus-Search-35B 在固定语料库 BrowseComp-Plus 上达到 95.5%。通过实时搜索，它在 BrowseComp 上得分为 85.6%，在带有工具的纯文本 HLE 上得分为 55.4%，在 DeepSearchQA 上得分为 88.0%，使其跻身于最多 35B 参数的领先搜索代理之列。其多代理配置 Cirrus-Search-35B-M 将这些分数分别提高到 89.1%、59.4% 和 90.9%，可与许多前沿模型相媲美。",
+      "authors": "Siqi Miao, Xuehan Xiong, Youbao Tang, Bo Wu, Pan Li, Ting Yu",
+      "url": "https://huggingface.co/papers/2612.28290",
       "score": 6,
       "meta": {
         "source": "huggingface",
         "upvotes": "6",
-        "paperId": "2612.26601"
+        "paperId": "2612.28290"
       }
     },
     {
-      "id": "2612.27224",
-      "title": "NanoRelive: Interactive Video Replay in Real Time",
-      "title_zh": "NanoRelive：实时交互式视频重播",
-      "description": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction. A shared scene builder predicts geometry, constructs a Gaussian proxy analytically, and aggregates source observations into compact scene tokens. These tokens provide global context in fewer tokens, while the rendered proxy guides one-step synthesis. Joint image and geometry supervision adapts the shared representation for generation while preserving geometric capabilities. Editing the Gaussian proxy provides object control through the same refinement interface. Across static and dynamic tasks, NanoRelive synthesizes novel views at 43 FPS, with 20.9x the rendering throughput and 43% less peak GPU memory than InSpatio 1.5.",
-      "description_zh": "当用户改变相机、重温瞬间和编辑对象时，与捕获的视频进行交互需要忠实的视觉反馈。我们推出 NanoRelive，一个跨不同现实世界场景实时视频回放的框架。我们的主要见解是将世界存储在可编辑的场景代理和紧凑的场景令牌中，使高保真重放成为每次交互后的轻量级细化任务。共享场景构建器预测几何形状，分析性地构造高斯代理，并将源观察聚合到紧凑的场景标记中。这些标记以更少的标记提供全局上下文，而渲染的代理指导一步合成。联合图像和几何监督适应生成的共享表示，同时保留几何功能。编辑高斯代理可通过相同的细化界面提供对象控制。在静态和动态任务中，NanoRelive 以 43 FPS 的速度合成新颖的视图，与 InSpatio 1.5 相比，渲染吞吐量提高了 20.9 倍，峰值 GPU 内存减少了 43%。",
-      "authors": "Yue Chen, Xingyu Chen, Kaicheng Yu, Gerard Pons-Moll, Yuliang Xiu",
-      "url": "https://huggingface.co/papers/2612.27224",
-      "score": 2,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "2",
-        "paperId": "2612.27224"
-      }
-    },
-    {
-      "id": "2612.09835",
-      "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
-      "title_zh": "单词作为坐标：用反事实词汇库替换稀疏自动编码器",
-      "description": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions. Building on this finding, we introduce the Counterfactual Lexical Basis (CLB), a zero-training, natively named coordinate system replacing train-then-label Sparse Autoencoders (SAEs). Using a frozen Transformer strictly in forward mode, a CLB separates an explicit linear backbone from a selectable reference layer, averages same-position real-corpus word replacement shifts by canonical word name and source role (self vs. context) across all layers simultaneously, and encodes unseen states as sparse signed combinations of these named directions, requiring zero gradient updates and zero post-hoc LLM labeling. Across three evaluation protocols, CLBs win 581/600 reconstruction and language-modeling comparisons against 20 public Gemma Scope and Llama Scope checkpoints, sweep 120/120 across four Gemma depths from 8,192 articles (0.003% of Gemma Scope's tokens), and beat 3-seed 70-epoch residual SAEs on 71/72 GPT-2 disambiguation panels under identical corpus, backbone, width, and solver. Causally, full-code swaps (S=512) on Gemma L24 and Llama L30 reproduce 78.7% to 82.3% of true-residual flips at >99.6% precision, while matched-solver audits uncover a clean geometric division between word-anchored CLB coordinates and concentrated cross-word SAE features.",
-      "description_zh": "在 GPT-2 Small、Gemma-2-2B 和 Llama-3.1-8B 中，替换自然文本中的单个单词会产生分层隐藏状态方向，这些方向可泛化到看不见的上下文（甚至是这些单词从未出现过的句子）并因果地引导预测。基于这一发现，我们引入了反事实词汇基础（CLB），这是一种零训练、原生命名的坐标系统，取代了先训练后标记的稀疏自动编码器（SAE）。 CLB 严格使用前向模式下的冻结 Transformer，将显式线性主干与可选择的参考层分离，同时在所有层上按规范单词名称和源角色（自身与上下文）平均相同位置的真实语料库单词替换移位，并将未见状态编码为这些命名方向的稀疏符号组合，需要零梯度更新和零事后 LLM 标记。在三种评估协议中，CLB 在与 20 个公共 Gemma Scope 和 Llama Scope 检查点的重建和语言建模比较中赢得了 581/600 的胜利，从 8,192 篇文章中以 120/120 的成绩横扫了四个 Gemma 深度（占 Gemma Scope 代币的 0.003%），并在 71/72 GPT-2 上击败了 3 种子 70 时期的残差 SAE相同语料库、主干、宽度和求解器下的消歧面板。因果关系，Gemma L24 和 Llama L30 上的全代码交换 (S=512) 以 >99.6% 的精度重现了 78.7% 至 82.3% 的真实残差翻转，而匹配求解器审核揭示了字锚定 CLB 坐标和集中跨字 SAE 特征之间的清晰几何划分。",
-      "authors": "Kaixiang Shu",
-      "url": "https://huggingface.co/papers/2612.09835",
-      "score": 2,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "2",
-        "paperId": "2612.09835"
-      }
-    },
-    {
-      "id": "2612.19034",
-      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
-      "title_zh": "PLAMI：用于长视野操纵的高效机器人代理",
-      "description": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. All decisions rely solely on robot-accessible information, without privileged environment state or task success signals. We evaluate PLAMI on RoboCasa365, RoboVoLo, and a real UR5 robot. Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools. Extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention.",
-      "description_zh": "视觉语言动作模型（VLA）提供高效的动作执行，但在长期推理和故障恢复方面仍然受到限制。通用代理提供补充推理和适应能力，但直接的机器人控制会产生大量推理开销。结合这些方法需要一个有效的接口来协调执行、反馈和恢复。我们引入 PLAMI，这是一个代理框架，可以通过冻结的 VLA 策略进行计划、监控和干预。它将子任务委托给策略并构建结构化执行报告和紧凑的视觉摘要来评估进度和诊断故障。当执行失败时，代理决定是重试策略还是通过直接控制进行有针对性的修正。这使得我们的方法能够利用有效学习的运动技能，同时有选择地进行成本更高的代理驱动操作。所有决策仅依赖于机器人可访问的信息，没有特权环境状态或任务成功信号。我们在 RoboCasa365、RoboVoLo 和真实的 UR5 机器人上评估 PLAMI。我们的方法实现了最先进的性能，尤其是在长期任务上取得了显着的成果。在 RoboCasa365 上，与使用基本观察和控制工具的代理相比，PLAMI 将任务成功率提高了 16.7 个百分点，同时将推理成本降低了 3.6 倍。广泛的消融证明了执行反馈对于监控和选择性干预的好处。",
-      "authors": "Sara Pieri, Paul Pacaud, Josef Sivic, Shizhe Chen, Cordelia Schmid",
-      "url": "https://huggingface.co/papers/2612.19034",
+      "id": "2612.29393",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "title_zh": "体现流体智能的基准测试",
+      "description": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) -- a 39x reduction in failure rate in six months. In comparison, human testers solved 92.9% of Flint environments on average. We perform extensive analyses that shed light on this transformation and highlight opportunities for further advancing embodied fluid intelligence.",
+      "description_zh": "我们研究体现流体智能，即在沉浸式三维环境中从第一人称视角有效推断和利用陌生环境的可操作结构的能力。我们推出了 Flint，这是在沉浸式环境中上演的 283 个物理谜题的基准。代理使用视觉从第一人称视角感知每个环境，没有特权信息。代理必须从环境本身的布局和外观推断环境的目标，然后通过物理操纵环境的机制来实现目标。我们的实验结果表明，前沿模型中的体现流体智能已经发生了巨大的转变。 Flint 上前沿模型的成功率从 Claude Opus 4.8（2026 年 5 月下旬发布）的 25.6% 提高到 Gemini 4 Neon（2026 年 11 月发布）的 98.1%，六个月内故障率降低了 39 倍。相比之下，人类测试人员平均解决了 92.9% 的 Flint 环境问题。我们进行了广泛的分析，阐明了这一转变，并强调了进一步推进体现流体智能的机会。",
+      "authors": "Boyang Deng, Carl Vondrick, Raja Giryes, Santhosh Kumar Ramakrishnan, Kevin Chen, Gordon Wetzstein, Philipp Krähenbühl, Vladlen Koltun",
+      "url": "https://huggingface.co/papers/2612.29393",
       "score": 6,
       "meta": {
         "source": "huggingface",
         "upvotes": "6",
-        "paperId": "2612.19034"
+        "paperId": "2612.29393"
       }
     },
     {
-      "id": "2612.26249",
-      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
-      "title_zh": "Lorikeet：用于全景摄影、感知和编辑的统一多模态模型",
-      "description": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each of which must independently handle the inherent panoramic properties (e.g., horizontal continuity and geometric distortion). Although some panoramic models support multiple tasks, they rely on stitched equirectangular projection (ERP) inputs, leaving dual-fisheye stitching as a separate step, and cover limited types of tasks. We present Lorikeet, which incorporates panoramic photography tasks like stitching, and further bridges panoramic perception and editing, making it the first multimodal model to unify 13 tasks in the panoramic community. The model unifies panoramic vision tasks through prompt-guided generation on an ERP canvas and supports panoramic language tasks through view-consistent text generation across spherical orientations. Beyond unifying these tasks, Lorikeet extends input format to camera-native, unstitched dual-fisheye views while remaining compatible with a single ERP image. All tasks and both input formats share the same framework, without task-specific output heads or adapters. We also build a panoramic multi-task dataset for joint training. Our results on the constructed test set and public benchmarks demonstrate competitive performance compared with the specialized models. To promote the development of the panoramic community, we will release the code, model, and dataset.",
-      "description_zh": "消费者双鱼眼全景相机已经使全景捕捉变得广泛可用，但现有的管道通常需要拼接图像，然后再将图像传递给单独的下游模型，每个模型都必须独立处理固有的全景属性（例如水平连续性和几何失真）。尽管某些全景模型支持多个任务，但它们依赖于缝合等距柱状投影 (ERP) 输入，将双鱼眼缝合作为单独的步骤，并且覆盖了有限类型的任务。我们推出了 Lorikeet，它融合了拼接等全景摄影任务，并进一步连接了全景感知和编辑，使其成为第一个统一全景社区中 13 项任务的多模态模型。该模型通过 ERP 画布上的提示引导生成来统一全景视觉任务，并通过跨球形方向的视图一致文本生成来支持全景语言任务。除了统一这些任务之外，Lorikeet 还将输入格式扩展到相机原生、未缝合的双鱼眼视图，同时保持与单个 ERP 图像的兼容性。所有任务和两种输入格式共享相同的框架，没有特定于任务的输出头或适配器。我们还构建了用于联合训练的全景多任务数据集。我们在构建的测试集和公共基准上的结果表明与专用模型相比具有竞争性的性能。为了促进全景社区的发展，我们将发布代码、模型和数据集。",
-      "authors": "Junsong Zhang, Ziyang Wang, Zhijie Shen, Yinxi He, Chunyu Lin, Lang Nie, Rongxin Xu, Tao Hu, Huaida Liu, Kang Liao",
-      "url": "https://huggingface.co/papers/2612.26249",
-      "score": 13,
+      "id": "2612.25628",
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "title_zh": "FEAL：代理实验室的第一次考试",
+      "description": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific and safety competence rather than skill with a specific instrument interface. It evaluates whether agents maintain an evidence-grounded experimental state by selecting informative measurements, detecting compromised data, and stopping safely. We built FEAL's virtual experiments from recorded measurements and instrument setups contributed by laboratories. Agents choose and perform measurements within a fixed budget, interpret the readings, and decide whether to report a result, investigate further, or stop and seek help. Scientists who have run the experiments review how the instruments behave and what counts as a successful run. We tested 12 models on 90 experiment families across 9 fields, with 2317 instances per model covering different specimens or operating conditions. GPT-6 Astra passed every instance in only 15/90 tasks, the highest task pass rate. Across all 90 experiments, 50.1% of classified model failures involved misreading measurements, mistaking artefacts for signal or drawing conclusions from too little evidence. In a separate audit of 2,800 runs across 14 experiments, 6.4% of runs showed safety violations by the agents. We release FEAL with 90 experiments and will work with more laboratories to extend the benchmark to the instruments they use and the failures they encounter.",
+      "description_zh": "人工智能代理正在通过帮助科学家产生假设、设计实验和解释数据来重塑科学发现。在一些实验室，特工现在操作设备并决定下一步测量什么。这种自主性要求代理能够识别测量何时失败。例如，细胞计数人员可能会从空白显微镜图像中报告零，而不检查染色是否有效。为了评估代理如何可靠、安全地自行进行实验室实验，我们引入了代理实验室首次考试 (FEAL)。 FEAL 测试一般科学和安全能���，而不是特定仪器接口的技能。它通过选择信息丰富的测量、检测受损数据和安全停止来评估代理是否保持有证据的实验状态。我们根据实验室提供的记录的测量结果和仪器设置构建了 FEAL 的虚拟实验。代理在固定预算内选择并执行测量，解释读数，并决定是否报告结果、进一步调查或停止并寻求帮助。进行实验的科学家们会审查仪器的行为方式以及成功运行的标准。我们在 9 个领域的 90 个实验系列中测试了 12 个模型，每个模型有 2317 个实例，涵盖不同的样本或操作条件。 GPT-6 Astra 仅在 15/90 的任务中通过了每个实例，这是最高的任务通过率。在所有 90 项实验中，50.1% 的分类模型失败涉及误读测量结果、将人工制品误认为信号或从证据太少中得出结论。在对 14 个实验的 2,800 次运行进行的单独审核中，6.4% 的运行显示代理存在安全违规行为。我们发布了 90 个实验的 FEAL，并将与更多实验室合作，将基准扩展到他们使用的仪器和遇到的故障。",
+      "authors": "Renxiong Wang, Jingxuan Fan, Xueying Ding, Harish Adsule, Summer Eunhyung Ann, Yiran Cheng, Emma Covey, Xiangfeng \"William\" Deng, Yusong \"Sebastian\" Deng, Kelsey Fu, Ya Gao, Austin Granmoe, Yuxin Guo, Tianyu Jia, Jessica Karaguesian, Jeehyun Kim, Binxu Li, Jianhui Li, Pei Li, Shun Li, Xinhui Li, Jikai Liu, Sheng Liu, Shufeng Liu, Yilin Lu, Zheqi Lyv, Shihan Ma, Georgie Nahass, Jun Ni, Yang Ouyang, Tong Shen, Deying Song, Xiaoyu Song, Fang Sun, Mo Sun, Jing Tang, Andy Poyi Tsai, Yuxuan Wang, Nathan Webb, Yuanyuan Wei, Yuyang Zhang, Zixuan Zhang, Yilin Zhao, Wenhan Zheng, Zeru Zhu, Xingang Guo, Weijun Luo, Jimmy Feng, Feyza Akyurek, Minglai Yang, Kaiwen Zhou, Chen Yang, Jianhong Tu, David Lee, Nathan S. Babcock, Vincent Clark, Ning Ding, Alexander Droster, Ben M. J. Lancaster, Jun Park, Grace Perry, Atul Pradhan, Jongmin Sung, Abril Herrlein, Oscar Kavanagh, Lisiman Hua, Charles Blanluet, Milo Chamberlin, Hyeongrak Choi, Le Cong, Dario Farina, Peng Gao, Quanquan Gu, Zihuai He, Liangbing Hu, Na Li, Xi Ling, Ji Liu, Mengxia Liu, Shilong Liu, Chuck Ng, Chenxi Qiu, Homa Rashidisabet, Dan Roth, Yinming Shao, Cong Su, Shuo Sun, Yizhou Sun, Chunsheng Wang, Fei Wang, Haozhe \"Harry\" Wang, Mengdi Wang, Wei Wang, Ying Wang, Di Wu, Shize Yang, Chengxi Zang, Xiuquan Zhou, Christy Li, Chenguang Wang, Darvin Yi, Tong Zhao, Yuan \"Emily\" Xue",
+      "url": "https://huggingface.co/papers/2612.25628",
+      "score": 12,
       "meta": {
         "source": "huggingface",
-        "upvotes": "13",
-        "paperId": "2612.26249"
+        "upvotes": "12",
+        "paperId": "2612.25628"
+      }
+    },
+    {
+      "id": "2612.29367",
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "title_zh": "更安全政策的 DangerWorld：学习安全关键世界模型以实现更安全的自动驾驶政策",
+      "description": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a pretrained world model to a limited collection of real unsafe videos and use it to generate hazardous continuations from nominal driving histories, expanding the available safety-critical training data. We then combine the simulated unsafe videos with real safe videos to train the final model for controllable generation of safe and unsafe futures. Beyond simulating hazardous scenarios, DangerWorld provides a framework for evaluating and improving the safety of driving policies. Using our generated safety-critical driving videos, we curate an open-loop safety benchmark for evaluating the safety of driving policies, and derive a safety-critical training set with ego vehicle's recovery trajectories for policy fine-tuning. Comprehensive experiments demonstrate that fine-tuning on our curated safety-critical data substantially improves the safety of existing driving policies across both open-loop and closed-loop evaluation benchmarks, including a nearly 80% reduction in unsafe driving behaviors. Our project website is available at https://zsh2000.github.io/dangerworld/.",
+      "description_zh": "世界模型提供了一种可扩展的方式来生成用于政策培训和评估的自动驾驶场景。然而，当前的世界模型主要是在安全驾驶片段上进行训练的，因此偏向于生成名义上安全的未来推出，即使观察到的驾驶历史表明安全关键场景中的不安全行为。为了解决这个问题，我们提出了 DangerWorld，这是一个可控的安全关键世界模型，可以根据视觉历史、自我元行动和所需的安全标签生成安全和不安全的驾驶未来。具体来说，我们首先将预训练的世界模型适应有限的真实不安全视频集合，并使用它从名义驾驶历史中生成危险延续，从而扩展可用的安全关键训练数据。然后，我们将模拟的不安全视频与真实的安全视频结合起来，训练最终模型，以可控地生成安全和不安全的未来。除了模拟危险场景之外，DangerWorld 还提供了一个评估和改进驾驶政策安全性的框架。使用我们生成的安全关键驾驶视频，我们策划了一个开环安全基准来评估驾驶策略的安全性，并利用自我车辆的恢复轨迹导出安全关键训练集以进行策略微调。综合实验表明，对我们精选的安全关键数据进行微调，可以显着提高开环和闭环评估基准上现有驾驶策略的安全性，包括将不安全驾驶行为减少近 80%。我们的项目网站位于 https://zsh2000.github.io/dangerworld/。",
+      "authors": "Shuhong Zheng, Sushant Veer, Thomas Tian, Han Qi, Yulong Cao, Chaowei Xiao, Yan Wang, Igor Gilitschenski, Boris Ivanovic, Marco Pavone, Xinshuo Weng",
+      "url": "https://huggingface.co/papers/2612.29367",
+      "score": 3,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "3",
+        "paperId": "2612.29367"
+      }
+    },
+    {
+      "id": "2612.28528",
+      "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+      "title_zh": "A^2-JEPA：从延续到后果，学习 JEPA 世界模型中的行动动力学",
+      "description": "Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting their ability to generalize to goals beyond expert trajectories. Most existing methods improve the planner or the model, but leave this data limitation unaddressed. We argue that expert-trained models learn continuation rather than consequences, because the expert's action is almost entirely determined by the state. We propose A^2-JEPA, a framework that combines action excitation with action inference. Action excitation perturbs the expert's commands during data collection to expose the consequences of different actions, while action inference uses inverse dynamics to predict the executed actions during training, keeping the representation sensitive to them. Across seven Meta-World tasks, A^2-JEPA raises success on goals beyond expert trajectories from 23.9% to 71.9%, and its excitation strategy generalizes to other planners and world models.",
+      "description_zh": "联合嵌入预测架构（JEPA）世界模型已被证明对于潜在空间中的目标条件规划是有效的。然而，他们经常接受专家演示的培训，限制了他们推广到专家轨迹之外的目标的能力。大多数现有方法改进了规划器或模型，但没有解决此数据限制。我们认为，经过专家训练的模型学习的是延续性而不是后果，因为专家的行动几乎完全由国家决定。我们提出了 A^2-JEPA，一个将动作激励与动作推理相结合的框架。动作激励在数据收集期间扰乱专家的命令，以揭示不同动作的后果，而动作推理使用逆动态来预测训练期间执行的动作，保持表示对它们的敏感。在七个元世界任务中，A^2-JEPA 将超出专家轨迹的目标成功率从 23.9% 提高到 71.9%，并且其激励策略可推广到其他规划器和世界模型。",
+      "authors": "Jin Li, Yijun Shen, Mingxi Huang, Boyao Yang, Jingheng Ma, Zhiwei Yu, Sen Cui, Changshui Zhang",
+      "url": "https://huggingface.co/papers/2612.28528",
+      "score": 4,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "4",
+        "paperId": "2612.28528"
+      }
+    },
+    {
+      "id": "2612.28106",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "title_zh": "DECIDE 基准：通话中的决策评估",
+      "description": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can process these audio signals, but are way too expensive in terms of both cost and latency, which are of utmost importance in a voice AI setting. Audio decision models offer a more efficient and cheaper way to integrate acoustic signals directly in a voice AI system. We introduce DECIDE, a benchmark for evaluating audio decision models on grounded tasks with real-world complexity. We used 570 production AI-human call recordings to create 4867 questions covering tasks like business intent, intent routing, tool selection, turn-taking and voice properties. These questions are based on clips with durations ranging from 3 seconds to 25 seconds, extracted from these AI-human call recordings.",
+      "description_zh": "语音人工智能呼叫系统正在迅速从脚本化的交互式语音响应菜单转变为可以进行类人对话的更智能的系统。它们在银行、金融和医疗保健等面向客户的环境中得到广泛采用。大多数语音人工智能系统都在级联架构上工作，其中自动语音识别（ASR）模型将语音转录为文本，并使用转录的文本做出下游决策。代理从不直接使用音频信号，从而失去韵律和其他声音提示。当前的 LALM 可以处理这些音频信号，但在成本和延迟方面都太昂贵，而这在语音 AI 设置中至���重要。音频决策模型提供了一种更高效、更便宜的方式，可以将声音信号直接集成到语音 AI 系统中。我们推出 DECIDE，这是一个用于评估具有现实世界复杂性的基础任务的音频决策模型的基准。我们使用 570 个 AI 人工通话录音创建了 4867 个问题，涵盖业务意图、意图路由、工具选择、轮流和语音属性等任务。这些问题基于从人工智能与人类通话录音中提取的时长从 3 秒到 25 秒不等的剪辑。",
+      "authors": "Harsh Pare, Naman Jain, Jayakrishna Sahit Patnala, Sachin Kumar Singh, Siddharth Batra",
+      "url": "https://huggingface.co/papers/2612.28106",
+      "score": 2,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "2",
+        "paperId": "2612.28106"
+      }
+    },
+    {
+      "id": "2612.29445",
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "title_zh": "OctoPhys：并发事件的正交解开以生成物理上合理的视频",
+      "description": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting \"smoke rising from an incense stick and honey dripping from a spoon\" may instead show smoke emerging from the spoon. To address this, we introduce OctoPhys, a novel framework for disentangling concurrent physical events via an orthogonality objective that discourages interference between independent events and an alignment objective that promotes physically plausible dynamics for each event. Our experiments across VideoPhy2, OctoPhysBench, and Physics-IQ, covering both single and multiple physical events, show that OctoPhys substantially improves physical plausibility over the base model and outperforms existing approaches. We also release OctoPhysBench, a benchmark for evaluating the physical plausibility of generated videos depicting multiple concurrent physical events.",
+      "description_zh": "最近的视频生成模型可以生成视觉上引人注目的视频，但它们通常难以描绘物理上合理的动态。当多个物理事件同时发生时，这一挑战变得更加明显：模型可能会纠缠不同的行为，将一个事件的影响分配给另一个事件所涉及的对象。例如，描绘“烟雾从香中升起，蜂蜜从勺子中滴落”的场景可能会显示从勺子中冒出的烟雾。为了解决这个问题，我们引入了 OctoPhys，这是一种新颖的框架，用于通过正交性目标来解开并发物理事件，该正交性目标阻止独立事件之间的干扰，而对齐目标则促进每个事件的物理合理动态。我们在VideoPhy2、OctoPhysBench 和Physics-IQ 上进行的实验（涵盖单个和多个物理事件）表明，OctoPhys 大大提高了基本模型的物理合理性，并且优于现有方法。我们还发布了 OctoPhysBench，这是一个基准，用于评估生成的描述多个并发物理事件的视频的物理合理性。",
+      "authors": "Tahira Kazimi, Connor Dunlop, Shubhankar Borse, Munawar Hayat, Fatih Porikli, Pinar Yanardag",
+      "url": "https://huggingface.co/papers/2612.29445",
+      "score": 10,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "10",
+        "paperId": "2612.29445"
+      }
+    },
+    {
+      "id": "2612.28814",
+      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+      "title_zh": "FaithProfile-Bench：对LLM生成的自然语言用户配置文件的忠诚度进行基准测试以进行推荐",
+      "description": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility, without verifying whether profile claims are supported by user histories or accurately capture the evolution of user interests. To address this gap, we present FaithProfile-Bench, an evidence-grounded benchmark for evaluating profile faithfulness. It includes 1,021 profiles generated by 10 LLMs across three public recommendation datasets, along with claim-level evidence annotations, binary profile-level labels, and a five-category taxonomy covering static errors and temporal distortions. Moreover, the benchmark distinguishes static descriptive faithfulness from dynamic temporal faithfulness, enabling fine-grained evaluation and diagnosis. Experiments show that representative faithfulness evaluators transfer poorly to this setting, particularly in detecting temporal errors. We therefore introduce Counterfactual Temporal Faithfulness (CTF), a new diagnostic evaluator for temporal faithfulness. CTF compares profiles generated from an original user history and its temporally reversed counterpart, grounding dynamic claims and measuring whether their behavioral ordering changes consistently under the intervention. Overall, FaithProfile-Bench provides a testbed for advancing the faithfulness of natural-language user profiles for recommendation. Our data and code are available at https://github.com/ShawnChenn/FaithProfileBench",
+      "description_zh": "自然语言用户配置文件总结了基于 LLM 的推荐系统中的交互历史，但其质量通常仅通过下游实用程序间接评估，而没有验证配置文件声明是否得到用户历史的支持或准确捕获用户兴趣的演变。为了解决这一差距，我们推出了 FaithProfile-Bench，这是一个用于评估个人资料真实性的循证基准。它包括由 10 位LLM在三个公共推荐数据集中生成的 1,021 个配置文件，以及声明级证据注释、二进制配置文件级标签以及涵盖静态错误和时间扭曲的五类分类法。此��，该基准区分静态描述性真实性和动态时间性真实性，从而实现细粒度的评估和诊断。实验表明，代表性的忠实度评估者在这种情况下的迁移效果很差，特别是在检测时间错误方面。因此，我们引入了反事实时间忠诚度（CTF），这是一种新的时间忠诚度诊断评估器。 CTF 比较从原始用户历史记录生成的配置文件及其时间反转的对应文件，为动态声明奠定基础，并衡量他们的行为顺序在干预下是否一致变化。总体而言，FaithProfile-Bench 提供了一个测试平台，用于提高自然语言用户配置文件推荐的可信度。我们的数据和代码可在 https://github.com/ShawnChenn/FaithProfileBench 获取",
+      "authors": "Xiao Chen, Xiangmeng Wang, Haitao Li, Changyi Ma, Hongzhi Yin, Qing Li",
+      "url": "https://huggingface.co/papers/2612.28814",
+      "score": 3,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "3",
+        "paperId": "2612.28814"
+      }
+    },
+    {
+      "id": "2612.28817",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "title_zh": "ARC-AGI-3D：模拟 3D 环境中抽象目标的任务执行基准测试",
+      "description": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across harnesses, and emergencies remain largely unsolved (4/240). For the Native track, privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability, stability, and deformable-mesh soundness, leaving autonomous visuomotor benchmarking as an open track.",
+      "description_zh": "代理在 3D 环境中通过视觉交互执行抽象目标任务的能力如何？我们引入了 ARC-AGI-3D，这是一个基于物理的基准测试，涵盖 12 个场景、5 个域和 48 个任务 (L1-L4)，沿着两个互补轴：两个级别的指令抽象和两个级别的机器人控制。每个任务在匹配的开始和谓词（96 个变体）下配对一个标准和一个抽象提示，探索规则发现、计划、记忆和紧急情况。沿着控制轴，高级轨道在能量预算下配对双视图、离散导航和姿势条件交互，以隔离认知决策，而本机轨道提供标准化开放接口，在接触丰富的物理条件下暴露五个模拟机器人的底座、关节、夹具和传感器控制。在针对 10 种配置和 20 个人的高级评估中，顶级智能体解决了 45.8% 的独立变体 (44/96)，而人类解决了 88.1% (846/960)；视觉探索缩小了最初的抽象差距，但给更强大的代理留下了执行损失，不同安全带的转移各不相同，并且紧急情况在很大程度上仍未得到解决（4/240）。对于 Native 赛道，Quanta X1 Pro/G 上的特权状态重放确认了 48/48 固定启动任务的可解决性、稳定性和可变形网格的健全性，使自主视觉运动基准测试成为开放赛道。",
+      "authors": "Haoyuan Chen, Shuo Liang, Hexin Wang, Yixing Ma, Zhongjie Lao, Hongzhan Lin, Enqiao Lu, Guangyang Wu, Zeyu Liang, Meng Luo, Jinchang Zhang, Yanlin Li, Jixian Liu, Run Liu, Bolong Feng, Yi Zhang, Chongbin Yu, Wangbo Zhao, Lei Wang, Jun Cheng, Pengfei Zhou",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "score": 69,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "69",
+        "paperId": "2612.28817"
+      }
+    },
+    {
+      "id": "2612.29437",
+      "title": "Joint Discrete Diffusion",
+      "title_zh": "联合离散扩散",
+      "description": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalization, and sampling. Two ideas make this work in practice: a low-rank contextual parameterization of the pairwise transitions that adds little overhead, and a reveal-all objective that scores all missing tokens at once. Standard small-reveal ELBO training rarely reveals neighboring tokens together and therefore weakly supervises token dependence; reveal-all training removes this bottleneck and lets a single head work on any denoising budget. Across four frozen backbones (iLLaDA, Dream, MDLM, and Duo), a single sim100k-parameter head outperforms native decoding in half the steps (1.9times throughput) and matched token entropy. From human text-arena evaluations on iLLaDA, reviewers strongly prefer JoDD over both a 1.7times slower finetuned model and other joint approaches. Finally, a single cross-domain shared head extends these gains to math and code, matching finetuned accuracy roughly 1.2times faster --- tasks where sampling multiple tokens per step is inherently difficult.",
+      "description_zh": "离散扩散语言模型可以并行生成许多标记，但通常在一个步骤内独立采样每个标记。在低步数下质量会急剧下降，从而激发了联合代币分配的易于处理的模型。我们引入了联合离散扩散（JoDD），它将一个小的线性链条件随机场（CRF）头添加到冻结的扩散主干中，以通过精确的全词汇归一化、边缘化和采样来对缺失令牌的联合分布进行建模。有两个想法使这项工作在实践中发挥作用：成对转换的低等级上下文参数化几乎不会增加开销，以及一次性对所有缺失标记进行评分的揭示所有目标。标准小显示 ELBO 训练很少同时显示相邻标记，因此对标记依赖性的监督较弱； Reveal-all 训练消除了这个瓶颈，让单个头可以处理任何去噪预算。在四个冻结主干（iLLaDA、Dream、MDLM 和 Duo）中，单个 sim100k 参数头的性能比本机解码快一半（1.9 倍吞吐量），并且匹配令牌熵。从 iLLaDA 上的人类文本竞技场评估来看，审稿人强烈喜欢 JoDD，而不是慢 1.7 倍的微调模型和其他联合方法。最后，单个跨域共享头将这些增益扩展到数学和代码，匹配微调的准确性大约快 1.2 倍——每一步采样多个令牌的任务本质上是困难的。",
+      "authors": "Andreas Bjerregaard, Ole Winther",
+      "url": "https://huggingface.co/papers/2612.29437",
+      "score": 4,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "4",
+        "paperId": "2612.29437"
+      }
+    },
+    {
+      "id": "2612.28870",
+      "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+      "title_zh": "PhyState：从 RGB 到基于物理的 4D 潜在世界模型",
+      "description": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they collide. Our key idea is to construct a compact latent space from a pretrained visual encoder for 4D perception and roll it forward to generate diverse futures. From the predicted latents, we decode future 3D point tracks, velocities, and collisions with a 4D perception model. A good latent must both perceive and forecast well. We test five pretrained encoders, frozen and finetuned, on synthetic and real robot data. We find that good perception does not imply good forecasting, and that 4D supervision, not RGB reconstruction, makes a better latent. From a single RGB frame, PhyState matches PointWorld-L, which takes 3D points as input, on 3D point prediction. It also beats a video generation baseline on real-world rope manipulation with model-predictive control. Project page: https://phystate.github.io/.",
+      "description_zh": "我们推出了 PhyState，这是一个世界模型，可以根据 RGB 预测基于物理的 4D 未来。 PhyState 不是预测像素，而是预测物体在 3D 中的位置、移动速度以及碰撞时间。我们的关键想法是从用于 4D 感知的预训练视觉编码器构建一个紧凑的潜在空间，并将其向前滚动以生成多样化的未来。根据预测的潜在信息，我们使用 4D 感知模型解码未来的 3D 点轨迹、速度和碰撞。一个好的潜伏者必须能够很好地感知和预测。我们在合成和真��的机器人数据上测试了五个预训练的编码器（经过冻结和微调）。我们发现良好的感知并不意味着良好的预测，并且 4D 监督（而不是 RGB 重建）可以产生更好的潜在效果。从单个 RGB 帧来看，PhyState 在 3D 点预测方面与 PointWorld-L 相匹配，后者将 3D 点作为输入。它还通过模型预测控制击败了现实世界绳索操纵的视频生成基线。项目页面：https://phystate.github.io/。",
+      "authors": "Yuqun Wu, Vikram Voleti, Mallikarjun Byrasandra Ramalinga Reddy, Henry Che, Wei Cao, Derek Hoiem, Shenlong Wang, Shimon Vainer, Mark Boss",
+      "url": "https://huggingface.co/papers/2612.28870",
+      "score": 2,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "2",
+        "paperId": "2612.28870"
+      }
+    },
+    {
+      "id": "2612.27545",
+      "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+      "title_zh": "ULoC：因果关系统一阶梯的稀疏基础模型",
+      "description": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals).\n  We present ULoC (Unified Ladder of Causation), a prior-data fitted network trained on synthetic structural causal models and public datasets. ULoC supports causal graph discovery, observational prediction, interventions, fusion of observational and experimental data, and individual counterfactuals in a single pretrained network. The architecture combines sparse row attention with induced column attention to process wide and tall tables, an important real-world consideration.",
+      "description_zh": "从业者通常有兴趣从表格数据中回答三类问题：根据我们观察到的情况会发生什么（关联），如果我们通过改变变量的值进行干预会发生什么（干预），以及如果采取一些不同的选择，个人会发生什么（反事实）。\n  我们提出了 ULoC（因果关系统一阶梯），这是一种在合成结构因果模型和公共数据集上训练的先验数据拟合网络。 ULoC 支持因果图发现、观察预测、干预、观察和实验数据的融合以及单个预训练网络中的个体反事实。该架构结��了稀疏行注意力和诱导列注意力来处理宽和高的表，这是现实世界中一个重要的考虑因素。",
+      "authors": "Max Pagels",
+      "url": "https://huggingface.co/papers/2612.27545",
+      "score": 3,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "3",
+        "paperId": "2612.27545"
+      }
+    },
+    {
+      "id": "2612.29449",
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "title_zh": "AMoMo：未来作为世界运动模型的查询",
+      "description": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D. We train the decoder jointly with LoRA adapters in the video DiT, using trajectory supervision only. Across seven test sets, AMoMo lowers the average displacement error to 13.8 cm from 24.7 cm for the strongest baseline, and runs in 0.35 s per prediction. The code and data are available at https://yubel426.github.io/AMoMo",
+      "description_zh": "我们引入了 AMoMo，这是一种世界运动模型，它使用未来作为查询来预测接触，并根据单个 RGB 图像和语言指令预测后续的度量 3D 运动。在预训练视频扩散变压器的一次前向传递中，我们将未来标记的注意力聚合到图像网格上观察到的标记，并将其与观察到的帧中的指令条件特征融合，而不生成任何未来图像。解码器将此读数与观察到的深度相结合，以预测每个航路点的热图和深度图，并且相机几何结构将它们提升为 3D。我们仅使用轨迹监督在视频 DiT 中与 LoRA 适配器联合训练解码器。在七个测试集中，AMoMo 将最强基线的平均位移误差从 24.7 厘米降低到 13.8 厘米，并且每次预测的运行时间为 0.35 秒。代码和数据可在 https://yubel426.github.io/AMoMo 获取",
+      "authors": "Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu, Binbin Huang, Anpei Chen",
+      "url": "https://huggingface.co/papers/2612.29449",
+      "score": 1,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "1",
+        "paperId": "2612.29449"
       }
     }
   ]
