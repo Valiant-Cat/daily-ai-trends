@@ -1,6 +1,6 @@
 {
   "source": "huggingface",
-  "updatedAt": "2026-12-19T22:30:39.205Z",
+  "updatedAt": "2026-12-20T22:46:58.067Z",
   "count": 15,
   "items": [
     {
@@ -8,13 +8,13 @@
       "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
       "title_zh": "打持久战：对抗性自我博弈以确保多回合安全",
       "description": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing safety self-play methods are restricted to single-turn interactions and often share weights across roles, allowing attacker updates to directly modify the defender. We introduce PARRY, the first framework to apply online self-play to multi-turn safety alignment, in which an attacker and a defender derived from the same language model are co-trained with multi-agent reinforcement learning (RL) on multi-turn games. In our default variant, PARRY-Shared, the attacker is a low-rank adapter on the defender's current weights, allowing it to co-evolve with the defender, with the guarantee that attacker gradients never alter the defender's weights. A turn-level guard reward with a discounted reward-to-go penalizes the early concessions that enable a later jailbreak, and a trajectory-level LLM judge penalizes over-refusal. Against X-Teaming, an adaptive multi-turn attack framework whose conversations are more than twice as long as our training games, PARRY-Shared reduces attack success rates by 31 to 47 percentage points across Qwen3-8B, Qwen3.5-9B, and Qwen3.8-27B while preserving general capability and the benign answer rate. It substantially outperforms single-turn adversarial RL and multi-turn supervised fine-tuning baselines, establishing a new state of the art in multi-turn safety as measured by X-Teaming. These results show that online self-play can train robustness to adaptive multi-turn attacks without pre-collected attack conversations or a more capable attacker model.",
-      "description_zh": "当直接询问时，语言模型可能会拒绝有害的请求，但当对手将目标分解为多个回合并使每个后续行动适应模型之前的答复时，语言模型通常会做出反应。随着防御者更新，静态多回合安全数据集变得脱离策略。在线自我对弈通过在整个训练过程中生成针对当前模型的攻击来消除这种分布变化，但现有的安全自我对弈方法仅限于单轮交互，并且通常在角色之间共享权重，允许攻击者更新直接修改防御者。我们介绍了 PARRY，这是第一个将在线自我对战应用于多回合安全对齐的框架，其中源自同一语言模型的攻击者和防御者���多回合游戏上通过多智能体强化学习（RL）进行共同训练。在我们的默认变体 PARRY-Shared 中，攻击者是防御者当前权重的低阶适配器，允许其与防御者共同进化，并保证攻击者梯度永远不会改变防御者的权重。回合级守卫奖励和折扣奖励会惩罚早期的让步，以便以后越狱，轨迹级别的LLM法官会惩罚过度拒绝。针对 X-Teaming（一种自适应多回合攻击框架，其对话长度是我们训练游戏的两倍以上），PARRY-Shared 将 Qwen3-8B、Qwen3.5-9B 和 Qwen3.8-27B 的攻击成功率降低了 31 至 47 个百分点，同时保留了一般能力和良性应答率。它的性能大大优于单轮对抗 RL 和多轮监督微调基线，建立了 X-Teaming 测量的多轮安全性的新技术水平。这些结果表明，在线自我对弈可以训练对自适应多轮攻击的鲁棒性，而无需预先收集的攻击对话或更强大的攻击者模型。",
+      "description_zh": "当直接询问时，语言模型可能会拒绝有害的请求，但当对手将目标分解为多个回合并使每个后续行动适应模型之前的答复时，语言模型通常会做出反应。随着防御者更新，静态多回合安全数据集变得脱离策略。在线自我对弈通过在整个训练过程中生成针对当前模型的攻击来消除这种分布变化，但现有的安全自我对弈方法仅限于单轮交互，并且通常在角色之间共享权重，允许攻击者更新直接修改防御者。我们介绍了 PARRY，这是第一个将在线自我对战应用于多回合安全对齐的框架，其中源自同一语言模型的攻击者和防御者在多回合游戏上通过多智能体强化学习（RL）进行共同训练。在我们的默认变体 PARRY-Shared 中，攻击者是防御者当前权重的低阶适配器，允许其与防御者共同进化，并保证攻击者梯度永远不会改变防御者的权重。回合级守卫奖励和折扣奖励会惩罚早期的让步，以便以后越狱，轨迹级别的LLM法官会惩罚过度拒绝。针对 X-Teaming（一种自适应多回合攻击框架，其对话长度是我们训练游戏的两倍以上），PARRY-Shared 将 Qwen3-8B、Qwen3.5-9B 和 Qwen3.8-27B 的攻击成功率降低了 31 至 47 ���百分点，同时保留了一般能力和良性应答率。它的性能大大优于单轮对抗 RL 和多轮监督微调基线，建立了 X-Teaming 测量的多轮安全性的新技术水平。这些结果表明，在线自我对弈可以训练对自适应多轮攻击的鲁棒性，而无需预先收集的攻击对话或更强大的攻击者模型。",
       "authors": "Mickel Liu, Arman Zharmagambetov, Liwei Jiang, Jacqueline He, Luke Zettlemoyer, Natasha Jaques",
       "url": "https://huggingface.co/papers/2612.23707",
-      "score": 1,
+      "score": 2,
       "meta": {
         "source": "huggingface",
-        "upvotes": "1",
+        "upvotes": "2",
         "paperId": "2612.23707"
       }
     },
@@ -23,7 +23,7 @@
       "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
       "title_zh": "环绕声：通过持续 3D 调节从稀疏视图生成摄像机可控的 360° 视频",
       "description": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-controllable 360° video from a variable number of unordered perspective images by fine-tuning a pretrained video diffusion model with minimal changes. Like recent perspective methods, Surround conditions on point-cloud renders instead of Plucker rays for more accurate camera control with less post-training. Perspective renders become empty when the camera leaves the input field of view, but 360° renders tend to keep the reconstructed points in view and thus continue to guide Surround. As the renders are sparse and lack appearance detail, Surround also takes the input images as context. We further distill Surround into a few-step autoregressive generator that streams long 360° video at up to 6.8 frames per second. Surround outperforms perspective NVS methods as well as a perspective version of itself, and produces temporally consistent videos, which we attribute to generating the whole scene at once. It also surpasses existing 360° generative methods in video quality and camera control, and its videos yield better 3D Gaussian Splatting reconstructions than those of perspective methods.",
-      "description_zh": "从一些透视图像生成摄像机可控的 360° 视频，实现对现实世界场景的身临其境的探索。现有的新颖视图合成（NVS）方法通常将 3D 重建与视频扩散先验结合起来，但生成的透视视频具有狭窄的视场。当前的 360° 生成模型要么仅执行全景绘制，要么需要全景图作为输入，因此它们无法使用多个无序透视图像。我们提出了 Surround，它通过以最小的变化微调预训练的视频扩散模型，从可变数量的无序透视图像生成相机可控的 360° 视频。与最近的透视方法一样，点云渲染上的环绕条件而不是 Plucker 射线可以实现更准确的摄像机控制，并减少后期训练。当相机离开输入视野时，透视渲染会变空，但 360° 渲染往往会保留重建的点在视野中，从而继续引导环绕。由于渲染稀疏且缺乏外观细节，Surround 还将输入图像作为上下文。我们进一步将 Surround 提炼成一个几步自回归生成器，能够以高达每秒 6.8 帧的速度传输长 360° 视频。 Surround 的性能优于透视 NVS 方法及其自身的���视版本，并生成时间一致的视频，我们将其归因于一次生成整个场景。它还在视频质量和摄像机控制方面超越了现有的 360° 生成方法，并且其视频比透视方法产生更好的 3D 高斯 Splatting 重建。",
+      "description_zh": "从一些透视图像生成摄像机可控的 360° 视频，实现对现实世界场景的身临其境的探索。现有的新颖视图合成（NVS）方法通常将 3D 重建与视频扩散先验结合起来，但生成的透视视频具有狭窄的视场。当前的 360° 生成模型要么仅执行全景绘制，要么需要全景图作为输入，因此它们无法使用多个无序透视图像。我们提出了 Surround，它通过以最小的变化微调预训练的视频扩散模型，从可变数量的无序透视图像生成相机可控的 360° 视频。与最近的透视方法一样，点云渲染上的环绕条件而不是 Plucker 射线可以实现更准确的摄像机控制，并减少后期训练。当相机离开输入视野时，透视渲染会变空，但 360° 渲染往往会保留重建的点在视野中，从而继续引导环绕。由于渲染稀疏且缺乏外观细节，Surround 还将输入图像作为上下文。我们进一步将 Surround 提炼成一个几步自回归生成器，能够以高达每秒 6.8 帧的速度传输长 360° 视频。 Surround 的性能优于透视 NVS 方法及其自身的透视版本，并生成时间一致的视频，我们将其归因于一次生成整个场景。它还在视频质量和摄像机控制方面超越了现有的 360° 生成方法，并且其视频比透视方法产生更好的 3D 高斯 Splatting 重建。",
       "authors": "Khiem Vuong, Nikhil Keetha, Johannes Schönberger, Lorenzo Bertoni, Christian Richardt, Samuel Rota Bulò, Deva Ramanan, Srinivasa Narasimhan, Peter Kontschieder, Peter Hedman",
       "url": "https://huggingface.co/papers/2612.22924",
       "score": 3,
@@ -53,13 +53,13 @@
       "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
       "title_zh": "能力前沿的培训：通过策略引导的任务合成自我改进搜索代理",
       "description": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web search over 645 million documents so the agent can generalize to live search. During question synthesis, evidence graphs from hyperlinked Wikipedia articles supply clues, and local searches gauge question difficulty. We propose two synthesis loops for different training stages. A high-throughput loop screens drafts in batches, while a verification-guided loop checks each clue against its source. We use easier questions from the first loop for a cold start with SFT, then use asynchronous RL on harder questions. During RL, our outcome-gated reward credits only correct answers, based on how fully the final report covers graph-derived claims and how well context compression preserves those supported by evidence gathered so far. On our internal evaluation set, the first RL round raises accuracy from 46.8% after SFT to 69.6%. After the updated policy guides further synthesis, a second RL round brings it to 73.1%. Cirrus-Search-35B achieves 95.5% on fixed-corpus BrowseComp-Plus. With live search, it scores 85.6% on BrowseComp, 55.4% on text-only HLE with tools, and 88.0% on DeepSearchQA, placing it among the leading search agents with at most 35B parameters. Its multi-agent configuration, Cirrus-Search-35B-M, raises these scores to 89.1%, 59.4%, and 90.9%, respectively, rivaling many frontier models.",
-      "description_zh": "搜索使代理可以通过跨页面组合证据来调查训练数据之外的问题。培训后可以教会代理在长期搜索中保留结果，判断证据何时支持答案，并选择工具和查询来填补空白。然而，培养这些技能需要重复的、可能成本高昂的搜索和问题，随着代理的改进，这些搜索和问题仍然具有挑战性。因此，我们从 Qwen3.5-35B-A3B 开始训练 Cirrus-Search-35B，使用它自己的搜索来完善接下来训练的问题。为了降低成本，我们构建了一个本地环境，可近似实时网络搜索超过 6.45 亿个文档，以便代理可以推广到实时搜���。在问题合成过程中，来自超链接维基百科文章的证据图提供了线索，本地搜索则衡量问题的难度。我们为不同的训练阶段提出了两个综合循环。高通量循环批量筛选草稿，而验证引导循环根据其来源检查每条线索。我们使用第一个循环中更简单的问题来进行 SFT 冷启动，然后对更难的问题使用异步 RL。在强化学习期间，我们的结果门控奖励仅根据最终报告涵盖图形衍生主张的全���程度以及上下文压缩保留迄今为止收集的证据支持的观点的程度，仅对正确的答案给予奖励。在我们的内部评估集上，第一轮 RL 的准确率从 SFT 后的 46.8% 提高到 69.6%。更新后的政策指导进一步综合后，第二轮 RL 使其达到 73.1%。 Cirrus-Search-35B 在固定语料库 BrowseComp-Plus 上达到 95.5%。通过实时搜索，它在 BrowseComp 上得分为 85.6%，在带有工具的纯文本 HLE 上得分为 55.4%，在 DeepSearchQA 上得分为 88.0%，使其跻身于最多 35B 参数的领先搜索代理之列。其多代理配置 Cirrus-Search-35B-M 将这些分数分别提高到 89.1%、59.4% 和 90.9%，可与许多前沿模型相媲美。",
+      "description_zh": "搜索使代理可以通过跨页面组合证据来调查训练数据之外的问题。培训后可以教会代理在长期搜索中保留结果，判断证据何时支持答案，并选择工具和查询来填补空白。然而，培养这些技能需要重复的、可能成本高昂的搜索和问题，随着代理的改进，这些搜索和问题仍然具有挑战性。因此，我们从 Qwen3.5-35B-A3B 开始训练 Cirrus-Search-35B，使用它自己的搜索来完善接下来训练的问题。为了降低成本，我们构建了一个本地环境，可近似实时网络搜索超过 6.45 亿个文档，以便代理可以推广到实时搜��。在问题合成过程中，来自超链接维基百科文章的证据图提供了线索，本地搜索则衡量问题的难度。我们为不同的训练阶段提出了两个综合循环。高通量循环批量筛选草稿，而验证引导循环根据其来源检查每条线索。我们使用第一个循环中更简单的问题来进行 SFT 冷启动，然后对更难的问题使用异步 RL。在强化学习期间，我们的结果门控奖励仅根据最终报告涵盖图形衍生主张的全面程度以及上下文压缩保留迄今为止收集的证据支持的观点的程度，仅对正确的答案给予奖励。在我们的内部评估集上，第一轮 RL 的准确率从 SFT 后的 46.8% 提高到 69.6%。更新后的政策指导进一步综合后，第二轮 RL 使其达到 73.1%。 Cirrus-Search-35B 在固定语料库 BrowseComp-Plus 上达到 95.5%。通过实时搜索，它在 BrowseComp 上得分为 85.6%，在带有工具的纯文本 HLE 上得分为 55.4%，在 DeepSearchQA 上得分为 88.0%，使其跻身于最多 35B 参数的领先搜索代理之列。其多代理配置 Cirrus-Search-35B-M 将这些分数分别提高到 89.1%、59.4% 和 90.9%，可与许多前沿模型相媲美。",
       "authors": "Siqi Miao, Xuehan Xiong, Youbao Tang, Bo Wu, Pan Li, Ting Yu",
       "url": "https://huggingface.co/papers/2612.28290",
-      "score": 12,
+      "score": 13,
       "meta": {
         "source": "huggingface",
-        "upvotes": "12",
+        "upvotes": "13",
         "paperId": "2612.28290"
       }
     },
@@ -71,10 +71,10 @@
       "description_zh": "我们研究体现流体智能，即在沉浸式三维环境中从第一人称视角有效推断和利用陌生环境的可操作结构的能力。我们推出了 Flint，这是在沉浸式环境中上演的 283 个物理谜题的基准。代理使用视觉从第一人称视角感知每个环境，没有特权信息。代理必须从环境本身的布局和外观推断环境的目标，然后通过物理操纵环境的机制来实现目标。我们的实验结果表明，前沿模型中的体现流体智能已经发生了巨大的转变。 Flint 上前沿模型的成功率从 Claude Opus 4.8（2026 年 5 月下旬发布）的 25.6% 提高到 Gemini 4 Neon（2026 年 11 月发布）的 98.1%，六个月内故障率降低了 39 倍。相比之下，人类测试人员平均解决了 92.9% 的 Flint 环境问题。我们进行了广泛的分析，阐明了这一转变，并强调了进一步推进体现流体智能的机会。",
       "authors": "Boyang Deng, Carl Vondrick, Raja Giryes, Santhosh Kumar Ramakrishnan, Kevin Chen, Gordon Wetzstein, Philipp Krähenbühl, Vladlen Koltun",
       "url": "https://huggingface.co/papers/2612.29393",
-      "score": 8,
+      "score": 12,
       "meta": {
         "source": "huggingface",
-        "upvotes": "8",
+        "upvotes": "12",
         "paperId": "2612.29393"
       }
     },
@@ -86,10 +86,10 @@
       "description_zh": "人工智能代理正在通过帮助科学家产生假设、设计实验和解释数据来重塑科学发现。在一些实验室，特工现在操作设备并决定下一步测量什么。这种自主性要求代理能够识别测量何时失败。例如，细胞计数人员可能会从空白显微镜图像中报告零，而不检查染色是否有效。为了评估代理如何可靠、安全地自行进行实验室实验，我们引入了代理实验室首次考试 (FEAL)。 FEAL 测试一般科学和安全能力，而不是特定仪器接口的技能。它通过选择信息丰富的测量、检测受损数据和安全停止来评估智能体是否保持基于证据的实验状态。我们根据实验室提供的记录的测量结果和仪器设置构建了 FEAL 的虚拟实验。代理在固定预算内选择并执行测量，解释读数，并决定是否报告结果、进一步调查或停止并寻求帮助。进行实验的科学家们会审查仪器的行为方式以及成功运行的标准。我们在 9 个领域的 90 个实验系列中测试了 12 个模型，每个模型有 2317 个实例，涵盖不同的样本或操作条件。 GPT-6 Astra 仅在 15/90 的任务中通过了每个实例，这是最高的任务通过率。在所有 90 项实验中，50.1% 的分类模型失败涉及误读测量值、将人工制品误认为信号或根据太少的证据得出结论。在对 14 个实验的 2,800 次运行进行的单独审核中，6.4% 的运行显示代理存在安全违规行为。我们发布了 90 个实验的 FEAL，并将与更多实验室合作，将基准扩展到他们使用的仪器和遇到的故障。",
       "authors": "Renxiong Wang, Jingxuan Fan, Xueying Ding, Harish Adsule, Summer Eunhyung Ann, Yiran Cheng, Emma Covey, Xiangfeng \"William\" Deng, Yusong \"Sebastian\" Deng, Kelsey Fu, Ya Gao, Austin Granmoe, Yuxin Guo, Tianyu Jia, Jessica Karaguesian, Jeehyun Kim, Binxu Li, Jianhui Li, Pei Li, Shun Li, Xinhui Li, Jikai Liu, Sheng Liu, Shufeng Liu, Yilin Lu, Zheqi Lyv, Shihan Ma, Georgie Nahass, Jun Ni, Yang Ouyang, Tong Shen, Deying Song, Xiaoyu Song, Fang Sun, Mo Sun, Jing Tang, Andy Poyi Tsai, Yuxuan Wang, Nathan Webb, Yuanyuan Wei, Yuyang Zhang, Zixuan Zhang, Yilin Zhao, Wenhan Zheng, Zeru Zhu, Xingang Guo, Weijun Luo, Jimmy Feng, Feyza Akyurek, Minglai Yang, Kaiwen Zhou, Chen Yang, Jianhong Tu, David Lee, Nathan S. Babcock, Vincent Clark, Ning Ding, Alexander Droster, Ben M. J. Lancaster, Jun Park, Grace Perry, Atul Pradhan, Jongmin Sung, Abril Herrlein, Oscar Kavanagh, Lisiman Hua, Charles Blanluet, Milo Chamberlin, Hyeongrak Choi, Le Cong, Dario Farina, Peng Gao, Quanquan Gu, Zihuai He, Liangbing Hu, Na Li, Xi Ling, Ji Liu, Mengxia Liu, Shilong Liu, Chuck Ng, Chenxi Qiu, Homa Rashidisabet, Dan Roth, Yinming Shao, Cong Su, Shuo Sun, Yizhou Sun, Chunsheng Wang, Fei Wang, Haozhe \"Harry\" Wang, Mengdi Wang, Wei Wang, Ying Wang, Di Wu, Shize Yang, Chengxi Zang, Xiuquan Zhou, Christy Li, Chenguang Wang, Darvin Yi, Tong Zhao, Yuan \"Emily\" Xue",
       "url": "https://huggingface.co/papers/2612.25628",
-      "score": 52,
+      "score": 54,
       "meta": {
         "source": "huggingface",
-        "upvotes": "52",
+        "upvotes": "54",
         "paperId": "2612.25628"
       }
     },
@@ -98,13 +98,13 @@
       "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
       "title_zh": "更安全政策的 DangerWorld：学习安全关键世界模型以实现更安全的自动驾驶政策",
       "description": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a pretrained world model to a limited collection of real unsafe videos and use it to generate hazardous continuations from nominal driving histories, expanding the available safety-critical training data. We then combine the simulated unsafe videos with real safe videos to train the final model for controllable generation of safe and unsafe futures. Beyond simulating hazardous scenarios, DangerWorld provides a framework for evaluating and improving the safety of driving policies. Using our generated safety-critical driving videos, we curate an open-loop safety benchmark for evaluating the safety of driving policies, and derive a safety-critical training set with ego vehicle's recovery trajectories for policy fine-tuning. Comprehensive experiments demonstrate that fine-tuning on our curated safety-critical data substantially improves the safety of existing driving policies across both open-loop and closed-loop evaluation benchmarks, including a nearly 80% reduction in unsafe driving behaviors. Our project website is available at https://zsh2000.github.io/dangerworld/.",
-      "description_zh": "世界模型提供了一种可扩展的方式来生成用于政策培训和评估的自动驾驶场景。然而，当前的世界模型主要是在安全驾驶片段上进行训练的，因此偏向于生成名义上安全的未来推出，即使观察到的驾驶历史表明安全关键场景中的不安全行为。为了解决这个问题，我们提出了 DangerWorld，这是一个可控的安全关键世界模型，可以根据视觉历史、自我元行动和所需的安全标签生成安全和不安全的驾驶未来。具体来说，我们首先将预训练的世界模型适应有限的真实不安全视频集合，并使用它从名义驾驶历史中生成危险延续，从而扩展可��的安全关键训练数据。然后，我们将模拟的不安全视频与真实的安全视频结合起来，训练最终模型，以可控地生成安全和不安全的未来。除了模拟危险场景之外，DangerWorld 还提供了一个评估和改进驾驶政策安全性的框架。使用我们生成的安全关键驾驶视频，我们策划了一个开环安全基准来评估驾驶策略的安全性，并利用自我车辆的恢复轨迹导出安全关键训练集以进行策略微调。综合实验表明，对我们精选的安全关键数据进行微调，可以显着提高开环和闭环评估基准上现有驾驶策略的安全性，包括将不安全驾驶行为减少近 80%。我们的项目网站位于 https://zsh2000.github.io/dangerworld/。",
+      "description_zh": "世界模型提供了一种可扩展的方式来生成用于政策培训和评估的自动驾驶场景。然而，当前的世界模型主要是在安全驾驶片段上进行训练的，因此偏向于生成名义上安全的未来部署，即使观察到的驾驶历史表明安全关键场景中的不安全行为。为了解决这个问题，我们提出了 DangerWorld，这是一个可控的安全关键世界模型，可以根据视觉历史、自我元行动和所需的安全标签生成安全和不安全的驾驶未来。具体来说，我们首先将预训练的世界模型适应有限的真实不安全视频集合，并使用它从名义驾驶历史中生成危险延续，从而扩展可��的安全关键训练数据。然后，我们将模拟的不安全视频与真实的安全视频结合起来，训练最终模型，以可控地生成安全和不安全的未来。除了模拟危险场景之外，DangerWorld 还提供了一个评估和改进驾驶政策安全性的框架。使用我们生成的安全关键驾驶视频，我们策划了一个开环安全基准来评估驾驶策略的安全性，并利用自我车辆的恢复轨迹导出安全关键训练集以进行策略微调。综合实验表明，对我们精选的安全关键数据进行微调，可以显着提高开环和闭环评估基准上现有驾驶策略的安全性，包括将不安全驾驶行为减少近 80%。我们的项目网站位于 https://zsh2000.github.io/dangerworld/。",
       "authors": "Shuhong Zheng, Sushant Veer, Thomas Tian, Han Qi, Yulong Cao, Chaowei Xiao, Yan Wang, Igor Gilitschenski, Boris Ivanovic, Marco Pavone, Xinshuo Weng",
       "url": "https://huggingface.co/papers/2612.29367",
-      "score": 3,
+      "score": 5,
       "meta": {
         "source": "huggingface",
-        "upvotes": "3",
+        "upvotes": "5",
         "paperId": "2612.29367"
       }
     },
@@ -146,10 +146,10 @@
       "description_zh": "最近的视频生成模型可以生成视觉上引人注目的视频，但它们通常难以描绘物理上合理的动态。当多个物理事件同时发生时，这一挑战变得更加明显：模型可能会纠缠不同的行为，将一个事件的影响分配给另一个事件所涉及的对象。例如，描绘“烟雾从香中升起，蜂蜜从勺子中滴落”的场景可能会显示从勺子中冒出的烟雾。为了解决这个问题，我们引入了 OctoPhys，这是一种新颖的框架，用于通过正交性目标来解开并发物理事件，该正交性目标阻止独立事件之间的干扰，而对齐目标则促进每个事件的物理合理动态。我们在VideoPhy2、OctoPhysBench 和Physics-IQ 上进行的实验（涵盖单个和多个物理事件）表明，OctoPhys 大大提高了基本模型的物理合理性，并且优于现有方法。我们还发布了 OctoPhysBench，这是一个基准，用于评估生成的描述多个并发物理事件的视频的物理合理性。",
       "authors": "Tahira Kazimi, Connor Dunlop, Shubhankar Borse, Munawar Hayat, Fatih Porikli, Pinar Yanardag",
       "url": "https://huggingface.co/papers/2612.29445",
-      "score": 10,
+      "score": 11,
       "meta": {
         "source": "huggingface",
-        "upvotes": "10",
+        "upvotes": "11",
         "paperId": "2612.29445"
       }
     },
@@ -173,13 +173,13 @@
       "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
       "title_zh": "ARC-AGI-3D：模拟 3D 环境中抽象目标的任务执行基准测试",
       "description": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across harnesses, and emergencies remain largely unsolved (4/240). For the Native track, privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability, stability, and deformable-mesh soundness, leaving autonomous visuomotor benchmarking as an open track.",
-      "description_zh": "代理在 3D 环境中通过视觉交互执行抽象目标任务的能力如何？我们引入了 ARC-AGI-3D，这是一个基于物理的基准测试，涵盖 12 个场景、5 个域和 48 个任务 (L1-L4)，沿着两个互补轴：两个级别的指令抽象和两个级别的机器人控制。每个任务在匹配的开始和谓词（96 个变体）下配对一个标准和一个抽象提示，探索规则发现、计划、记忆和紧急情况。沿着控制轴，高级轨道在能量预算下配对双视图、离散导航和姿势条件交互，以隔离认知决策，而本机轨道提供标准化开放接口，在接触丰富的物理条件下暴露五个模拟机器人的底座、关节、夹具和传感器控制。在针对 10 种配置和 20 个人的高级评估中，顶级智能体解决了 45.8% 的独立变体 (44/96)，而人类解决了 88.1% (846/960)；视觉探索缩小了最初的抽象差距，但给更强大的代理留下了执行损失，不同安全带的转移各不相同，并且紧急情况在很大程度上仍未得到解决（4/240）。对于 Native 赛道，Quanta X1 Pro/G 上的特权状态重放确认了 48/48 固定启动任务的可解决性、稳定性和可变形网格的健全性，使自主视觉运动基准测试成为开放赛道。",
+      "description_zh": "代理在 3D 环境中通过视觉交互执行抽象目标任务的能力如何？我们引入了 ARC-AGI-3D，这是一个基于物理的基准测试，涵盖 12 个场景、5 个域和 48 个任务 (L1-L4)，沿着两个互补轴：两个级别的指令抽象和两个级别的机器人控制。每个任务在匹配的开始和谓词（96 个变体）下配对一个标准和一个抽象提示，探索规则发现、计划、记忆和紧急情况。沿着控制轴，高级轨道在能量预算下配对双视图、离散导航和姿势条件交互，以隔离认知决策，而本机轨道提供标准化开放接口，在接触丰富的物理条件下暴露五个模拟机器人的底座、关节、夹具和传感器控制。在针对 10 种配置和 20 个人的高级评估中，顶级智能体解决了 45.8% 的独立变体 (44/96)，而人类解决了 88.1% (846/960)；视觉探索缩小了最初的抽象差距，但给更强大的代理留下了执行损失，跨安全带的转移各不相同，并且紧急情况在很大程度上仍未得到解决（4/240）。对于 Native 赛道，Quanta X1 Pro/G 上的特权状态重放确认了 48/48 固定启动任务的可解决性、稳定性和可变形网格的健全性，使自主视觉运动基准测试成为开放赛道。",
       "authors": "Haoyuan Chen, Shuo Liang, Hexin Wang, Yixing Ma, Zhongjie Lao, Hongzhan Lin, Enqiao Lu, Guangyang Wu, Zeyu Liang, Meng Luo, Jinchang Zhang, Yanlin Li, Jixian Liu, Run Liu, Bolong Feng, Yi Zhang, Chongbin Yu, Wangbo Zhao, Lei Wang, Jun Cheng, Pengfei Zhou",
       "url": "https://huggingface.co/papers/2612.28817",
-      "score": 82,
+      "score": 88,
       "meta": {
         "source": "huggingface",
-        "upvotes": "82",
+        "upvotes": "88",
         "paperId": "2612.28817"
       }
     },
@@ -191,10 +191,10 @@
       "description_zh": "离散扩散语言模型可以并行生成许多标记，但通常在一个步骤内独立采样每个标记。在低步数下质量会急剧下降，从而激发了联合代币分配的易于处理的模型。我们引入了联合离散扩散（JoDD），它将一个小的线性链条件随机场（CRF）头添加到冻结的扩散主干中，以通过精确的全词汇归一化、边缘化和采样来对缺失令牌的联合分布进行建模。有两个想法使这项工作在实践中发挥作用：成对转换的低等级上下文参数化几乎不会增加开销，以及一次性对所有缺失标记进行评分的揭示所有目标。标准小显示 ELBO 训练很少同时显示相邻标记，因此对标记依赖性的监督较弱； Reveal-all 训练消除了这个瓶颈，让单个头可以处理任何去噪预算。在四个冻结主干（iLLaDA、Dream、MDLM 和 Duo）中，单个 sim100k 参数头的性能比本机解码快一半（1.9 倍吞吐量），并且匹配令牌熵。从 iLLaDA 上的人类文本竞技场评估来看，审稿人强烈喜欢 JoDD，而不是慢 1.7 倍的微调模型和其他联合方法。最后，单个跨域共享头将这些增益扩展到数学和代码，匹配微调的准确性大约快 1.2 倍——每一步采样多个令牌的任务本质上是困难的。",
       "authors": "Andreas Bjerregaard, Ole Winther",
       "url": "https://huggingface.co/papers/2612.29437",
-      "score": 4,
+      "score": 5,
       "meta": {
         "source": "huggingface",
-        "upvotes": "4",
+        "upvotes": "5",
         "paperId": "2612.29437"
       }
     },
@@ -203,7 +203,7 @@
       "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
       "title_zh": "PhyState：从 RGB 到基于物理的 4D 潜在世界模型",
       "description": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they collide. Our key idea is to construct a compact latent space from a pretrained visual encoder for 4D perception and roll it forward to generate diverse futures. From the predicted latents, we decode future 3D point tracks, velocities, and collisions with a 4D perception model. A good latent must both perceive and forecast well. We test five pretrained encoders, frozen and finetuned, on synthetic and real robot data. We find that good perception does not imply good forecasting, and that 4D supervision, not RGB reconstruction, makes a better latent. From a single RGB frame, PhyState matches PointWorld-L, which takes 3D points as input, on 3D point prediction. It also beats a video generation baseline on real-world rope manipulation with model-predictive control. Project page: https://phystate.github.io/.",
-      "description_zh": "我们推出了 PhyState，这是一个世界模型，可以根据 RGB 预测基于物理的 4D 未来。 PhyState 不是预测像素，而是预测物体在 3D 中的位置、移动速度以及碰撞时间。我们的关键想法是从用于 4D 感知的预训练视觉编码器构建一个紧凑的潜在空间，并将其向前滚动以生成多样化的未来。根据预测的潜在信息，我们使用 4D 感知模型解码未来的 3D 点轨迹、速度和碰撞。一个好的潜伏者必须能够很好地感知和预测。我们在合成和真实的机器人数据上测试了五个预训练的编码器（经过冻结和微调）。我们发现良好的感知并不意味着良好的预测，并且 4D 监督（而不是 RGB 重建）可以产生更好的潜在效果。从单个 RGB 帧来看，PhyState 在 3D 点预测方面与 PointWorld-L 相匹配，后者将 3D 点作为输入。它还通过模型预测控制击败了现实世界绳索操纵的视频生成基线。项目页面：https://phystate.github.io/。",
+      "description_zh": "我们推出了 PhyState，这是一个世界模型，可以根据 RGB 预测基于物理的 4D 未来。 PhyState 不是预测像素，而是预测物体在 3D 中的位置、移动速度以及碰撞时间。我们的关键想法是从用于 4D 感知的预训练视觉编码器构建一个紧凑的潜在空间，并将其向前滚动以生成多样化的未来。根据预测的潜在信息，我们使用 4D 感知模型解码未来的 3D 点轨迹、速度和碰撞。一个好的潜伏者必须能够很好地感知和预测。我们在合成和真��的机器人数据上测试了五个预训练的编码器（经过冻结和微调）。我们发现良好的感知并不意味着良好的预测，并且 4D 监督（而不是 RGB 重建）可以产生更好的潜在效果。从单个 RGB 帧来看，PhyState 在 3D 点预测方面与 PointWorld-L 相匹配，后者将 3D 点作为输入。它还通过模型预测控制击败了现实世界绳索操纵的视频生成基线。项目页面：https://phystate.github.io/。",
       "authors": "Yuqun Wu, Vikram Voleti, Mallikarjun Byrasandra Ramalinga Reddy, Henry Che, Wei Cao, Derek Hoiem, Shenlong Wang, Shimon Vainer, Mark Boss",
       "url": "https://huggingface.co/papers/2612.28870",
       "score": 2,
@@ -218,7 +218,7 @@
       "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
       "title_zh": "ULoC：因果关系统一阶梯的稀疏基础模型",
       "description": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals).\n  We present ULoC (Unified Ladder of Causation), a prior-data fitted network trained on synthetic structural causal models and public datasets. ULoC supports causal graph discovery, observational prediction, interventions, fusion of observational and experimental data, and individual counterfactuals in a single pretrained network. The architecture combines sparse row attention with induced column attention to process wide and tall tables, an important real-world consideration.",
-      "description_zh": "从业者通常有兴趣从表格数据中回答三类问题：根据我们观察到的情况会发生什么（关联），如果我们通过改变变量的值进行干预会发生什么（干预），以及如果采取一些不同的选择，个人会发生什么（反事实）。\n  我们提出了 ULoC（因果关系统一阶梯），这是一种在合成结构因果模型和公共数据集上训练的先验数据拟合网络。 ULoC 支持因果图发现、观察预测、干预、观察和实验数据的融合以及单个预训练网络中的个体反事实。该架构结���了稀疏行注意力和诱导列注意力来处理宽和高的表，这是现实世界中一个重要的考虑因素。",
+      "description_zh": "从业者通常有兴趣从表格数据中回答三类问题：根据我们观察到的情况会发生什么（关联），如果我们通过改变变量的值进行干预会发生什么（干预），以及如果采取一些不同的选择，个人会发生什么（反事实）。\n  我们提出了 ULoC（因果关系统一阶梯），这是一种在合成结构因果模型和公共数据集上训练的先验数据拟合网络。 ULoC 支持因果图发现、观察预测、干预、观察和实验数据的融合以及单个预训练网络中的个体反事实。该架构结��了稀疏行注意力和诱导列注意力来处理宽和高的表，这是现实世界中一个重要的考虑因素。",
       "authors": "Max Pagels",
       "url": "https://huggingface.co/papers/2612.27545",
       "score": 3,
