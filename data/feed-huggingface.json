@@ -1,231 +1,231 @@
 {
   "source": "huggingface",
-  "updatedAt": "2026-12-22T23:57:06.543Z",
+  "updatedAt": "2026-12-23T23:50:40.791Z",
   "count": 15,
   "items": [
     {
-      "id": "2612.32299",
-      "title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing",
-      "title_zh": "Rosace：为图像生成和编辑提供许多步骤扩散模型",
-      "description": "Model-as-a-service platforms serve a growing catalog of image generation and editing models, many of which are now distilled from 50-100 denoising steps down to 4-8. Serving such catalogs on shared GPUs requires adapting GPU allocation to bursty demand across models and uneven costs across each model's VLM encode, DiT denoise, and VAE decode stages. But a model can run only on GPUs that hold its weights, and GPU memory cannot hold enough replicas of every model to cover its bursts. Existing systems therefore either bind models to fixed GPUs, limiting where a burst can be served, or load weights from host memory on demand, which fits the service-level objective (SLO) slack of 50-step models but exceeds the sub-second slack of few-step ones.\n  We present Rosace, a system for serving many few-step diffusion models on a multi-GPU node under one principle: store once, run anywhere. To this end, its data plane keeps the entire catalog resident across the node's GPUs by sharing the VLM across models and partitioning the shared VLM and each DiT into one slice per GPU. Using the node's fast GPU interconnect, any GPU can rebuild any DiT from peer slices within one denoising step. Its execution plane decouples the three stages from fixed GPUs: each stage and each denoising step runs on any number of GPUs, using streamed VLM encoding, sequence-parallel DiT denoising, and strip-wise VAE decoding. At stage and step boundaries, its control plane assigns each request the fewest GPUs to meet its deadline, lends idle GPUs under light load, and sheds infeasible requests under overload. On an NVLink-connected 8xH100 node serving ten models, Rosace improves SLO attainment by up to 56.2 points over DiFlow, the strongest baseline, and sustains up to 5.7x its load at 80% SLO attainment.",
-      "description_zh": "模型即服务平台为越来越多的图像生成和编辑模型提供服务，其中许多模型现在已从 50-100 级降噪步骤精简到 4-8 级。在共享 GPU 上提供此类目录需要调整 GPU 分配，以适应模型之间的突发需求以及每个模型的 VLM 编码、DiT 降噪和 VAE 解码阶段的不均匀成本。但模型只能在能够承受其重量的 GPU 上运行，而 GPU 内存无法容纳每个模型的足够副本来应对其突发情况。因此，现有系统要么将模型绑定到固定 GPU，限制可以服务突发的位置，要么按需从主机内存加载权重，这符合 50 步模型的服务级别目标 (SLO) 裕度，但超过了少步模型的亚秒级裕度。\n  我们推出了 Rosace，这是一种在多 GPU 节点上提供许多步骤扩散模型的系统，遵循一个原则：存储一次，随处运行。为此，其数据平面通过跨模型共享 VLM 并将共享 VLM 和每个 DiT 划分为每个 GPU 一个切片，使整个目录驻留在节点的 GPU 上。使用节点的快速 GPU 互连，任何 GPU 都可以在一个去噪步骤内从对等切片重建任何 DiT。其执行平面将三个阶段与固定 GPU 解耦：每个阶段和每个去噪步骤都在任意数量的 GPU 上运行，使用流式 VLM 编码、序列并行 DiT 去噪和逐条 VAE 解码。在阶段和步骤边界，其控制平面为每个请求分配最少的 GPU 来满足其截止日期，在轻负载下借出空闲 GPU，并在过载时丢弃不可行的请求。在服务于 10 个模型的 NVLink 连接的 8xH100 节点上，Rosace 将 SLO 实现比最强基线 DiFlow 提高了高达 56.2 个点，并在 80% SLO 实现时维持了高达 5.7 倍的负载。",
-      "authors": "Yipeng Shen, Qianxu Wang, Jianwen Wu, Meiling Wang, Mingyan Yang, Haoran Qiu, Mahad Faruqi, Haoran You",
-      "url": "https://huggingface.co/papers/2612.32299",
-      "score": 1,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "1",
-        "paperId": "2612.32299"
-      }
-    },
-    {
-      "id": "2612.35377",
-      "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
-      "title_zh": "听起来不同的代价：音频语言模型中的口音偏差",
-      "description": "Audio language models (LMs) are now integrated into high-stakes, decision-oriented settings: hiring pipelines, oral assessments, and language proficiency tests. Prior work in natural language processing has primarily focused on how LMs respond to socially-driven textual variation. With the growing use of LMs that natively process audio, similar robustness and fairness issues arise for speech variation. In our work, we examine how accent variation in English inputs affects audio LMs' assessments of speakers. We evaluate six audio LMs on speech across five accent groups: American, British, Chinese, Indian, and Nigerian English. We find that several LMs assign lower speech delivery scores to Chinese- and Nigerian-accented speakers, regardless of content quality. At the individual level, delivery scores correlate negatively with acoustic distance from American English across three widely-used models (Spearman ρ= -0.35 to -0.66, all p < .05), suggesting that English speech is scored against an implicit American acoustic norm. Even though models are able to transcribe the speech in our studies, their assessment and perceptions of speakers may result in allocational harm. We release our code and corpus to support future analyses of bias in audio LMs.",
-      "description_zh": "音频语言模型 (LM) 现在已集成到高风险、面向决策的环境中：招聘渠道、口语评估和语言能力测试。自然语言处理方面的先前工作主要集中在 LM 如何响应社会驱动的文本变化。随着本地处理音频的 LM 的使用越来越多，语音变化也出现了类似的鲁棒性和公平性问题。在我们的工作中，我们研究了英语输入中的口音变化如何影响音频 LM 对说话者的评估。我们针对五个口音组的语音评估了 6 个音频 LM：美国英语、英国英语、中国英语、印度英语和尼日利亚英语。我们发现，无论内容质量如何，一些 LM 都会为讲中文和尼日利亚口音的人分配较低的演讲得分。在个人层面上，在三个广泛使用的模型中，传递分数与美式英语的声学距离呈负相关（Spearman ρ = -0.35 至 -0.66，所有 p < .05），这表明英语语音是根据隐含的美式声学标准进行评分的。尽管模型能够转录我们研究中的语音，但它们对说话者的评估和看法可能会导致分配伤害。我们发布了代码和语料库，以支持未来对音频 LM 中的偏差进行分析。",
-      "authors": "Aruna Srivastava, Orevaoghene Ahia, Li Lucy, Ashley Christendat, Sameep Chattopadhyay, Farhan Samir, Tejumade Afonja, Valentin Hofmann, Sachin Kumar, Noah A. Smith, Yulia Tsvetkov",
-      "url": "https://huggingface.co/papers/2612.35377",
-      "score": 5,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "5",
-        "paperId": "2612.35377"
-      }
-    },
-    {
-      "id": "2612.34617",
-      "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
-      "title_zh": "Turath-Nusantara：适用于 Kitab Kuning、Pegon、Jawi 和 Pesantren Makna Gandul 的洁净室 Unicode 16.0 基准和神经符号工具包",
-      "description": "Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatical glosses (Makna Gandul / rumuz), remains severely underserved by modern large language models (LLMs). Existing benchmarks fragment this ecosystem into disconnected silos: indigenous script benchmarks evaluate OCR and transliteration without Classical Arabic diacritization (Auto-Tashkeel) or Makna Gandul parsing, while Arabic diacritizers silently corrupt Pegon and Jawi codepoints (collapsing Pegon ga U+06AE vs. DBP Jawi U+0762, Pegon nya U+06D1 vs. Jawi U+06BD, or stripping the official Unicode 16.0 Pegon pepet U+0897). We introduce Turath-Nusantara v0.2, a clean-room Apache-2.0 benchmark of 240 balanced items across 4 tracks paired with a zero-dependency deterministic symbolic toolkit (turath_nusantara.py, 34/34 unit tests, 240/240 oracle self-test PASS) and a Neuro-Symbolic Guarded Auto-Tashkeel pipeline. Evaluating 4-bit open-weight models across NVIDIA L4 (aisingapore/Qwen-SEA-LION-v5-9B, NF4) and Apple M4 (mlx-community/Qwen3-8B-4bit, MLX) on v0.2 (n=240) exposes severe pure-LLM failure modes: zero-shot overall exact accuracy reaches only 23.75% (SEA-LION) and 9.17% (Qwen3), with 5.00% Unicode 16.0 script normalization and base consonant hallucination on 23.3%-31.7% of Auto-Tashkeel items. Integrating our Neuro-Symbolic Guard raises overall exact accuracy to 82.08% (+58.33 pp) and 77.50% (+68.33 pp), enforces 100.00% consonant integrity, and cuts Auto-Tashkeel DER by 21.4% relative overall (0.2215 to 0.1742) and 32.6% relative on Arabic-Pegon/Jawi code-switched lines (0.4222 to 0.2847).",
-      "description_zh": "东南亚伊斯兰文本遗产，涵盖无声古典阿拉伯语 (Kitab Kuning Gundul)、爪哇语/巽他语/马都拉语 Aksara Pegon、马来语 Aksara Jawi 和 Pesantren 行间语法注释 (Makna Gandul / rumuz)，但现代大语言模型 (LLM) 的服务仍然严重不足。现有的基准测试将这个生态系统分割成互不相关的孤岛：本地脚本基准测试在没有古典阿拉伯语变音符号（Auto-Tashkeel）或 Makna Gandul 解析的情况下评估 OCR 和音译，而阿拉伯语变音符号则默默地破坏 Pegon 和 Jawi 代码点（崩溃 Pegon ga U+06AE 与 DBP Jawi U+0762、Pegon nya U+06D1 与 Jawi） U+06BD，或剥离官方 Unicode 16.0 Pegon pepet U+0897）。我们推出了 Turath-Nusantara v0.2，这是一个干净的 Apache-2.0 基准测试，包含 4 个轨道上的 240 个平衡项目，并配有零依赖确定性符号工具包（turath_nusantara.py、34/34 单元测试、240/240 预言机自测试通过）和 Neuro-Symbolic Guarded Auto-Tashkeel 管道。在 v0.2 (n=240) 上评估 NVIDIA L4 (aisingapore/Qwen-SEA-LION-v5-9B, NF4) 和 Apple M4 (mlx-community/Qwen3-8B-4bit, MLX) 的 4 位开放权重模型暴露了严重的纯 LLM 故障模式：零样本总体精确精度仅达到 23.75% (SEA-LION) 和 9.17% (Qwen3)，5.00% 的 Unicode 16.0 脚本规范化和 23.3%-31.7% 的 Auto-Tashkeel ��目出现基本辅音幻觉。集成我们的 Neuro-Symbolic Guard 将整体精确度提高到 82.08% (+58.33 pp) 和 77.50% (+68.33 pp)，强制执行 100.00% 辅音完整性，并将 Auto-Tashkeel DER 相对整体降低 21.4%（0.2215 至 0.1742），相对降低 32.6%阿拉伯语-Pegon/Jawi 代码转换线（0.4222 至 0.2847）。",
-      "authors": "Ridlo Abelian",
-      "url": "https://huggingface.co/papers/2612.34617",
-      "score": 0,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "0",
-        "paperId": "2612.34617"
-      }
-    },
-    {
-      "id": "2612.31735",
-      "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks",
-      "title_zh": "NusaStack：开放的零 PyTorch Sovereign 印尼 AI 套件和 NusaBench 1.0 零泄漏基准",
-      "description": "Production Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture, and public services fail systematically under off-the-shelf English-centric model stacks due to short context limits, unredacted national identifiers violating Indonesia's Personal Data Protection Law (UU PDP No. 27/2022), dialect and code-switching collapse, domain hallucination, and edge quantization instability. We present NusaStack v2.4 and NusaBench 1.0, an open-weight, zero-PyTorch 15-model sovereign Indonesian AI suite spanning 12-genre multimodal document OCR (NusaDoc v3.0: 3.01%->95.14% exact record, 99.52% field accuracy across n=432 with standalone Q4_K_M + mmproj GGUF), speech ASR/TTS (NusaVoice, NusaSpeak), UU-PDP privacy guardrails (TamengNusa: 0.9756 ONNX / 0.9967 judge F1), eight Nusantara regional varieties (NusaDialek-4B: 11.25%->70.00% register accuracy, 96.74% strict code-switch JSON), 8K Matryoshka retrieval (NusaRAG: 0.994570 cosine parity at 162.85 MB, 26.4 ms/query), six vertical 8B specialists (NusaEdu-8B 69.72%, NusaHukum-8B 68.61%, NusaMed-8B 75.83% with 100% IGD triage recall, NusaFin-8B 63.06% with 66.67% live SQLite, NusaCode-8B 48.89% v1 exec, NusaAgri-8B 60.56% v1 exact), tool-calling agents (NusaAgent-4B 99.76%, NusaAgent-8B v2), and token-level span auditing (NusaVerif: 0.9824 long-context F1, 0.0000 drop). Using sensitivity-guided DP knapsack GGUF quantization (LAMQ Tier B, 1.95 GB), 4B edge models match BF16 accuracy (99.76% at 87.65 tok/s) without the 54.98-60.77 MB/tok cold flash I/O bottleneck of 35B MoE models. We release NusaBench 1.0 (pip/CLI zero-leakage and SHA-256 parity auditor), all 18 clean-room benchmarks, 31 models, and 19 interactive Spaces openly.",
-      "description_zh": "由于上下文限制短、未编辑的国家标识符违反印度尼西亚个人数据保护法（UU PDP No. 27/2022）、方言和代码转换崩溃、域幻觉和边缘量化不稳定，印度尼西亚跨企业、教育、法律、初级保健、政府科技工程、农业和公共服务的人工智能部署在现成的以英语为中心的模型堆栈下系统性失败。我们推出 NusaStack v2.4 和 NusaBench 1.0，这是一个开放权重、零 PyTorch 15 模型主权印度尼西亚 AI 套件，涵盖 12 种多模式文档 OCR（NusaDoc v3.0：3.01%->95.14% 精确记录，n=432 的现场准确度为 99.52%，独立 Q4_K_M + mmproj GGUF）、语音 ASR/TTS （NusaVoice、NusaSpeak）、UU-PDP 隐私护栏（TamengNusa：0.9756 ONNX / 0.9967 Judge F1）、八个 Nusantara 区域品种（NusaDialek-4B：11.25%->70.00% 注册精度、96.74% 严格的代码转换 JSON）、8K Matryoshka 检索（NusaRAG： 0.994570 余弦奇偶性，162.85 MB，26.4 ms/查询），六名垂直 8B 专家（NusaEdu-8B 69.72%、NusaHukum-8B 68.61%、NusaMed-8B 75.83%，具有 100% IGD 分类召回率，NusaFin-8B 63.06%，具有66.67% 实时 SQLite、NusaCode-8B 48.89% v1 exec、NusaAgri-8B 60.56% v1 精确）、工具调用代理（NusaAgent-4B 99.76%、NusaAgent-8B v2）和令牌级跨度审核（NusaVerif：0.9824 长上下文 F1，0.0000 下降）。使用灵敏度引导的 DP 背包 GGUF 量化（LAMQ Tier B，1.95 GB），4B 边缘模型与 BF16 精度相匹配（87.65 tok/s 时为 99.76%），而没有 35B MoE 模型的 54.98-60.77 MB/tok 冷闪存 I/O 瓶颈。我们公开发布 NusaBench 1.0（pip/CLI 零泄漏和 SHA-256 奇偶校验审核器）、所有 18 个洁净室基准、31 个模型和 19 个交互式空间。",
-      "authors": "Ridlo Abelian",
-      "url": "https://huggingface.co/papers/2612.31735",
-      "score": 0,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "0",
-        "paperId": "2612.31735"
-      }
-    },
-    {
-      "id": "2612.31683",
-      "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis",
-      "title_zh": "数学的形式和自然语言表示有何共同之处：通过柏拉图表示假说的精益验证分析",
-      "description": "If two theorems have similar representations in Lean, do their English descriptions also have similar representations? This study examines how far this agreement depends on the names of mathematical constants and on the logical structure of the statements. The analysis uses 8,000 mathlib theorems and five frozen encoders applied to both Lean and English, giving 25 encoder pairs. Linear centered kernel alignment (CKA) measures how closely the two sets of representations agree on which theorems are similar. In the main sample of 4,000 theorems, mean CKA was 0.406 for single observations and 0.636 after a reliability correction based on multiple versions of each theorem (CKA*). Hypotheses, criteria and decision rules were fixed before the main analysis. On 1,713 theorems, three interventions could be compared while the English descriptions were held fixed. Replacing non-logical constants with aliases that Lean verified as definitionally equal to the originals reduced CKA* by 0.367 on average; changing a quantifier reduced it by 0.005 and removing a hypothesis by 0.009. Across encoder pairs, the mean relative decrease under alias substitution was 54.2% (95% bootstrap interval 52.3-56.0%). The two structural changes also had little effect on the similarities among Lean representations alone, and encoders trained on Lean or code data did not change this pattern. For these encoders, high linear alignment between Lean and English does not by itself establish sensitivity to changes in logical structure.",
-      "description_zh": "如果两个定理在 Lean 中有相似的表示，那么它们的英文描述也有相似的表示吗？这项研究检验了这种一致性在多大程度上取决于数学常数的名称和陈述的逻辑结构。该分析使用 8,000 个 mathlib 定理和五个应用于 Lean 和 English 的冻结编码器，提供 25 个编码器对。线性中心核对齐 (CKA) 衡量两组表示在哪些定理相似方面的一致程度。在 4,000 个定理的主要样本中，单次观测的平均 CKA 为 0.406，基于每个定理的多个版本 (CKA*) 进行可靠性校正后，平均 CKA 为 0.636。在主要分析之前就确定了假设、标准和决策规则。对于 1,713 个定理，可以在英语描述保持不变的情况下比较三种干预措施。用 Lean 验证定义上等于原始值的别名替换非逻辑常量，平均将 CKA* 减少 0.367；更改量词将其减少 0.005，并删除假设 0.009。在编码器对中，别名替换下的平均相对下降为 54.2%（95% bootstrap 区间为 52.3-56.0%）。这两种结构变化对精益表示之间的相似性也几乎没有影响，并且在精益或代码数据上训练的编码器并没有改变这种模式。对于这些编码器，精益和英语之间的高度线性对齐本身并不能建立对逻辑结构变化的敏感性。",
-      "authors": "Fatih Kutlu",
-      "url": "https://huggingface.co/papers/2612.31683",
-      "score": 1,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "1",
-        "paperId": "2612.31683"
-      }
-    },
-    {
-      "id": "2612.31846",
-      "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes",
-      "title_zh": "HistoDelta：通过仅学习变化来预测连续组织学",
-      "description": "Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained. A world model that forecasts, from the current section, how the next one changes could preview it before cutting. However, registered serial sections are scarce, which limits the training of such a model. Directly training an image generator on these few pairs raises two problems: (a) Adjacent sections share most of their structure, so a forecast that predicts no change still scores high on image similarity. (b) Designed for realism, the generators we test predict changes that are too large and off the true direction. Their unscaled single samples thus lie farther from the true section in feature space than the current section does. To address these problems, we propose HistoDelta, a world model that forecasts the change between sections in frozen pathology features. To make up for the scarce pairs, HistoDelta is first pretrained on 3D prostate volumes and then fine-tuned on the target dataset. For (a), we score each forecast by how much of the error of reusing the current section it removes. For (b), HistoDelta keeps the tokens of the current section and adds a learned change to each, initialized at zero. Trained on only 1% of the skin training patients (four patients per draw), HistoDelta has the lowest average error among the forecasters we trained on the same data. On held-out prostate biopsy volumes, it also beats reusing the current section at deeper intervals of 100-300 micrometers. Our code will be made publicly available.",
-      "description_zh": "病理学家会连续切割切片以获得额外的染色和更深的层次，但每个昂贵的切片在切割和染色之前仍然未知。一个世界模型，从当前部分预测下一个部分如何变化，可以在剪辑之前预览它。然而，注册的序列部分很少，这限制了这种模型的训练。直接在这几对上训练图像生成器会产生两个问题：（a）相邻部分共享大部分结构，因此预测没有变化的预测在图像相似性方面仍然得分很高。 (b) 为真实性而设计，我们测试的生成器预测的变化太大且偏离真实方向。因此，它们未缩放的单个样本比当前部分距离特征空间中的真实部分更远。为了解决这些问题，我们提出了 HistoDelta，这是一种世界模型，可以预测冰冻病理特征切片之间的变化。为了弥补稀缺的配对，HistoDelta 首先在 3D 前列腺体积上进行预训练，然后在目标数据集上进行微调。对于 (a)，我们根据重用当前部分消除的错误量对每个预测进行评分。对于 (b)，HistoDelta 保留当前部分的标记，并向每��标记添加学习的更改，初始化为零。 HistoDelta 仅对 1% 的皮肤训练患者进行训练（每次抽取 4 名患者），在我们使用相同数据训练的预测器中，其平均误差最低。对于保留的前列腺活检体积，它也优于以 100-300 微米的更深间隔重复使用当前切片。我们的代码将公开。",
-      "authors": "Yu-Fan Lin, Chia-Yen Lee, Yixiang Wang, Chih-Chung Hsu, Yi-Chen Yeh, Lalit K. Mestha, Xin Li, Ming-Ching Chang",
-      "url": "https://huggingface.co/papers/2612.31846",
+      "id": "2612.35528",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "title_zh": "Atlas：用于生成基于地图的世界的持久空间记忆",
+      "description": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and updated recurrently by location rather than by time. On Minecraft villages, Atlas outperforms baselines based on frame retrieval, 3D world states and latent registers, restoring the identity of the mob seen before in 77% of returns within the map, against at most 21% for the baselines. We further show that Atlas extends to dynamic scenes, updating its memory as the world changes. Anchored to the map, the same memory can also be shared between multiple characters.",
+      "description_zh": "视频世界建模的最新发展允许对生成的环境进行交互式探索。然而，这些模型很难保持对世界的一致记忆：当返回到之前探索过的区域时，它们会生成一个与之前观察到的世界不同的世界。检索过去的帧只能部分解决这个问题，因为其成本随着生成长度而不是世界大小的增加而增加，并且随着世界的变化，存储的帧会变得陈旧。我们建议 Atlas 来学习隐式的、基于地图的世界记忆。 Atlas 联合生成第一人称视角和抽象的自上而下的世界地图，以跨越所探索的世界的可扩展内存为条件。由于模型生成自己的地图，因此内存单元可以与地图位置相关联，因此可以按位置而不是按时间循环读取和更新内存。在 Minecraft 村庄中，Atlas 的性能优于基于帧检索、3D 世界状态和潜在寄存器的基线，在地图内 77% 的返回中恢复之前看到的生物的身份，而基线最多为 21%。我们进一步表明，Atlas 可以扩展到动态场景，随着世界的变化而更新其记忆。锚定在地图上，相同的记忆也可以在多个角色之间共享。",
+      "authors": "Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan, Philip Torr, Jeffrey Hawke, Fabio Pizzati, Jesse Allardice",
+      "url": "https://huggingface.co/papers/2612.35528",
       "score": 2,
       "meta": {
         "source": "huggingface",
         "upvotes": "2",
-        "paperId": "2612.31846"
+        "paperId": "2612.35528"
       }
     },
     {
-      "id": "2612.18871",
-      "title": "ITDRBench: An Agent in a China Shop",
-      "title_zh": "ITDRBench：瓷器店的代理商",
-      "description": "In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production workloads running. A change can be urgent before the agent knows which services it could disrupt. Checking dependencies can narrow the response and protect those services. The attacker can still cause damage or take data during those checks. In an identity breach, the same access can let an intruder take data and let an application serve legitimate requests. ITDRBench tracks exports and service health during the response. From the state at report submission, it checks for further exports and separately observes service health under continued demand. Across 11 simulated enterprise incidents, only 2 of 429 agent attempts passed every grading check. Some agents stopped further exports after records had already left. Some services handled every request at submission and failed during follow-up.",
-      "description_zh": "在现场事件中，防御代理必须管理快速采取行动遏制攻击者与保持生产工作负载运行之间的紧张关系。在代理知道可能会中断哪些服务之前，更改可能是紧急的。检查依赖关系可以缩小响应范围并保护这些服务。攻击者仍然可以在这些检查期间造成损坏或窃取数据。在身份泄露中，相同的访问可以让入侵者获取数据并让应用程序服务合法请求。 ITDRBench 跟踪响应期间的导出和服务运行状况。从提交报告时的状态来看，它检查进一步的出口，并单独观察持续需求下的服务健康状况。在 11 起模拟企业事件中，429 次代理尝试中只有 2 次通过了每项分级检查。一些代理商在记录消失后停止了进一步的出口。有些服务在提交时处理了每个请求，但在后续过程中失败了。",
-      "authors": "Steven Dashevsky, Roy Hajaj, Amit Berger, Yoav Ravid",
-      "url": "https://huggingface.co/papers/2612.18871",
-      "score": 1,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "1",
-        "paperId": "2612.18871"
-      }
-    },
-    {
-      "id": "2612.24815",
-      "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
-      "title_zh": "不要重新启动循环：循环扩散语言模型中的携带状态",
-      "description": "Looped diffusion language models combine masked diffusion, which unmasks a sequence over many denoising steps, with looped transformers, which apply the same block of layers several times. They iterate along two axes, over denoising steps and over loop iterations within each step, and along each, more iterations buy quality at the cost of speed. In their standard form, however, both axes meet the same bottleneck: only the partially unmasked sequence passes from one denoising step to the next, while the final hidden states and predictions at the positions that stay masked, and the state of the loop, are discarded. Carries relieve this bottleneck by passing the discarded state on to the next step: horizontal carries, developed for non-looped models, pass on the final hidden states or predictions, and a vertical carry starts the next step's loop from where the previous one ended. Our main goal is to study the two carries separately and, above all, in combination, which the doubly iterative nature of looped diffusion models makes natural. To obtain models suited to evaluating carries on challenging generative tasks, we first compare looped and non-looped models trained from scratch in the standard language-modeling setting at up to 1.3B parameters. As for autoregressive models, looping improves likelihood and every downstream task, most of all math and reasoning. We find that horizontal carries improve quality when denoising steps are many and that the vertical carry lets the model loop less; together, on unconditional generation and on mathematical reasoning (GSM8K), they give the best quality at a lower cost per denoising step.",
-      "description_zh": "循环扩散语言模型将屏蔽扩散（通过多个去噪步骤揭开序列的屏蔽）与循环变压器（多次应用相同的层块）相结合。它们沿着两个轴迭代，在每个步骤内进行去噪步骤和循环迭代，并且沿着每个轴，更多的迭代以速度为代价购买质量。然而，在它们的标准形式中，两个轴都遇到相同的瓶颈：只有部分未屏蔽的序列从一个去噪步骤传递到下一个去噪步骤，而保留屏蔽的位置处的最终隐藏状态和预测以及循环的状态都被丢弃。进位通过将丢弃的状态传递到下一步来缓解这一瓶颈：为非循环模型��发的水平进位传递最终的隐藏状态或预测，而垂直进位则从上一个步骤结束的位置开始下一个步骤的循环。我们的主要目标是分别研究这两个进位，最重要的是结合起来，循环扩散模型的双重迭代性质使这变得自然。为了获得适合评估具有挑战性的生成任务的模型，我们首先比较在标准语言建模设置中以高达 1.3B 参数从头开始训练的循环模型和非循环模型。对于自回归模型，循环可以提高可能性和每个下游任务，尤其是数学和推理。我们发现，当去噪步骤很多时，水平进位可以提高质量，而垂直进位可以让模型循环更少；在无条件生成和数学推理 (GSM8K) 方面，它们共同以较低的每个去噪步骤成本提供最佳质量。",
-      "authors": "Emmanouil Angelis, Tobias Höppe, Vincent Pauline, Kalyan Varma Nadimpalli, Stefan Bauer",
-      "url": "https://huggingface.co/papers/2612.24815",
-      "score": 2,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "2",
-        "paperId": "2612.24815"
-      }
-    },
-    {
-      "id": "2612.35519",
-      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-      "title_zh": "OmegaLoop：在语言模型中实现可扩展的深度循环",
-      "description": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly with loop depth. For looping to scale efficiently, each additional loop should reliably improve accuracy without incurring excessive latency. To address these challenges, we introduce OmegaLoop, a unified recipe for training looped LLMs. OmegaLoop is built on the insight that intermediate states across loops can not only lay the foundation for progressively accurate predictions, but also be reused to accelerate decoding. To support incremental refinement across loops while keeping cross-loop transitions lightweight for decoding acceleration, we propose Cross-Loop Residual (CLR) updates, which extend standard pre-norm residuals across loops via an identity residual stream. We complement CLR with a Stochastic Loop Training strategy that distributes supervision across all loop depths within each batch, encouraging monotonic accuracy gains as depth increases. Together, these techniques enable an Aggressive Speculative Decoding (ASD) scheme in which shallow loops serve as early verifiers to guide subsequent drafting. To further reduce decoding latency, we introduce Shift-Residual Parallel (SRP) decoding, which extends CLR with the token-shifting mechanism of the Parallel Loop Transformer. SRP preserves parallel efficiency while matching the prediction quality of sequential looping. We validate OmegaLoop on a mixture-of-experts (MoE) model with 4.8B total and 0.46B active parameters pretrained on 100B tokens, and justify our design choices through extensive ablation studies.",
-      "description_zh": "循环 Transformer 在不添加参数的情况下增加了大型语言模型 (LLM) 的有效深度。尽管之前的工作已经显示出有希望的结果，但循环深度（即迭代次数）尚未被证明是LLM的可靠且有效的缩放轴。对照研究表明，额外循环带来的收益会迅速减少，而解码延迟则随着循环深度大致呈线性增长。为了有效地扩展循环，每个附加循环都应该可靠地提高准确性，而不会产生过多的延迟。为了应对这些挑战，我们引入了 OmegaLoop，这是一种用于训练循环LLM的统一方法。 OmegaLoop 建立在这样的认识之上：跨循环的中间状态不仅可以为逐步准确的预测奠定基础，还可以重用以加速解码。为了支持跨循环的增量细化，同时保持跨循环转换的轻量级以实现解码加速，我们提出了跨循环残差（CLR）更新，它通过身份残差流扩展了跨循环的标准预范数残差。我们通过随机循环训练策略来补充 CLR，该策略将监督分布在每个批次内的所有循环深度上，随着深度的增加，鼓励单调精度增益。这些技术共同实现了积极推测解码（ASD）方案，其中浅循环充当早期验证器来指导后续起草。为了进一步减少解码延迟，我们引入了移位残差并行（SRP）解码，它通过并行循环变压器的令牌移位机制扩展了 CLR。 SRP 保持并行效率，同时匹配顺序循环的预测质量。我们在专家混合 (MoE) 模型上验证 OmegaLoop，该模型具有在 100B 代币上预训练的 4.8B 总参数和 0.46B 主动参数，并通过广泛的消融研究证明我们的设计选择是合理的。",
-      "authors": "Jingbo Zhou, Huan Ma, Xinjiang Lu, Yihao Lv, Zhenghai Chen, Peixu Wang, Hua Wu, Haifeng Wang",
-      "url": "https://huggingface.co/papers/2612.35519",
+      "id": "2612.23584",
+      "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
+      "title_zh": "门控 MLP 是 1 级专家的混合体",
+      "description": "We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width m is functionally equivalent to an MoE with m rank-1 experts whose router uses the same gating function as the gated MLP. This equivalence holds for any activation function and with top-k routing. Conversely, an MoE whose experts are gated MLPs can be computed with a single wide gated MLP and a router. In practice, the difference between gated MLPs and MoE layers is therefore a matter of design: how expressive to make each expert and how sparse to make the gating function.",
+      "description_zh": "我们证明，门控 MLP 和专家混合 (MoE) 层是现代人工智能模型的两个标准组件，它们之间的关系比普遍认为的更为密切。事实上，门控 MLP 是 MoE 层的特例。准确地说，隐藏宽度为 m 的门控 MLP 在功能上相当于具有 m 位 1 专家的 MoE，其路由器使用与门控 MLP 相同的门控函数。这种等价性适用于任何激活函数和 top-k 路由。相反，其专家是门控 MLP 的 MoE 可以使用单个宽门控 MLP 和路由器来计算。因此，��实践中，门控 MLP 和 MoE 层之间的差异是一个设计问题：如何使每个专家具有表达能力，以及使门函数如何稀疏。",
+      "authors": "Brandon Hsu",
+      "url": "https://huggingface.co/papers/2612.23584",
       "score": 4,
       "meta": {
         "source": "huggingface",
         "upvotes": "4",
-        "paperId": "2612.35519"
+        "paperId": "2612.23584"
       }
     },
     {
-      "id": "2612.35428",
-      "title": "Intellect-4",
-      "title_zh": "智力4",
-      "description": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents. Across 14 agentic benchmarks covering coding, knowledge work, and frontier environments, INTELLECT-4 outperforms DeepSeek-V4-Flash-0731 (post-trained from the same base model) on 13 of 14 suites, ranks first overall and on seven individual suites among six evaluated open-weight models, and defines the overall score-versus-inference-cost Pareto frontier. In cross-harness evaluations holding INTELLECT-4 weights fixed, model-harness co-training pays off directly: running natively as an RLM inside prime-agent places INTELLECT-4 at the top of the pass-rate versus cost frontier over external harnesses.",
-      "description_zh": "开放权重模型处理长期运行的代理工作的效果取决于共同设计训练后数据、环境、代理工具和强化学习 (RL) 基础设施。我们推出了 INTELLECT-4，这是一个 284B 参数的专家混合模型，在单个统一堆栈上经过 DeepSeek-V4-Flash-Base 的后训练，涵盖数据生成、监督微调、异步 RL（1,130 个步骤，在 456 B200 GPU 上需要 9.5 天）和评估。我们将 Hugging Face 上的模型权重与核心堆栈一起开源：prime-rl、验证器和 prime-agent。我们在 prime-agent 中训练 INTELLECT-4，因此它本身作为递归语言模型 (RLM) 运行：在持久内核中编写 Python，从代码调用工具，压缩上下文窗口之外的上��文，并将子任务委托给子代理。在涵盖编码、知识工作和前沿环境的 14 个代理基准中，INTELLECT-4 在 14 个套件中的 13 个套件上优于 DeepSeek-V4-Flash-0731（从同一基础模型进行后训练），总体排名第一，在 6 个评估的开放权重模型中的 7 个单独套件上排名第一，并定义了总体得分与推理成本帕累托前沿。在保持 INTELLECT-4 权重固定的跨线束评估中，模型线束协同训练直接获得回报：作为主要代理内部的 RLM 本地运行，将 INTELLECT-4 置于外部线束通过率与成本边界的顶部。",
-      "authors": "Prime Intellect Team, Konstantin Ntounas, Mika Senghaas, Daniel Auras, Phi Nguyen, Fares Obeid, Garrett Goon, Florian Brand, Seth Karten, Sebastian Müller, Elie Bakouch, Mario Sieg, Alex Zhang, Radhika Gaonkar, Eli Gottlieb, Kyle Wong, Parker Pettit, Anirudh Ravichandran, Brendan Rappazzo, Ilija Lichkovski, Hubert Pyskło, Christian Reetz, Will Brown, Damian Barabonkov, Stu Cao, Andrew Kirillov, Simon Kirsten, Aiman Ismail, Sai Krishna, Scott Cabrinha, Minh Hoang, Kevin Thomas, Chi McIsaac, Jannik Straube, Johannes Hagemann, Vincent Weisser, Sami Jaghouar",
-      "url": "https://huggingface.co/papers/2612.35428",
-      "score": 25,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "25",
-        "paperId": "2612.35428"
-      }
-    },
-    {
-      "id": "2612.33998",
-      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-      "title_zh": "思想与世界相遇的地方：具体代理安全带的剖析",
-      "description": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied agent harness as a first-class architectural research object and develops a closed-loop analytical framework linking deliberative reasoning with low-level control. Building on this framework, we decompose the design space around three fundamental gaps: the grounding, continuity, and experience gaps. We examine how harnesses bind model intent to action--perception contracts across sim--real backends, sustain stateful multi-timescale execution with failure recovery, and turn episodic memory into runtime adaptation and continual data flywheels. We further synthesize multidimensional evaluation metrics and examine existing benchmark coverage, identifying persistent limitations in disentangling model and harness contributions to closed-loop performance. Even as foundation models advance, moving generalist robots from resettable laboratory trials to dependable long-term deployment remains a system-level challenge that depends on model--harness co-evolution with verifiable safety and evidence-grounded adaptation.",
-      "description_zh": "基础模型，包括语言、视觉语言、视觉运动和世界动作模型，极大地扩展了机器人系统的功能。然而，将条件模型预测转化为可靠的物理操作取决于周围的运行时系统，我们将其称为具体代理工具。与离散的、很大程度上可逆的软件环境中的纯数字代理利用不同，具体化利用在连续动态、部分可观察性、体现异质性和不可逆风险下调解与物理世界的交互。然而，支持实体代理的运行时机制在机器人管道和实现附录中仍然是支离破碎的，没有统一的架构视角。这项工作将体现代理线束确立为一流的架构研究对象，并开发了一个将深思熟虑推理与低级控制联系起来的闭环分析框架。在此框架的基础上，我们围绕三个基本差距分解设计空间：基础差距、连续性差距和经验差距。我们研究了工具如何将模型意图与动作（跨模拟真实后端的感知契约）绑定起来，通过故障恢复维持有状态的多时间尺度执行，并将情景记忆转变为运行时适应和连续数据飞轮。我们进一步综合多维评估指标并检查现有基准覆盖范围，识别解开模型中持续存在的局限性并利用对闭环性能的贡献。即使基础模型不断进步，将通用机器人从可重置的实验室试验转向可靠的长期部署仍然是一个系统级挑战，这取决于模型——利用具有可验证安全性和基于证据的适应的共同进化。",
-      "authors": "Runyang Xia, Ziyi Zhang, Zihan Zhang, Linan Yue, Huirui Xu, Can Xie, Yizhi Wang, Yichen Xiao, Weibo Gao, Qisheng Su, Dongnan Gui, Zubin Zheng, Chenlong Yin, Shijie Lian, Bin Yu, Yao Zhang, Haishan Liu, Junli Ren, Shuo Tao, Yun Lin, Qiuzhi Liu, Kai Hu, Zhirui Zhang, Shimin Di, Lei Feng, Dengbao Wang, Jingdong Wang, Kai Chen, Yichao Du, Shuo Ren, Jiajun Zhang, Min-Ling Zhang",
-      "url": "https://huggingface.co/papers/2612.33998",
+      "id": "2612.32866",
+      "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
+      "title_zh": "ZipSRAdamW：通过 Emb32/LN32 保护、零除预处理器空间随机舍入和单通道融合 Triton 内核的无主 4 位 AdamW",
+      "description": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that deletes the FP32 master copy on dense 2D blocks while keeping full elementwise second moments, running on CUDA (SM75/SM80/SM120) and ROCm 6.4 with zero C++ build extensions. Emb32/LN32 retains sparse embeddings and 1D norms in FP32 and applies unbiased BF16 stochastic rounding (SR) to 2D weights, yielding 3.10-3.70 B/p persistent storage (1.06 B/p block-128 NF4/Dyn4 state; 3.10 B/p at 6.74B). Algebraic zero-division preconditioner-space Dyn4 SR with L1-cached codebooks and Philox-7 RNG achieves 0 mismatches over 100,000 elements and 0 register spills; dot-segment 2D-only Cautious masking protects untied lm_head layers. On RTX PRO 6000 Blackwell (SM120), opt.step() beats fused FP32 AdamW across 124M-3.48B (1.65x-2.68x) and torchao 4-bit by 4.73x-14.3x up to 6.74B (fused AdamW OOMs 96 GB); A100 SM80 reaches 1.43x (1.42B) and 1.44x (3.48B). In 24 GB VRAM, 3.48B runs in auto_bypass (17.80 GiB reserved; 14.29 GiB A100 / 14.52 GiB SM120 step-in-backward) and 6.74B runs via CPUOffloadZipSR plus step-in-backward (16.76 GiB alloc, 17.791 GiB reserved, 8.07 GB pinned host). A zero-confounder SM120 2x2 ablation isolates Cautious-2D gains of -0.0732 nat (124M) and -0.1259 nat (774M); ZipSR is 4.16x faster than torchao+Emb32 and 15.94x faster than nubank ZIP-SR at 774M. On RX 7800 XT ROCm 6.4, legacy v2 beats fused AdamW (1.365x/1.361x) while OSS v3.1 measures 0.779x/0.825x (Wave64 Philox-7). A single-seed Qwen2.5-1.5B RLVR check fits in 10.68 GiB reserved (0 nonfinite). Code: https://github.com/a2o-labs/zipsr-adamw",
+      "description_zh": "大多数 4 位 AdamW 优化器将优化器状态从 8.0 缩小到 1.00 或 0.51 B/p，但仍保留 4.0 B/p FP32 主副本，使持久内存停滞在 4.51-5.52 B/p 附近。我们推出了 ZipSRAdamW（v0.1.0、Triton v3.1、Schema v2），这是一个纯 Python 和 Triton 优化器，可删除密集 2D 块上的 FP32 主副本，同时保留完整的元素二阶矩，在 CUDA (SM75/SM80/SM120) 和 ROCm 6.4 上运行，具有零 C++ 构建扩展。 Emb32/LN32 保留了 FP32 中的稀疏嵌入和 1D 范数，并将无偏 BF16 随机舍入 (SR) 应用于 2D 权重，产生 3.10-3.70 B/p 持久存储（1.06 B/p 块 128 NF4/Dyn4 状态；6.74B 时 3.10 B/p）。具有 L1 缓存码本和 Philox-7 RNG 的代数零除预条件子空间 Dyn4 SR 实现了超过 100,000 个元素的 0 失配和 0 寄存器溢出；点段仅限 2D 谨慎的屏蔽可保护未绑定的 lm_head 层。在 RTX PRO 6000 Blackwell (SM120) 上，opt.step() 在 124M-3.48B (1.65x-2.68x) 上击败了融合 FP32 AdamW，在 6.74B 上击败了 torchao 4 位 4.73x-14.3x（融合 AdamW OOM 96 GB）； A100 SM80 达到 1.43x (1.42B) 和 1.44x (3.48B)。在 24 GB VRAM 中，3.48B 在 auto_bypass 中运行（17.80 GiB 保留；14.29 GiB A100 / 14.52 GiB SM120 向后步进），6.74B 通过 CPUOffloadZipSR 加向后步进运行（16.76 GiB 分配、17.791 GiB 保留、8.07 GB ���定主机）。零混杂 SM120 2x2 消融分离了谨慎的 2D 增益 -0.0732 nat (124M) 和 -0.1259 nat (774M)； ZipSR 在 774M 下比 torchao+Emb32 快 4.16 倍，比 nubank ZIP-SR 快 15.94 倍。在 RX 7800 XT ROCm 6.4 上，传统 v2 击败了融合 AdamW (1.365x/1.361x)，而 OSS v3.1 测量结果为 0.779x/0.825x (Wave64 Philox-7)。单种子 Qwen2.5-1.5B RLVR 检查适合 10.68 GiB 预留空间（0 个非有限）。代码：https://github.com/a2o-labs/zipsr-adamw",
+      "authors": "Lngel Kyo",
+      "url": "https://huggingface.co/papers/2612.32866",
       "score": 0,
       "meta": {
         "source": "huggingface",
         "upvotes": "0",
-        "paperId": "2612.33998"
+        "paperId": "2612.32866"
       }
     },
     {
-      "id": "2612.29217",
-      "title": "Large language models tailor political information to users' stated and inferred beliefs",
-      "title_zh": "大型语言模型根据用户陈述和推断的信念定制政治信息",
-      "description": "As LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We evaluate LLMs as potential echo chambers: informational environments that provide facts and opinions congenial to users' opinions. Treating each response as one random draw from the many claims a model can include in its responses, we measure how often each claim appears across groups of responses (about 54.9 million checks in total) and test whether this depends on the user's political ideology, across six LLMs. We find that models more often sample politically congenial claims, such that adding a liberal or conservative opinion to an otherwise neutral question substantially shifts the information models return toward the user's stated view. The informational differences between responses caused an overall gap in political lean of 37 percentage points, almost ten times natural response variation. These effects did not require a stated political opinion: when models instead received user memories derived from real partisans, with no mention of political affiliation, the same pattern emerged at a smaller magnitude. Even memories with no explicitly political content were enough to produce informational gaps between liberal-coded and conservative-coded users, and users with a personal stake in an issue received even more divergent information. Differences between ideological conditions were larger than differences between models, and all models leaned liberal overall. LLMs can thus act as informational echo chambers, personalizing not only their tone or agreement but also the facts they present.",
-      "description_zh": "随着LLM取代搜索引擎成为信息的门户，它们越来越多地影响着人们遇到的事实。我们将LLM视为潜在的回声室：提供与用户意见一致的事实和意见的信息环境。将每个响应视为从模型可以包含在其响应中的许多声明中随机抽取的一个，我们测量每个声明在响应组中出现的频率（总共约 5490 万个检查），并测试这是否取决于六个LLM的用户的政治意识形态。我们发现模型更经常采样政治上一致的主张，因此在其他中立的问题中添加自由派或保守派的意见会大大改变信息模型返回到用户陈述的观点。反应之间的信息差异导致政治倾向的总体差距达 37 个百分点，几乎是自然反应变化的十倍。这些影响不需要明确的政治观点：当模型接收来自真实党派的用户记忆时，不提及政治立场，相同的模式会以较小的幅度出现。即使没有明确政治内容的记忆也足以在自由派编码和保守派编码的用户之间产生信息差距，而在某个问题上有个人利害关系的用户会收到更加不同的信息。意识形态之间的差异大于模式之间的差异，所有模式总体上都倾向于自由主义。因此，LLM可以充当信息回音室，不仅可以个性化他们的语气或协议，还可以个性化他们所呈现的事实。",
-      "authors": "Mostafa Miandari Hossein, Victoria Oldemburgo de Mello, Jay J. Van Bavel, Michael Inzlicht, Cendri A. Hutcherson",
-      "url": "https://huggingface.co/papers/2612.29217",
-      "score": 6,
+      "id": "2612.37697",
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "title_zh": "VoxWM：自我进化的体素世界模型",
+      "description": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservation gating (VoxEvolve), and stateless single-frame rendering (Vox2Pix). On closed-loop end-to-end benchmarks, VoxWM cuts long-horizon revisit LPIPS by 76%-81%, retains 100% of live structural edits after extended excursions, and improves off-screen dynamic evolution IoU by 3.4x-4.4x, with component benchmarks confirming strong evolution stability, coherent 3D completion, and drift-free rendering. These results highlight explicit external 3D state paired with modular neural operators as an effective, promising design for persistent, self-evolving world models.",
+      "description_zh": "交互式世界模型很难将无限的空间持久性、忠实的编辑、自主动力学和无漂移观察结合起来，因为现有的视频和耦合的 3D 状态管道将内存、物理和外观纠缠在有界的卷展中。我们引入了 VoxWM（自进化体素世界模型），这是一种以无界、显式全局体素图为中心的解耦范式，作为唯一的跨模块和跨框架状态接口。确定性外部存储准确地处理空间寻址和用户交互，而独立的神经运算符（通过离散体素读写严格进行通信）执行邻居条件空间扩展（VoxGen）、具有静态保存门控的自主离屏物理演化（VoxEvolve）和无状态单帧渲染（Vox2Pix）。在闭环端到端基准测试中，VoxWM 将长期重访 LPIPS 减少了 76%-81%，在扩展偏移后保留了 100% 的实时结构编辑，并将离屏动态演化 IoU 提高了 3.4x-4.4x，组件基准测试证实了强大的演化稳定性、连贯的 3D 完成和无漂移渲染。这些结果强调了明确的外部 3D 状态与模块化神经算子的结合是持久、自我进化的世界模型的有效且有前途的设计。",
+      "authors": "Xingjian Tian, Zhehan Tan, Hongyi Chen, Guohuan Xie, Haoqin Zhang, Xinhao Huang",
+      "url": "https://huggingface.co/papers/2612.37697",
+      "score": 4,
       "meta": {
         "source": "huggingface",
-        "upvotes": "6",
-        "paperId": "2612.29217"
+        "upvotes": "4",
+        "paperId": "2612.37697"
       }
     },
     {
-      "id": "2612.30011",
-      "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
-      "title_zh": "Flash4DGS：用于动态场景渲染的快速且紧凑的 4D 高斯泼溅",
-      "description": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation differ. Uniform allocation therefore devotes storage and computation to capacity that may do little for reconstruction. Useful extensions are hard to identify before fitting them, because motion and residual magnitude are indirect cues, and updates to different Gaussians can interact. We introduce Flash4DGS, which activates appearance capacity only after verifying that a concrete joint update improves rendering. Starting from base color, we probe candidate four-dimensional spherical-harmonic (4DSH) bands with zero coefficients, preserving the current rendering. Cross-observation gradient agreement yields bounded coefficient updates, accepted only if they jointly lower the rendering loss on two disjoint sets of sampled observations not used to construct them. We evaluate on Neural 3D Video, MeetRoom, Technicolor light-field, and VRU Basketball. On Neural 3D Video, after the same 7k iterations on the same backbone, our method improves PSNR over Uniform 4DSH by 0.86 dB with 6.4% of non-DC coefficient rows active and 4.8x smaller models, while rendering at 1841 FPS. Code and pretrained weights are available at https://github.com/BinCVER/Flash4DGS.",
-      "description_zh": "当每个基元都接收完整的角度时间基础时，使用显式高斯模型捕获视图和时间相关的外观可能会代价高昂。高斯对渲染图像的贡献不同，并且它们对方向和时间变化的需求不同。因此，统一分配将存储和计算投入到对重建几乎没有作用的容量上。在拟合之前很难识别有用的扩展，因为运动和残差幅度是间接线索，并且不同高斯的更新可以相互作用。我们引入了Flash4DGS，它仅在验证具体联合更新改善渲染后才激活外观能力。从基色开始，我们探测零系数的候选四维球谐（4DSH）带，保留当前渲染。交叉观察梯度一致产生有界系数更新，只有当它们共同降低未用于构造它们的两个不相交的采样观察集的渲染损失时才接受。我们对 Neural 3D Video、MeetRoom、Technicolor light-field 和 VRU篮球进行评估。在神经 3D 视频上，在同一主干上进行相同的 7k 次迭代后，我们的方法将 PSNR 比 Uniform 4DSH 提高了 0.86 dB，其中 6.4% 的非 DC 系数行处于活动状态，模型较小 4.8 倍，同时以 1841 FPS 进行渲染。代码和预训练权重可在 https://github.com/BinCVER/Flash4DGS 获取。",
-      "authors": "Guoxi Huang, Ge Gao, Zipeng Qi, Haoran Wang, Zeke Xie, Nantheera Anantrasirichai",
-      "url": "https://huggingface.co/papers/2612.30011",
-      "score": 5,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "5",
-        "paperId": "2612.30011"
-      }
-    },
-    {
-      "id": "2612.33656",
-      "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-      "title_zh": "隐藏的积极因素：为什么代码检索基准低估了模型质量",
-      "description": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt, replacing heterogeneous annotation protocols with a consistent semantic standard. Applying a related idea at training time, we use a smaller LLM-supervised reranker to construct MegaCode, the largest semantically curated dataset for code search to date, with 193M positive (text, code) pairs, roughly an order of magnitude larger than prior curated corpora, and train a family of embedding models on it at four scales (0.5B-7B) with contrastive learning. Under the unified LLM-judged protocol, our fine-tuned 0.5B model achieves a higher average MRR@10 than the evaluated prior open code-retrieval embeddings with up to 8B parameters, while the fine-tuned 7B model outperforms the strongest baseline by 4.6 points.",
-      "description_zh": "文本代码嵌入支撑着现代代码智能系统，但该领域的进展受到系统性问题的阻碍：代码检索基准通常将有效的替代实现视为否定，从而使跨模型比较不稳定并降低测量性能。在对 11{,}861 个采样查询代码对进行的六基准审核中，被 GPT-5.4 标记为相关的候选者中有 58.9% 到 92.6% 不存在于原始肯定标签中。为了解决这种评估不一致的问题，我们采用了统一的协议，其中单个LLM法官在固定提示下重新注释每个模型的前 10 名检索到的候选者，用一致的语义标准取代异构注释协议。在训练时应用相关的想法，我们使用较小的 LLM 监督重排序器来构建 MegaCode，这是迄今为止用于代码搜索的最大语义策划数据集，具有 193M 正（文本，代码）对，大约比之前策划的语料库大一个数量级，并通过对比学习在四个尺度（0.5B-7B）上训练一系列嵌入模型。在统一的 LLM 评审协议下，我们的微调 0.5B 模型比之前评估的具有最多 8B 参数的开放代码检索嵌入实现了更高的平均 MRR@10，而微调的 7B 模型比最强基线高 4.6 个点。",
-      "authors": "Maria Ivanova, Vitaly Kadulin, Dmitrii Babaev",
-      "url": "https://huggingface.co/papers/2612.33656",
-      "score": 75,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "75",
-        "paperId": "2612.33656"
-      }
-    },
-    {
-      "id": "2612.31817",
-      "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
-      "title_zh": "从权重空间手术到对比过滤：LoRA 微调漂移的事后修复",
-      "description": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activations to correct small synthetic bugs, yet it remained unclear whether they scale to multi-billion-parameter LLMs or yield a reusable algorithm. We evaluate autonomous weight-editing agents on 4B-27B LLMs for programmatic CAD generation under a held-out evaluation protocol. Gradient-free weight editing fails to bootstrap new CAD skills from scratch, but effectively corrects catastrophic fine-tuning drift on 4B, 8B, and 27B models, reducing general-text KL drift by up to 94% while maintaining task accuracy. Auditing these runs shows that independent agent runs converge on the same closed-form operator on the LoRA input factor, which we formalize as Contrastive Covariance Filtering (CCF). Using domain and general activation covariances from a single forward pass, CCF computes a closed-form filter that retains domain behavior while suppressing general drift in minutes on one GPU without retraining. We evaluate CCF across three domains and three seeds each: programmatic CAD on 4B-27B models, MetaMathQA math on Llama-3.2-1B, and Dolly-15k safety on Qwen3.5-4B. Compared to WiSE-FT, CCF achieves up to 17.9x lower KL at higher CAD accuracy and 93% less WikiText-2 forgetting on math. On safety, it restores HEx-PHI alignment from 46.7% to 95.3%, and across benchmarks it outperforms Safe LoRA and training-time subspace baselines.",
-      "description_zh": "LoRA 微调可以快速使开放权重语言模型适应新领域，但通常会损害一般推理、指令遵循和安全对齐。最近的权重空间编程代理基于内部激活执行无梯度权重更新，以纠正小的合成错误，但仍不清楚它们是否可以扩展到数十亿参数的 LLM 或产生可重用的算法。我们在 4B-27B LLM 上评估自主权重编辑代理，以根据保留的评估协议进行程序化 CAD 生成。无梯度权重编辑无法从头开始引导新的 CAD 技能，但可以有效纠正 4B、8B 和 27B 模型上的灾难性微调漂移，将一般文本 KL 漂移减少高达 94%，同时保持任务准确性。审核这些运行表明，独立代理运行收敛于 LoRA 输入因子上的相同封闭式算子，我们将其形式化为对比协方差过滤 (CCF)。使用来自单次前向传递的域和一般激活协方差，CCF 计算一个封闭式滤波器，该滤波器保留域行为，同时在一个 GPU 上在几分钟内抑制一般漂移，而无需重新训练。我们跨三个领域和三个种子评估 CCF：4B-27B 模型上的程序化 CAD、Llama-3.2-1B 上的 MetaMathQA 数学以及 Qwen3.5-4B 上的 Dolly-15k 安全性。与 WiSE-FT 相比，CCF 在更高的 CAD 精度下实现了高达 17.9 倍的 KL 降低，并且 WikiText-2 数学遗忘减少了 93%。在安全性方面，它将 HEx-PHI 一致性从 46.7% 恢复到 95.3%，并且在基准测试中，它的表现优于 Safe LoRA 和训练时间子空间基线。",
-      "authors": "Soheyl Massoudi, Nathan Corecco, Grégory Duthé, Mark Fuge",
-      "url": "https://huggingface.co/papers/2612.31817",
+      "id": "2612.29375",
+      "title": "WAMology: What Matters in World Action Modeling",
+      "title_zh": "WAMology：世界行动建模中最重要的是什么",
+      "description": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the joint video loss, and the conditioning of actions on the predicted future. Our findings show that, first, removing the video loss barely affects LIBERO but reduces RoboLab success from 38% to 3% when training on DROID. Second, video pretraining matters most under strong visual perturbations in low-data regimes, but its importance relative to the other components diminishes as data scales. Third, conditioning on future observations matters most for generalization. We also find that the choice of architecture for coupling video and action barely affects success but affects computational cost, whereas observation history and frozen vision-language model features strongly improve success. Visual representations also matter: heavy spatial compression in the video encoder hides the benefit of larger backbones, and semantic targets yield strong WAMs even without video pretraining. Combining these findings, our 1.3B WAM trained only on DROID reaches 49.9% on RoboLab and 53.6% on MolmoSpaces, ranking first on both and outperforming larger policies that rely on robot mid-training, with 15x less training compute than the next-best model. On RoboDojo, the same recipe ranks first among policies without robot pretraining. We hope that our findings and recipe help the community build strong and efficient WAMs.",
+      "description_zh": "世界动作模型 (WAM) 共同预测未来的视频和动作，通常基于预先训练的语言条件视频模型来生成通用机器人策略。由于 WAM 的训练成本很高，因此其众多的设计选择在很大程度上仍未得到充分研究，并且新模型通常继承了之前的工作。我们对 WAM 进行了大规模研究，训练了 200 多个策略，并在四个基准上运行了超过 300 万次闭环试验：基于 LIBERO 的套件、RoboDojo、RoboLab 和 MolmoSpaces。我们首先解开定义 WAM 的三个组成部分：视频预训练、联合视频损失以及对预测未来的动作调节。我们的研究结果表明，首先，消除视频丢失几乎不会影响 LIBERO，但在 DROID 上训练时，RoboLab 的成功率从 38% 降低到 3%。其次，视频预训练在低数据情况下的强烈视觉扰动下最为重要，但其相对于其他组件的重要性随着数据规模的扩大而减弱。第三，以未来观察为条件对于泛化最重要。我们还发现，耦合视频和动作的架构选择几乎不会影响成功，但会影响计算成本，而观察历史和冻结的视觉语言模型特征会极大地提高成功。视觉表示也很重要：视频编码器中的大量空间压缩隐藏了较大骨干网的优势，即使没有视频预训练，语义目标也会产生强大的 WAM。结合这些发现，我们仅在 DROID 上训练的 1.3B WAM 在 RoboLab 上达到了 49.9%，在 MolmoSpaces 上达到了 53.6%，在两者上均排名第一，并且优于依赖机器人中期训练的更大策略，训练计算量比次优模型少 15 倍。在 RoboDojo 上，同样的配方在没有机器人预训练的策略中排名第一。我们希望我们的发现和秘诀能够帮助社区构建强大且高效的 WAM。",
+      "authors": "Elie Aljalbout, Moritz Reuss, Alperen Degirmenci, Jenai Xuning Yang, Yashraj Narang, Fabio Ramos",
+      "url": "https://huggingface.co/papers/2612.29375",
       "score": 2,
       "meta": {
         "source": "huggingface",
         "upvotes": "2",
-        "paperId": "2612.31817"
+        "paperId": "2612.29375"
+      }
+    },
+    {
+      "id": "2612.18237",
+      "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation",
+      "title_zh": "SAFARI：针对零样本对象导航的功能区域的目标自适应搜索",
+      "description": "Object-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment. Existing zero-shot methods primarily guide exploration toward unexplored areas, while viewpoint optimization is typically applied only after a target candidate has been detected. Consequently, a target requiring fine-grained observation can be missed even though its surrounding area has been traversed, and existing methods do not bring the search back to recover it. To address this limitation, we propose SAFARI, a zero-shot ObjectNav framework for target-adaptive search over functional regions. SAFARI incrementally groups nearby objects that support a shared function into functional regions, yielding a compact representation of local functional context. We further introduce a VLM-guided adaptive search policy with Region-Frontier Reasoning, which masks frontiers associated with regions where the target is unlikely to appear and selects objects in target-relevant regions for re-observation from a closer viewpoint. We evaluate SAFARI on HM3D-OVON, HM3D-v1, and HM3D-v2, where it achieves the highest SPL across all three benchmarks and the best or second-best SR among compared zero-shot methods. Ablation studies further validate the effectiveness of functional region construction and the complementary roles of frontier masking and object-guided re-observation.",
+      "description_zh": "对象目标导航（ObjectNav）需要代理在未知环境中找到目标对象。现有的零样本方法主要引导探索未探索的区域，而视点优化通常仅在检测到目标候选后才应用。因此，即使已经遍历了需要细粒度观察的目标的周围区域，也可能会错过该目标，并且现有方法不会返回搜索来恢复它。为了解决这个限制，我们提出了 SAFARI，一种零样本 ObjectNav 框架，用于功能区域的目标自适应搜索。 SAFARI 逐步将支持共享功能的附近对象分组到功能区域中���从而生成本地功能上下文的紧凑表示。我们进一步引入了带有区域边界推理的 VLM 引导的自适应搜索策略，该策略掩盖了与目标不太可能出现的区域相关的边界，并选择目标相关区域中的对象以从更近的角度重新观察。我们在 HM3D-OVON、HM3D-v1 和 HM3D-v2 上评估 SAFARI，它在所有三个基准测试中实现了最高的 SPL，并且在比较的零样本方法中实现了最佳或第二好的 SR。消融研究进一步验证了功能区域构建的有效性以及边界掩蔽和对象引导重观察的互补作用。",
+      "authors": "Kaibo Jin, Yun Pei, Minghang Zhu, Yuxin Guo, Qibin Hu, Minglin Chen, Sheng Ao",
+      "url": "https://huggingface.co/papers/2612.18237",
+      "score": 1,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "1",
+        "paperId": "2612.18237"
+      }
+    },
+    {
+      "id": "2612.25545",
+      "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
+      "title_zh": "数书籍，而不是单词：物理学中神经偏微分方程代理的标度定律",
+      "description": "Language models have well-known scaling laws, popularized as \"Chinchilla-optimal scaling\": grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo's 3D flow problems. Counting each case's millions of volume mesh points (interior points) as tokens, the rule predicts a 640M-parameter model that grows with the data. Instead, we find that parameters added by width stop helping early: at 12 layers and fixed steps, the error stops improving beyond noise near 38M parameters at every training-set size. This plateau holds with three seeds, retuned learning rates, stronger weight decay, a second architecture, 48 layers, and a second dataset, DrivAerML (surface pressure). Parameters added by depth help modestly: at width 384, 48 layers instead of 12 lower the error 7 to 9% at fixed steps at 489 and 2,011 cases, and 7% at fixed compute at full data. Ensembling is another scaling axis: an ensemble of three seeds lowers the error a further 7% at fixed steps. Counting points overstates the data, because the unit of data is the case. With every boundary face kept, cutting each case to 20,000 interior points costs nothing measurable, while removing the same number of points by dropping cases multiplies the error about 10 times. We also build an exploratory model of the best use of a fixed budget for an accurate neural PDE surrogate: at 12 layers, solving cases should take most of it until a dataset serves about 115 to 290 training runs; at 20 runs, USD 10M buys 84,400 to 182,000 cases.",
+      "description_zh": "语言模型具有众所周知的缩放法则，被称为“Chinchilla 最佳缩放”：随着数据增长模型，每个参数大约 20 个标记。我们在 ISLA 上测试了规则，ISLA 是边界驱动偏微分方程的转换器，在 7 到 2,011 个模拟案例（AeroZoo 的 3D 流问题）上以 1.3M 到 1.05B 参数进行训练。该规则将每个案例的数百万个体积网格点（内部点）计算为标记，预测出一个随数据增长的 640M 参数模型。相反，我们发现按宽度添加的参数很快就不再有帮助：在 12 层和固定步长时，在每个训练集大小的 38M 参数附近，误差停止改善超出噪声。这个平台包含三个种子、重新调整的学习率、更强的权重衰减、第二个架构、48 层和第二个数据集 DrivAerML（表面压力）。按深度添加的参数有一定帮助：宽度为 384 时，48 层（而不是 12 层）在 489 和 2,011 情况下的固定步长下将误差降低了 7% 至 9%，在完整数据的固定计算下将误差降低了 7%。集成是另一个缩放轴：三个种子的集成在固定步长下将误差进一步降低了 7%。计数点夸大了数据，因为数据的单位就是这样。在保留每个边界面的情况下，将每个案例切割为 20,000 个内部点无需花费任何可测量的成本，而通过丢弃案例来删除相同数量的点会使误差增加约 10 倍。我们还构建了一个探索性模型，充分利用固定预算来获得准确的神经偏微分方程代理：在 12 层中，解决案例应该占用大部分时间，直到数据集提供大约 115 到 290 次训练运行；在 20 次运行中，1000 万美元购买 84,400 至 182,000 箱。",
+      "authors": "Peter D. Sharpe, Sanjay Choudhry",
+      "url": "https://huggingface.co/papers/2612.25545",
+      "score": 1,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "1",
+        "paperId": "2612.25545"
+      }
+    },
+    {
+      "id": "2612.36984",
+      "title": "NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient",
+      "title_zh": "NeuraTensor：二元尖峰作为选择性状态空间层的输入，以及窄代理梯度的成本",
+      "description": "NeuraTensor is an open-source PyTorch library for sequence models in which a layer of leaky integrate-and-fire neurons feeds a selective state-space layer: the binary spike vector is the only input of that layer and also sets its step size and projections. We describe the block and its implementation and measure a 414,436-parameter instance against an LSTM, a GRU and a Transformer of the same size on two byte-level corpora, with one training recipe and five seeds. As released (version 4.3.0), the spiking model is the worst of the group on Tiny Shakespeare, at 2.650 +/- 0.034 bits per byte against 2.474 +/- 0.064 for the Transformer, while the same block without spikes is the best, at 2.358 +/- 0.013. A study of 84 variants of the neuron layer traces most of that gap to how the neurons are trained, not to the binary interface: the library's surrogate gradient is too narrow, and all neurons start with the same slow decay. With a rectangular surrogate and initial decays spread across the neurons, the same block with the same binary spikes reaches 2.393 +/- 0.012. On a slice of enwik8, where nothing was tuned, the same two settings take it from 2.807 to 2.482 +/- 0.006, against 2.618 +/- 0.028 for the Transformer. Both changes affect training only and are distributed as a patch. In an experimental variant, binary units without a membrane in a wider block come within 0.04 bits per byte of the same block without spikes on both corpora, with 14% of their outputs non-zero. We verify that streaming reproduces a full pass without a single differing spike, and report what does not favour the library: a training step about ten times slower than the baselines on a CPU, a parallel scan that does not beat a plain loop there, and a block without spikes that remains better on both corpora. The study is small in scale and makes no claim about large models, energy or neuromorphic hardware.",
+      "description_zh": "NeuraTensor 是一个用于序列模型的开源 PyTorch 库，其中一层泄漏集成和激发神经元为选择性状态空间层提供数据：二进制尖峰向量是该层的唯一输入，并且还设置其步长和投影。我们描述了该块及其实现，并在两个字节级语料库上针对 LSTM、GRU 和相同大小的 Transformer 测量了 414,436 个参数的实例，并使用一个训练配方和五个种子。在发布时（版本 4.3.0），尖峰模型是 Tiny Shakespeare 上最差的，每字节为 2.650 +/- 0.034 位，而 Transformer 为 2.474 +/- 0.064，而没有尖峰的同一块是最好的，为 2.358 +/- 0.013。一项针对神经元层 84 个变体的研究将大部分差距追溯到神经元的训练方式，而不是二进制接口：库的替代梯度太窄，并且所有神经元都以相同的缓慢衰减开始。通过矩形代理和初始衰减分布在神经元上，具有相同二进制尖峰的同一块达到 2.393 +/- 0.012。在 enwik8 的切片上，没有进行任何调整，相同的两个设置将其从 2.807 变为 2.482 +/- 0.006，而 Transformer 为 2.618 +/- 0.028。这两项更改仅影响训练并作为补丁分发。在一个实验变体中，较宽块中没有膜的二进制单元在同一块的每字节 0.04 位内，两个语料库上都没有尖峰，其输出中有 14% 为非零。我们验证了流式传输在没有单个不同尖峰的情况下重现了完整的传递，并报告了对库不利的因素：训练步骤比 CPU 上的基线慢大约十倍，并行扫描不会击败那里的普通循环，以及没有尖峰的块在两个语料库上都保持更好。该研究规模较小，没有涉及大型模型、能量或神经形态硬件。",
+      "authors": "Peter Fulle",
+      "url": "https://huggingface.co/papers/2612.36984",
+      "score": 1,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "1",
+        "paperId": "2612.36984"
+      }
+    },
+    {
+      "id": "2612.37522",
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "title_zh": "移动操作中的全身协调：何时、如何以及达到什么目的？",
+      "description": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the robot must start off to one side or move back as it pulls. Prior surveys largely study mobile manipulation by embodiment, planning method, or learning paradigm in isolation rather than comparing how systems coordinate. That comparison is pressing as module boundaries blur: robot-use agents issue motion commands via tools or code, learned policies assist task planning, and whole-body controllers handle more coordinated motion. Reviewing wheeled, legged, and hybrid robots, we ask how coordination responsibilities should be distributed across a system, distinguishing the functions of Planning, Acting, and Controlling (PAC) from the modules performing them. This division shapes what a policy must learn: depending on what the controller handles, it may jointly predict base and arm motions or simply output hand targets. We also examine how robots learn coordination across embodiments from real and simulated sources, from human videos to robot data, and compare how observation representations and action spaces capture body-hand and mobility-manipulation coupling. Assessing these choices requires more than task success, which rarely reveals whether a robot relied on a good starting stance, active body adjustment, or low-level control, or whether it can recover from disturbances. Comparing benchmarks with real-world applications, we analyze when whole-body coordination is needed, its practical gains, and the open challenges limiting its reliability. We hope this survey encourages researchers across robotics to recognize shared coordination problems and explore new solutions.",
+      "description_zh": "我们专注于全身协调，这是移动操控的核心问题。身体运动决定了手可以触及和发挥的范围，而身体互动则限制了身体的移动方式。例如，到达门把手的良好位置可能会留下很小的空间来拉门，因此机器人必须从一侧开始或在拉动时向后移动。先前的调查主要通过实施例、规划方法或孤立的学习范式来研究移动操作，而不是比较系统如何协调。随着模块边界的模糊，这种比较变得紧迫：机器人使用代理通过工具或代码发出运动命令，学习策略协助任务规划，全身控制器处理更协调的运动。回顾轮式、腿式和混合式机器人，我们提出如何在系统中分配协调职责，将规划、执行和控制 (PAC) 的功能与执行这些功能的模块区分开来。这种划分决定了策略必须学习的内容：根据控制器处理的内容，它可以联合预测底座和手臂运动，或者简单地输出手部目标。我们还研究了机器人如何从真实和模拟来源、从人类视频到机器人数据中学习跨实施例的协调，并比较观察表示和动作空间如何捕捉身体-手和移动-操纵耦合。评估这些选择需要的不仅仅是任务成功，这很少能揭示机器人是否依赖于良好的起始姿势、主动的身体调整或低水平的控制，或者是否可以从干扰中恢复。通过将基准与实际应用进行比较，我们分析了何时需要全身协调、其实际收益以及限制其可靠性的公开挑战。我们希望这项调查能够鼓励机器人领域的研究人员认识到共同的协调问题并探索新的解决方案。",
+      "authors": "Douyu Wu, Yinghua Hong, Gengxiong Zhuang, Zhixu Yue, Zhiyuan Zhu, Hong-Wei Ding, Ji Wu, Xirui Li, Shu Han, Fengyuan Yang, Jinli Liao, Luying Huang, Qingqiu Huang, Tong Wu, Gui-Song Xia, Xiaoqing Ye",
+      "url": "https://huggingface.co/papers/2612.37522",
+      "score": 16,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "16",
+        "paperId": "2612.37522"
+      }
+    },
+    {
+      "id": "2612.34680",
+      "title": "Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents",
+      "title_zh": "计划，而不是位置：离散步骤代码作为紧凑、可编辑的潜在文本",
+      "description": "Concept models first write a compact latent that fixes what an answer will say, then decode it into text. They are judged by that text, which hides whether a failure lies in the latent or in the generator that predicts it. We measure the two apart. Decoding the encoded reference answer, we ask how many entropy-coded bits a latent needs to reach a given task score, and whether changing one symbol changes only the text it describes. We also propose Discrete Step Codes (DiSC): one discrete gist code per answer and a small trace code per step, learned by reconstruction through a decoder that writes all steps in parallel. What a code is attached to matters. On grade-school derivations, the same model at the same size recovers 47.9% of the answers when its codes follow the steps and 17.2% when they follow fixed runs of positions, and NCM, which codes runs of positions, needs 12.7 times the bits of DiSC to reach its score (4.2 times on stories, 1.89 times on news summaries). On derivations and stories, editing one trace code rewrites its step and, by design, no other. Generating from the prompt is the open problem. DiSC is close to a masked diffusion model of its size on derivations and behind autoregressive models on all three tasks, because its planners spend several times the bits a token model needs for the whole answer: the codes are easy to decode and hard to predict.",
+      "description_zh": "概念模型首先编写一个紧凑的潜在变量来确定答案的内容，然后将其解码为文本。它们是根据该文本来判断的，该文本隐藏了故障是存在于潜在故障中还是存在于预测故障的生成器中。我们将两者分开测量。解码编码的参考答案时，我们询问潜在对象需要多少熵编码位才能达到给定的任务分数，以及更改一个符号是否仅更改它所描述的文本。我们还提出了离散步骤代码（DiSC）：每个答案一个离散要点代码和每个步骤一个小的跟踪代码，通过并行写入所有步骤的解码器通过重建来学习。代码所附加的内容很重要。在小学推导中，相同大小的相同模型，当其代码遵循步骤时，可以恢复 47.9% 的答案；当代码遵循固定的位置运行时，可以恢复 17.2% 的答案，而对位置运行进行编码的 NCM 需要 12.7 倍的 DiSC 位数才能达到其分数（故事为 4.2 倍，新闻摘要为 1.89 倍）。在推导和故事中，编辑一个跟踪代码会重写其步骤，并且根据设计，不会重写其他代码。从提示生成是一个悬而未决的问题。 DiSC 在推导上接近于其大小的掩蔽扩散模型，并且在所有三个任务上都落后于自回归模型，因为它的规划者花费了令牌模型为整个答案所需的比特数的几倍：代码易于解码但难以预测。",
+      "authors": "Mohit Joshi, Soumyadeep Nag, Vasu Sharma, Amit Sheth",
+      "url": "https://huggingface.co/papers/2612.34680",
+      "score": 1,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "1",
+        "paperId": "2612.34680"
+      }
+    },
+    {
+      "id": "2612.36623",
+      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+      "title_zh": "情境，而不是技巧：LLM决策支持中的情境背景胜过提示技术",
+      "description": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight of situational information, prompting techniques and model choice remains unclear for decisions without a single objectively correct answer. In a fully crossed experiment, three frontier LLMs (April 2026 versions) answered 20 expert-validated operational decision scenarios under three role framings, two levels of situational context and three prompting techniques. The 1,080 recommendations were coded for decision-process quality (PrOACT, 0-5), blind to model and technique, with 25% independently double-coded. Differences between scenarios accounted for more variance (28%) than all prompt and model choices combined (17%). About 95 added words of situational detail raised quality by 0.77 points, compared with 0.44 for a chain-of-thought instruction (difference 0.33, 95% CI [0.14, 0.52]), and improved the mean in 19 of 20 scenarios. A rich brief with a plain instruction outscored a basic brief with step-by-step reasoning (3.09 vs. 2.79). The context effect kept 92% of its size after adjustment for response length, whereas the difference between the two highest-scoring models became nonsignificant. Role framing and single-pass self-refinement produced no average gain. Selecting and communicating decision-specific information appears to be a central managerial contribution to LLM decision support.",
+      "description_zh": "当管理者在决策时参考大型语言模型 (LLM) 时，更好的提示能否弥补缺失的信息？提示建议已转向情境工程，但在没有单一客观正确答案的情况下，情境信息、提示技术和模型选择的相对权重对于决策而言仍然不清楚。在一项完全交叉的实验中，三位前沿LLM（2026 年 4 月版本）在三种角色框架、两种情境背景和三种提示技术下回答了 20 个经过专家验证的运营决策场景。 1,080 条建议针对决策过程质量（PrOACT，0-5）进行编码，不考虑模型和技术，其中 25% 独立进行双重编码。场景之间的差异所造成的差异 (28%) 比所有提示和模型选择的总和 (17%) 还要大。添加大约 95 个情境细节单词将质量提高了 0.77 分，而思想链教学的质量为 0.44（差异 0.33，95% CI [0.14，0.52]），并提高了 20 个场景中 19 个场景的平均值。带有简单说明的丰富摘要比带有逐步推理的基本摘要得分更高（3.09 vs. 2.79）。在调整响应长度后，上下文效应保持了 92% 的大小，而两个得分最高的模型之间的差异变得不显着。角色框架和单遍自我完善并没有产生平均收益。选择和传达决策特定信息似乎是LLM决策支持的核心管理贡献。",
+      "authors": "Jonathan Kuzmanko",
+      "url": "https://huggingface.co/papers/2612.36623",
+      "score": 10,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "10",
+        "paperId": "2612.36623"
+      }
+    },
+    {
+      "id": "2612.37736",
+      "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
+      "title_zh": "近距离接触：去中心化多智能体策略学习，实现接触丰富的具体交互",
+      "description": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this problem as a decentralized multi-agent control task involving two virtual human agents. Each agent has access to partial egocentric observations and fine-grained contact goals specified by body-surface marker pairs. Collaboration emerges through online multi-agent reinforcement learning (MARL) of a single policy that serves both agents across all tasks. We learn this coordination without captured two-person interaction data by introducing a shared latent action space for planning and control. Both agents operate in this space, which is learned from single-human motion data. The same representation enables us to generate synthetic interaction demonstrations through centralized trajectory optimization in the joint latent action space of the two agents, and use these demonstrations to bootstrap online RL. Across nine tasks with variation in body shape and initial pose, this combination increases success over online RL from 40% to 82% on two-contact tasks and from 20% to 69% on four-contact tasks.",
+      "description_zh": "丰富的接触互动是物理协助和密切合作的核心，但也提出了一个具有挑战性的协调问题：代理必须进行有意的接触，避免相互渗透，并在仅使用部分的、以自我为中心的观察的同时不断地相互适应。我们将此问题表述为涉及两个虚拟人类代理的分散多代理控制任务。每个代理都可以访问部分以自我为中心的观察结果和由体表标记对指定的细粒度接触目标。协作是通过单一策略的在线多智能体强化学习 (MARL) 来实现的，该策略为所有任务中的两个智能体提供服务。通过引入用于规划和控制的共享潜在动作空间，我们无需捕获两人交互数据即可学习这种协调。两个智能体都在这个空间中运行，该空间是从单人运动数据中学习到的。相同的表示使我们能够通过两个代理的联合潜在动作空间中的集中轨迹优化来生成综合交互演示，并使用这些演示来引导在线强化学习。在身体形状和初始姿势各不相同的 9 项任务中，这种组合将在线 RL 的两次接触任务的成功率从 40% 提高到 82%，将四次接触任务的成功率从 20% 提高到 69%。",
+      "authors": "Robin Courant, Vicky Kalogeiton, Iasonas Kokkinos",
+      "url": "https://huggingface.co/papers/2612.37736",
+      "score": 3,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "3",
+        "paperId": "2612.37736"
+      }
+    },
+    {
+      "id": "2612.37715",
+      "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
+      "title_zh": "Camsistency：通过免训练注意力路由实现一致的多轨迹视频重新渲染",
+      "description": "Camera-controlled video diffusion models re-render a monocular video of a dynamic scene along a novel camera trajectory. Along multiple trajectories, however, they generate each view independently, and the views are inconsistent in the unobserved regions, those not visible in the input video. Existing approaches either train on scarce multi-view video data or warp the views with error-prone depth. We present Camsistency, a training-free framework that adds no geometry estimation to the backbone, and instead uses the geometric correspondences implicit in its attention. Our key insight is that the attention of a frozen camera-controlled model already separates unobserved from observed content, and locates the corresponding content in a previously generated view. Building on this, a grounding gate detects the unobserved tokens of each new view, and cross-view attention routing aligns only their content with a previously generated view, keeping the observed regions faithful to the input video. Across three backbones from two model families, Camsistency increases the ratio of matched pixels between views in unobserved regions by up to 2.8x, outperforms methods that enforce consistency through explicit geometry, and improves the held-out PSNR of 4D reconstruction in these regions by up to 4.2 dB.",
+      "description_zh": "摄像机控制的视频扩散模型沿着新颖的摄像机轨迹重新渲染动态场景的单目视频。然而，沿着多个轨迹，它们独立地生成每个视图，并且在未观察到的区域（输入视频中不可见的区域）中的视图不一致。现有的方法要么训练稀缺的多视图视频数据，要么用容易出错的深度扭曲视图。我们提出了 Camsistency，一个免训练的框架，它不向主干添加几何估计，而是使用其注意力中隐含的几何对应关系。我们的主要见解是，冻结的摄像机控制模型的注意力已经将未���察到的内容与观察到的内容分开，并在先前生成的视图中找到相应的内容。在此基础上，接地门检测每个新视图的未观察到的标记，跨视图注意力路由仅将其内容与先前生成的视图对齐，从而保持观察到的区域忠实于输入视频。在两个模型系列的三个主干中，Camsistency 将未观察区域中视图之间的匹配像素比率提高了高达 2.8 倍，优于通过显式几何强制一致性的方法，并将这些区域中 4D 重建的保留 PSNR 提高了高达 4.2 dB。",
+      "authors": "Gal Fiebelman, Ishay Be'ery, Ianir Ideses, Sagie Benaim",
+      "url": "https://huggingface.co/papers/2612.37715",
+      "score": 5,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "5",
+        "paperId": "2612.37715"
+      }
+    },
+    {
+      "id": "2612.30107",
+      "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
+      "title_zh": "当共享输入阻止重尾减慢模型选择时：极小极大分离",
+      "description": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, and what remains achievable from independent evaluations. For K candidates and one reference, we characterize model selection under synchronized evaluation on common inputs and independent evaluation, using the same marginal loss distributions and n observations per model. The reference loss has a bounded pth moment, with 1<p<2, while differences between candidate and reference losses on the same input have uniformly bounded L^r norms, with 2le rleinfty. Over this class with fixed moment bounds, we establish matching minimax rates for expected simple regret, defined as the expected ES gap between the selected candidate and the best candidate. The rates are log K/n under synchronized evaluation and (log K/n)^{γ(p,r)} under independent evaluation, where γ(p,r)=p(1-1/r)/(p+2-2p/r)<1/2. The slower minimax rate under independent sampling persists with bounded loss differences, even when the reference distribution and all population quantiles at the ES level are known. In controlled experiments, we compare how many evaluations are needed to select the best model with the same accuracy. As models become closer in tail risk, this number grows faster with independent samples than with shared inputs. On held-out medical claims, synchronization raises correct-selection probability from 0.144 to 0.831 at equal cost. We also find gains on language model benchmarks and in selecting SPX option hedges. These results guide evaluation design: coordinating inputs across models can reduce the budget needed to achieve a given expected ES gap from the best candidate.",
+      "description_zh": "在具有相似性能的模型中进行选择可能需要进行多次评估，特别是当罕见的大损失影响其排名时。我们研究基于共同输入的评估模型如何通过预期缺口（ES）、固定上尾分数的平均损失以及独立评估仍可实现的目标来改变最佳选择率。对于 K 个候选者和一个参考，我们使用相同的边际损失分布和每个模型的 n 个观测值，在共同输入的同步评估和独立评估下描述模型选择。参考损失具有有界 pth 矩，其中 1<p<2，而同一输入上的候选损失和参考损失之间的差异具有统一有界 L^r 范数，具有 2le rleinfty。在具有固定矩边界的此类中，我们建立了预期简单后悔的匹配极小极大率，定义为所选候选者与最佳候选者之间的预期 ES 差距。同步评估下的比率为log K/n，独立评估下的比率为(log K/n)^{γ(p,r)}，其中γ(p,r)=p(1-1/r)/(p+2-2p/r)<1/2。即使参考分布和 ES 水平的所有总体分位数已知，独立抽样下较慢的极小极大速率仍然存在有限的损失差异。在受控实验中，我们比较需要多少次��估才能选择具有相同精度的最佳模型。随着模型的尾部风险越来越接近，独立样本的这个数字比共享输入的增长更快。对于保留的医疗索赔，同步以相同的成本将正确选择概率从 0.144 提高到 0.831。我们还发现语言模型基准和选择 SPX 期权对冲的收益。这些结果指导评估设计：协调跨模型的输入可以减少实现与最佳候选者的给定预期 ES 差距所需的预算。",
+      "authors": "Tenghan Zhong",
+      "url": "https://huggingface.co/papers/2612.30107",
+      "score": 1,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "1",
+        "paperId": "2612.30107"
+      }
+    },
+    {
+      "id": "2612.37516",
+      "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+      "title_zh": "RUA-Arena：机器人使用代理的递归自我改进基准测试",
+      "description": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, leaving open how competing harnesses transfer beyond their practice environments. We introduce RUA-Arena, a harness-centric benchmark for embodied recursive self-improvement that compares seven harnesses on three base models across four robots and eight indoor scenes, totaling 4,410 evaluation episodes drawn from 539 verified instances. Under a Practice rightarrow Freeze rightarrow Transfer protocol, six adaptive harnesses and a zero-shot baseline are evaluated across five targeted shifts in scene, object, task rule, instruction, and embodiment, plus a compositional split, under RGB-only observation and isolated verification. Our evaluations show that self-improvement transfers strongly on capable base models, where the best adaptive harness reaches 68.9% held-out success, but stalls on weaker ones. The leading harness also shifts across base models and under wall-clock time constraints. The project page and leaderboard are available at https://xwzhang221.github.io/RUA-Arena/.",
+      "description_zh": "机器人使用代理 (RUA) 将基础模型与代码、技能和内存的软件工具配对，通过物理试验和错误实现迭代式自我改进。现有的机器人基准测试主要比较一种固定安全带下的模型，或检查单个系统内的自我改进，而没有考虑竞争性安全带如何转移到其实践环境之外。我们引入了 RUA-Arena，这是一个以安全带为中心的基准，用于体现递归自我改进，它比较了四个机器人和八个室内场景的三个基本模型上的七个安全带，总共从 539 个经过验证的实例中提取了 4,410 个评估片段。根据实践右箭头冻结右箭头传输协议，在仅 RGB 观察和隔离验证下，通过场景、对象、任务规则、指令和实施例的五个目标转变以及组合分割来评估六个自适应线束和零样本基线。我们的评估表明，自我改进在有能力的基础模型上有很强的转移性，其中最好的自适应安全带达到了 68.9% 的成功率，但在较弱的模型上则停滞不前。领先的线束也会在基本模型和挂钟时间限制下发生变化。项目页面和排行榜可在 https://xwzhang221.github.io/RUA-Arena/ 获取。",
+      "authors": "Xingwu Zhang, Jingyi Zhang, Yuxi Wei, Fan Feng, Duanyang Du, Changxu Wei, Zhiyu Zheng, Dongzhou Cheng, Xiaojuan Qi, Jiangning Zhang, Jiaxing Huang",
+      "url": "https://huggingface.co/papers/2612.37516",
+      "score": 10,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "10",
+        "paperId": "2612.37516"
       }
     }
   ]
