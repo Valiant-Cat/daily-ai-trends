@@ -1,231 +1,231 @@
 {
   "source": "huggingface",
-  "updatedAt": "2026-12-24T23:45:25.978Z",
+  "updatedAt": "2026-12-25T23:32:23.934Z",
   "count": 15,
   "items": [
     {
-      "id": "2612.39594",
-      "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
-      "title_zh": "正确的异步强化学习：在限制陈旧性之前平衡节点",
-      "description": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time and staleness via a steady-state queueing relation, validating this analysis across 59 reasoning RL runs (Qwen3-4B, Qwen3-30B-A3B) and multi-turn agentic RL. Once rollout regeneration no longer limits batch supply, relaxing W_{max} yields no throughput gain in either regime and increases staleness in the train-bound regime, while overly tight W_{max} settings discard completed rollouts. In reasoning RL, balancing the node ratio over a train-bound allocation improves steady-state update throughput by 1.80--2.15times, reduces 300-step wall-clock time by 1.70--2.11times, and accelerates time to target AIME accuracy by 1.47--2.24times at comparable or higher final accuracy, with staleness near 2--3 on the rollout-bound side of the balance point. Across all 59 runs, all eight collapses occur under train-bound allocations above staleness 15. Sample-level loss maintains stability at higher staleness than token-level loss, and train--rollout log-probability mismatch normalized by each run's early-step mean anticipates all eight observed collapses before training reward declines. Multi-turn agentic RL exhibits the same bottleneck and queueing behavior, where higher in-flight concurrency raises empty-buffer staleness. We recommend balancing the node ratio first, then setting W_{max} as an upper bound on staleness.",
-      "description_zh": "分解异步强化学习 (Async RL) 将训练和部署分配给专用 GPU 节点，以减少 LLM 训练后的 GPU 空闲时间。过时的数据如何影响稳定性仍不清楚。之前的工作主要集中在上限，例如最大权重过时性 (W_{max})，但过时性取决于训练：rollout 节点比率如何平衡训练器消耗和 rollout 生成。我们形式化了节点比率如何在训练绑定和部署绑定制度之间转移执行，并通过稳态排队关系确定步骤时间和陈旧性，并在 59 次推理 RL 运行（Qwen3-4B、Qwen3-30B-A3B）和多轮代理 RL 中验证了这一分析。一旦转出再生不再限制批次供应，放宽 W_{max} 不会在任何一个机制中产生吞吐量增益，并且会增加列车绑定机制中的陈旧性，而过于紧张的 W_{max} 设置会丢弃已完成的转出。在推理 RL 中，平衡列车绑定分配上的节点比率可将稳态更新吞吐量提高 1.80--2.15 倍，将 300 步挂钟时间减少 1.70--2.11 倍，并在相当或更高的最终精度下将达到目标 AIME 精度的时间加快 1.47--2.24 倍，平衡点的转出绑定侧的过时性接近 2--3。在所有 59 次运行中，所有 8 次崩溃都发生在高于陈旧性 15 的训练绑定分配下。样本级损失在比代币级损失更高的��旧性下保持稳定性，并且通过每次运行的早期步骤均值标准化的训练-推出日志概率不匹配在训练奖励下降之前预测了所有观察到的八次崩溃。多轮代理强化学习表现出相同的瓶颈和排队行为，其中较高的运行中并发性会导致空缓冲区过时。我们建议首先平衡节点比例，然后将 W_{max} 设置为陈旧度的上限。",
-      "authors": "Kazuki Fujii, Hayate Iso, Yueying Li, Pavani Majety, Pantea Zardoshti, Zichao Yue, Shreya Gupta, Rahul Raman, Akash Mehra, Parth Mannan, Terry Kong, Jon Barker, Vitaly Kurin, Jorge Albericio Latorre, Preyesh Dalmia, Jonathan Raiman, Saurabh Mishra, Ashwath Aithal, Mohammad Shoeybi, Bita Darvish Rouhani",
-      "url": "https://huggingface.co/papers/2612.39594",
+      "id": "2507.14503",
+      "title": "Knowledge Distillation as Conditional Generation",
+      "title_zh": "知识蒸馏作为条件生成",
+      "description": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative problem and propose Conditional Generation for Knowledge Distillation (CondKD), which models the conditional distribution of teacher representations given student representations, providing a flexible framework for capturing conditional uncertainty in knowledge transfer. However, directly applying conditional generation to KD faces two challenges: the curse of high-dimensional optimization and the lack of semantic supervision from labels. To address these issues, we introduce a Split Tokenization (SplitTok) strategy, achieving stable and effective unsupervised KD. Additionally, we develop the Distribution Contraction technique to integrate label supervision into the conditional reconstruction process. Our theoretical analysis shows that Distribution Contraction provides a stable gradient surrogate for multi-task learning, enabling efficient supervised training without explicit classification loss on multi-step sampling image representations. With such a simplified and unified objective, our training eliminates heavy hyperparameter tuning and effectively scales to strong training schedules. Experiments demonstrate that CondKD improves over the KL baseline by 16.29\\% under unsupervised KD on CC3M. With label supervision, our method achieves 82.36\\% top-1 accuracy with ResNet-50 on ImageNet in 600 epochs without extra data, establishing a new state-of-the-art. Code is available at https://github.com/jiequancui/Representation-Learning-As-Conditional-Generation.",
+      "description_zh": "知识蒸馏（KD）通常通过匹配配对的教师和学生表示或预测来转移知识，忽略教师知识与学生表示的可预测性的潜在变化。在本文中，我们将 KD 重新表述为条件生成问题，并提出知识蒸馏的条件生成（CondKD），它对给定学生表示的教师表示的条件分布进行建模，为捕获知识转移中的条件不确定性提供了一个灵活的框架。然而，直接将条件生成应用于 KD 面临两个挑战：高维优化的诅咒和缺乏标签的语义监督。为了解决这些问题，我们引入了分割令牌化（SplitTok）策略，实现稳定有效的无监督 KD。此外，我们开发了分布收缩技术，将标签监督集成到条件重建过程中。我们的理论分析表明，分布收缩为多任务学习提供了稳定的梯度替代，从而能够实现高效的监督训练，而不会在多步采样图像表示上出现显式分类损失。有了这样一个简化和统一的目标，我们的训练消除了繁重的超参数调整，并有效地扩展到强大的训练计划。实验表明，在 CC3M 上的无监督 KD 下，CondKD 比 KL 基线提高了 16.29%。通过标签监督，我们的方法在 ImageNet 上的 ResNet-50 上在 600 个 epoch 内达到了 82.36% top-1 准确率，无需额外数据，建立了新的最先进水平。代码可在 https://github.com/jiequacui/Representation-Learning-As-Conditional-Generation 获取。",
+      "authors": "Jiequan Cui, Beier Zhu, Qingshan Xu, Pengguang Chen, Bei Yu, Hanwang Zhang, Richang Hong",
+      "url": "https://huggingface.co/papers/2507.14503",
       "score": 1,
       "meta": {
         "source": "huggingface",
         "upvotes": "1",
-        "paperId": "2612.39594"
+        "paperId": "2507.14503"
       }
     },
     {
-      "id": "2612.39608",
-      "title": "Polyphase Looped Language Models",
-      "title_zh": "多相循环语言模型",
-      "description": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast, are thought to hold a distribution over explanations of what they observe rather than a single explanation, and to judge from a few samples of it. Inspired by this, we estimate the distribution of the latent state. Sampling the latent state directly is costly, since each sample needs a run of the loop of its own. A polyphase looped language model instead parameterizes a neighborhood of the state that its loop has reached with a sinusoidal embedding of a phase, and computes K states in this neighborhood side by side in one forward pass. It predicts with the average of their next-token distributions and is trained on the negative log-likelihood of this average. From 140M to 1.3B parameters, polyphase models reach a lower validation loss and a higher LAMBADA accuracy and CORE than the looped language model Parcae with the same parameters and training tokens, and their training remains stable without any of the techniques that prior looped language models rely on. A model that decodes one state under the same training is comparable to Parcae. Polyphase models also reach the final loss of Parcae with fewer training tokens and generate tokens faster. Directly after pretraining, they score higher than Parcae on ARC, HellaSwag, PIQA and BBH at every size. After the same post-training on math problems, they solve more problems of GSM8K and MATH-500 at 370M parameters and above.",
-      "description_zh": "语言模型可以被视为潜在变量模型，它从上下文推断潜在状态并从中解码下一个标记。循环语言模型使用循环作为此推理的归纳偏差。他们重复地将一层层块应用于潜在状态，以便在解码下一个令牌之前状态收敛，以期更好的推理。无论循环运行多少轮，它收敛到的状态都是潜在状态的点估计。相比之下，人们被认为对他们所观察到的现象持有一种分布的解释，而不是单一的解释，并根据其中的一些样本进行判断。受此启发，我们估计了潜在状态的分布。直接对潜在状态进行采样的成本很高，因为每个样本都需要运行自己的循环。相反，多相循环语言模型通过相位的正弦嵌入来参数化其循环已达到的状态的邻域，并在一次前向传递中并排计算该邻域中的 K 个状态。它用下一个标记分布的平均值进行预测，并根据该平均值的负对数似然进行训练。从 140M 到 1.3B 参数，多相模型比具有相同参数和训练标记的循环语言模型 Parcae 达到���更低的验证损失和更高的 LAMBADA 准确度和 CORE，并且其训练保持稳定，无需任何先前循环语言模型所依赖的技术。在相同训练下解码一种状态的模型与 Parcae 相当。多相模型还可以用更少的训练令牌达到 Parcae 的最终损失，并更快地生成令牌。预训练后，他们在 ARC、HellaSwag、PIQA 和 BBH 上每种尺寸的得分均高于 Parcae。经过同样的数学问题后训练，他们解决了更多 GSM8K 和 MATH-500 在 370M 参数及以上的问题。",
-      "authors": "Zekun Wang, Shijie Geng, Huiyuan Chen, Chuanneng Sun, Zekai Wang, Yingqiang Ge",
-      "url": "https://huggingface.co/papers/2612.39608",
-      "score": 6,
+      "id": "2612.38130",
+      "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+      "title_zh": "自适应梯度下降打破白银率",
+      "description": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716. We construct a deterministic adaptive stepsize policy that achieves a last-iterate objective error of O(T^{-51/40}) uniformly over all dimensions and horizons, using one first-order oracle evaluation per iteration. Since 51/40=1.275>s, this establishes a polynomial separation in worst-case oracle complexity between adaptive and predetermined deterministic gradient descent. Our recursive composition framework also yields a randomized schedule that is sampled before optimization begins and attains the same exponent in expectation for every fixed objective. We further improve the dependence on the condition number for strongly convex minimization and quantify the acceleration achievable with a limited number of function-value evaluations.",
+      "description_zh": "确定自适应梯度下降的最优收敛速度是一阶优化中的一个基本问题。对于平滑凸最小化，Silver Stepsize Schedule 在预先固定的确定性计划中获得最佳最坏情况率 θ(T^{-s})，其中 s=log_2(1+2) 约 1.2716。我们构建了一个确定性自适应步长策略，在每次迭代中使用一个一阶预言评估，在所有维度和范围内统一实现 O(T^{-51/40}) 的最后迭代目标误差。由于 51/40=1.275>s，这在自适应梯度下降和预定确定性梯度下降之间建立了最坏情况预言复杂性的多项式分离。我们的递归组合框架还产生一个随机时间表，该时间表在优化开始之前进行采样，并为每个固定目标获得相同的期望指数。我们进一步改善了强凸最小化对条件数的依赖性，并量化了通过有限数量的函数值评估可实现的加速度。",
+      "authors": "Maxim Divilkovskiy",
+      "url": "https://huggingface.co/papers/2612.38130",
+      "score": 9,
       "meta": {
         "source": "huggingface",
-        "upvotes": "6",
-        "paperId": "2612.39608"
+        "upvotes": "9",
+        "paperId": "2612.38130"
       }
     },
     {
-      "id": "2612.37874",
-      "title": "Neural Cellular Automata for Combinatorial Optimization",
-      "title_zh": "用于组合优化的神经元胞自动机",
-      "description": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning more mass to low-energy samples. However, they do not consistently outperform strong sampling methods and can show a significant decrease in performance on unfamiliar graph families. In this work, we investigate whether a learned neural local rule can compete with both traditional heuristics and neural solvers while also transferring to unseen graph families. We introduce Neural Cellular Automata for Combinatorial Optimization (NCA-CO), in which each variable updates its state based on its neighbors' states using a small neural network shared across the graph. To train this neural rule without labels, we optimize the expected objective value at the end of a multi-step rollout, allowing worsening moves that contribute to a lower final energy. Across seven benchmarks, NCA-CO achieves the best or joint-best result in 20 of 21 time-matched comparisons with the baselines. The learned rule also transfers better to unseen graph families than other neural solvers. Code and pretrained models: https://github.com/Idriss-Malek/NCACO",
-      "description_zh": "解决图上组合优化问题的流行启发法，例如贪婪下降、模拟退火和基于 Langevin 的采样器，通常依赖于局部搜索和采样方法。这些方法使用手工设计的规则来探索可行解决方案的空间。相比之下，神经求解器学习可行解空间上的分布，其目标是为低能量样本分配更多质量。然而，它们的性能并不总是优于强采样方法，并且在不熟悉的图族上可能会表现出性能显着下降。在这项工作中，我们研究了学习的神经局部规则是否可以与传统启发式和神经求解器竞争，同时也可以转移到看不见的图族。我们引入了用于组合优化的神经元胞自动机（NCA-CO），其中每个变量使用跨图共享的小型神经网络根据其邻居的状态更新其状态。为了训练这种没有标签的神经规则，我们在多步推出结束时优化预期目标值，允许恶化的动作导致最终能量降低。在 7 个基准测试中，NCA-CO 在与基准进行的 21 次时间匹配比较中的 20 次中取得了最佳或联合最佳结果。与其他神经求解器相比，学习到的规则也能更好地迁移到看不见的图族。代码和预训练模型：https://github.com/Idriss-Malek/NCACO",
-      "authors": "Idriss Malek, Abdessalam Ed-dib",
-      "url": "https://huggingface.co/papers/2612.37874",
+      "id": "2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "title_zh": "RSIBench：人工智能代理可以改进自己的装备吗？",
+      "description": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+      "description_zh": "递归自我改进（RSI）依赖于一个简单的循环：人工智能系统自我改进，每个更新的版本都会重复这个过程。随着代理工具越来越多地影响语言模型如何使用上下文、工具和反馈，不断发展这些工具为实现这一循环提供了一种可行的近期方法。但今天的特工能改进他们自己的安全带吗？这些收益是否可以推广到看不见的任务？哪些线束改变有帮助？为了回答这些问题，我们引入了 RSIBench，这是一个测试代理是否可以改进自己的工具的基准。在每一轮中，代理都会使用任务轨迹来修改其开源 Pi 工具，同时模型权重保持固定。如果安全带修订版提高了训练任务的性能，它将取代当前的安全带。然后，代理使用修改后的工具来解决任务并提出下一个修订。与大多数先前的工作不同，我们评估了保留任务的最终利用。我们针对终端、环境学习、软件工程和科学领域的 100 项任务评估了 7 个模型。我们将 RSI 提升定义为最终线束的保留分数减去初始线束的保留分数。 Claude Opus 5 在所有保留任务中的 RSI 提升了 +8.33 个百分点 (pp)。然而，对于 GPT-5.5，总体增益很小（+0.55 pp）并且不均匀：它在科学训练任务上有所改进，但在保留任务上损失了 8.33 pp，并且跨域传输在源-目标对之间有所不同，强调了评估保留任务上的 RSI 的重要性。总体而言，RSIBench 为迈向 RSI 的具体步骤提供了一个实证测试平台：模型是否可以在继承循环下修改自己的工具，并将这些收益推广到未见过的任务。代码和数据可在项目页面上找到：https://rsigym.org/",
+      "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, Hao Zhang, Yiwen Xie, Zhishang Xiang, Junwen Miao, Dingjie Song, Zining Huang, Liya Zhu, Jiarong Liang, Cong Wei, Rui-Jie Zhu, Ruoxi Ning, Haohang Huang, Xuan Lu, Wenlong Deng, Jingzhe Ding, Yifu Luo, Zehao Jin, Zelin Zhao, Hao Yu, Shukai Liu, Siwei Wu, Zhiheng Lyu, Jiajun Shi, Yu Wang, Yueyang Wang, Yuxuan Wu, Jingyuan Zhang, Han Zhou, Penghui Du, Xingwei Qu, Haodong Duan, Ziyang Wu, Cheng Luo, Jun Feng, Yuyu Zhang, Mohan Zhang, Xiaoyu Shen, Yaxin Du, Chengyi Yang, Zhiling Yan, Yuwen Li, Haotian Luo, Xian Wu, Jiajun Wu, Shaoyong Li, Yipeng Zhu, Zhengkang Guo, Tuney Zheng, Jian Yang, Yuhao Wu, Chenghua Lin, Ge Zhang, Dongfu Jiang, Ping Nie, Rui Meng, Wenhu Chen, Shen Yan, Kelsey R. Allen",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "score": 100,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "100",
+        "paperId": "2612.41450"
+      }
+    },
+    {
+      "id": "2612.34295",
+      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+      "title_zh": "作为不在场证据的推理：新兴人工智能失败设备中的内省盲目性和观察者崩溃",
+      "description": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices. Testing 3 open-weight models from 2 families across direct and chain-of-thought modes (11,520 trials), we find the opposite: models shift reliably under contextual cues yet lack privileged self-access, deny cue influence, and stay at chance under small-sample supervised self-reporting. Across 128 paired tasks spanning oversight, stance, grader-key, and register triggers against matched shams, models forecast their own shifts no better than blinded external observers (beating them in only 2 of 28 direct cells). Surprisingly, chain-of-thought acts as an alibi: it curbs verifiable wrong-key gaming yet preserves social and register biases, while collapsing matched-observer attribution (e.g., 0.89 to 0.02 on register). Linear probes show that model-specific swap precursors can exist in hidden states yet stay unreachable by verbal reports, single-layer ablation, or direct-readout LoRA reporters (0.458--0.526 macro AUROC vs. 1.000 on cue detection). Reliable auditing therefore requires controlled behavioral counterfactuals and mechanistic inspection.",
+      "description_zh": "语言模型能否识别上下文提示何时改变其自身行为，并且显式推理是否有助于它看到这种转变？新兴的人工智能监督提案依靠自我报告、事后审讯和思维链监控来捕捉隐蔽的评估条件行为或紧急失败装置。通过直接模式和思维链模式测试来自 2 个家庭的 3 个开放权重模型（11,520 次试验），我们发现了相反的情况：模型在上下文线索下可靠地转变，但缺乏特权的自我访问，否认线索影响，并在小样本监督自我报告下保持偶然性。在 128 项配对任务中，涵盖监督、立场、评分机键和针对匹配假动作的寄存器触发器，模型预测自己的变化并不比盲目的外部观察者更好（仅在 28 个直接单元中的 2 个中击败了他们）。令人惊讶的是，思想链充当了不在场证据：它限制了可验证的错误键游戏，但保留了社会和登记偏见，同时瓦解了匹配观察者归因（例如，登记上的 0.89 到 0.02）。线性探针表明，模型特定的交换前体可以以隐藏状态存在，但通过口头报告、单层消融或直接读出 LoRA 报告器无法到达（0.458--0.526 宏 AUROC 与提示检测时的 1.000）。因此，可靠的审计需要受控的���为反事实和机械检查。",
+      "authors": "Emilio Ferrara",
+      "url": "https://huggingface.co/papers/2612.34295",
+      "score": 1,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "1",
+        "paperId": "2612.34295"
+      }
+    },
+    {
+      "id": "2612.34280",
+      "title": "Language Models as Observers of Their Own Bias",
+      "title_zh": "语言模型作为自身偏见的观察者",
+      "description": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt risk like an outside observer. Across Qwen3.6-27B, Gemma-4-31B, and Mistral Small 3.2 (ten builds, seven quantized), 160 CEB stereotype-continuation prompts, and 400 judge-free BBQ items, we find no detectable first-person advantage. First, adding self-reports to label-free cross-family observers yields near-zero held-out gains on endorsement (upper bounds at or below +0.08 in eight of nine cells, versus +0.15 to +0.45 for an oracle) and at most +0.03 on refusal. Second, causal activation steering (+42.3 percentage points on Qwen) and 54-adapter LoRA planting across all three families shift behavior and linearly encode the planted axis in hidden states (83-85% accuracy), yet move SELF, OTHER, and Llama 3 together, whereas the same rule in context separates them sharply. Third, on BBQ, Qwen's SELF lead (+0.064) transfers equally to Mistral (+0.057) and more strongly to Gemma (+0.107). Bias self-reports thus reflect self-simulation and egocentric projection of a shared assistant persona rather than introspection, meaning safety audits must benchmark self-reports against outside observers and keep behavioral testing as the reference.",
+      "description_zh": "自我诊断、自我批评和廉价偏见审计假设语言模型可以报告自己的行为倾向。我们测试模型在回答之前是否有权了解他们的刻板印象偏见，或者只是像外部观察者一样推断即时风险。在 Qwen3.6-27B、Gemma-4-31B 和 Mistral Small 3.2（十个构建，七个量化）、160 个 CEB 刻板印象延续提示和 400 个无判断的烧烤项目中，我们没有发现可察觉的第一人称优势。首先，将自我报告添加到无标签的跨家庭观察者中，在认可方面产生接近于零的保留收益（九个单元格中有八个的上限等于或低于+0.08，而预言机的上限为+0.15至+0.45），拒绝时最多为+0.03。其次，因果激活转向（Qwen 上增加了 42.3 个百分点）和 54 个适配器 LoRA 种植在所有三个家族中改变了行为，并对隐藏状态下的种植轴进行了线性编码（准确度为 83-85%），但将 SELF、OTHER 和 Llama 3 移动到一起，而上下文中的相同规则将它们明显分开。第三，在烧烤方面，Qwen 的 SELF 领先优势 (+0.064) 同等地转移到 Mistral (+0.057)，并且更强烈地转移到 Gemma (+0.107)。因此，偏见自我报告反映了共享助理角色的自我模拟和以自我为中心的投射，而不是内省，这意味着安全审计必须将自我报告与外部观察者进行比较，并以行为测试作为参考。",
+      "authors": "Emilio Ferrara",
+      "url": "https://huggingface.co/papers/2612.34280",
       "score": 2,
       "meta": {
         "source": "huggingface",
         "upvotes": "2",
-        "paperId": "2612.37874"
+        "paperId": "2612.34280"
       }
     },
     {
-      "id": "2612.35372",
-      "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
-      "title_zh": "OmniSpeak：在野外的人员、地点和时间的整体扬声器接地",
-      "description": "Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unified framework that jointly localizes visible speakers and predicts their speaking activity directly from full-frame video. Building on the observation that audio-visual synchronization provides spatial cues for speaker localization, we pretrain dense synchronization across image regions. A query-based decoder then enables end-to-end speaker localization and speaking activity prediction. We further introduce MovieTalk, a 21.9-hour feature-film benchmark with frame-level annotations of on-screen speakers and off-screen speech. OmniSpeak outperforms multi-stage pipelines on all six localization benchmarks. A single model trained across datasets also matches or outperforms dataset-specific specialists on six of seven ASD benchmarks. Finally, a simple diarization pipeline built on OmniSpeak achieves the lowest or tied-lowest error on four of five audio-visual diarization benchmarks.",
-      "description_zh": "主动说话人检测 (ASD) 根据预先提取的面部轨迹确定说话活动，而主动说话人定位 (ASL) 还通过级联检测、跟踪和分类管道来定位说话人。我们提出了 OmniSpeak，这是一个统一的框架，可以联合定位可见说话者并直接从全帧视频预测他们的说话活动。基于视听同步为说话者定位提供空间线索的观察，我们预训练了跨图像区域的密集同步。然后，基于查询的解码器可以实现端到端说话者定位和说话活动预测。我们进一步介绍了 MovieTalk，这是一个 21.9 小时的故事片基准，具有屏幕说话者和屏幕外语音的帧级注释。 OmniSpeak 在所有六个本地化基准上均优于多级管道。跨数据集训练的单一模型在七个 ASD 基准中的六个上也匹配或优于数据集特定的专家。最后，基于 OmniSpeak 构建的简单二值化管道在五个视听二值化基准测试中的四个上实现了最低或并列最低错误。",
-      "authors": "Zhongrui Gui, Junyu Xie, Tengda Han, Weidi Xie, Andrew Zisserman",
-      "url": "https://huggingface.co/papers/2612.35372",
-      "score": 1,
+      "id": "2612.41229",
+      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+      "title_zh": "LLM 审稿人是否青睐 LLM 重写的论文？来自中立和接受最大化重写的证据",
+      "description": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. We introduce AIRBench, a matched benchmark built from 117 accepted papers whose arXiv sources predate ChatGPT and serve as human-written proxies. From each source manuscript (H), we independently generate two rewrites. The neutral rewrite (A) aims to improve clarity while preserving scientific content, as assessed by multiple LLMs without access to reviews or scores. The acceptance-maximizing rewrite (C) may alter results, invent experiments, or exaggerate claims. Five LLMs review each body-TeX version in a separate session, producing 1,755 reviews. Most Ratings tie. Relative to H, A and C attain tie-adjusted win rates of 53.4% and 55.9%; both directions persist when evaluation is restricted to reviewer models that did not participate in semantic auditing. Compared with A, C receives higher Contribution, lower Presentation, little pooled Soundness change, and a small but uncertain Rating increase. These patterns reveal reviewer-dependent sensitivity to neutral AI rewriting and a distinct scoring shift under acceptance maximization: higher Contribution without clearer Soundness separation. AI review should reward clearer writing while keeping scientific judgments tied to evidence.",
+      "description_zh": "LLM越来越多地帮助撰写和审阅科学论文。这种重叠引发了一个公平性问题：LLM审稿人是否更喜欢LLM重写的手稿，而不是同一作品的人工编写版本？即使科学没有改变，这种偏好可能会对不使用LLM的作者不利。更深层的担忧是，当重写超出源证据时，响应是否仍然存在。我们介绍 AIRBench，这是一个由 117 篇已接受论文构建的匹配基准，这些论文的 arXiv 来源早于 ChatGPT，并充当人工编写的代理。从每个源手稿（H）中，我们独立地生成两次重写。中性重写 (A) 旨在提高清晰度，同时保留科学内容，由多个LLM进行评估，无需获得评论或分数。接受最大化重写（C）可能会改变结果、发明实验或夸大主张。五名LLM在单独的会议中审查每个 body-TeX 版本，产生 1,755 条评论。大多数收视率平局。相对于H，A和C的平局调整胜率分别为53.4%和55.9%；当评估仅限���未参与语义审核的审阅者模型时，这两个方向仍然存在。与 A 相比，C 的贡献度较高，展示度较低，汇总稳健性变化较小，评级增加较小但不确定。这些模式揭示了审稿人对中性人工智能重写的敏感性以及接受最大化下明显的评分变化：更高的贡献，但没有更清晰的健全性分离。人工智能审查应该奖励更清晰的写作，同时将科学判断与证据联系起来。",
+      "authors": "Jie Ying",
+      "url": "https://huggingface.co/papers/2612.41229",
+      "score": 3,
       "meta": {
         "source": "huggingface",
-        "upvotes": "1",
-        "paperId": "2612.35372"
+        "upvotes": "3",
+        "paperId": "2612.41229"
       }
     },
     {
-      "id": "2612.28568",
-      "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
-      "title_zh": "utm_source=chatgpt.com 的访问证明了什么？ 2026 年 12 月在一个地点进行的测量",
-      "description": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed in advance, using clicks we made ourselves on one small, new website in December 2026, with each plan written to a timestamped repository before its first ask. On ChatGPT's web app (signed in, free plan), every click on the link in an answer that had opened our page arrived with the tag and no referrer (20 of 20; exact 95% interval 83% to 100%). The tag is part of the link's address: a link copied out of the answer kept it (10 of 10), as did the link on a shared-chat page in the owner's browser (3 of 3). When we pasted a full address into the chat and asked for it back, the returned link carried the tag in 5 of 5 asks in each of three arms (48% to 100% each): pages ChatGPT's agent had requested eight days earlier, pages with no matching request from ChatGPT-User, OAI-SearchBot or GPTBot in the available CDN logs, and addresses that answer 404. The same address in our own message carried no tag. So a tagged visit was not sufficient on its own to establish that ChatGPT cited the page or that its agent requested it; and since anyone can add the tag, it does not establish that ChatGPT displayed the link either. In the same setup, clicks from Claude's web app carried neither tag nor referrer (0 of 20 and 0 of 15 in two runs), and clicks from Perplexity (10) and Gemini (9) carried a referrer and no tag. All results are counts from one site, one account per assistant, one automated browser and a few days, and are descriptive.",
-      "description_zh": "公共来源在访问时读取地址标签 utm_source=chatgpt.com，作为 ChatGPT 使用该页面作为来源的标志，或作为链接来自 ChatGPT 答案的证据。我们测试了 ChatGPT 是否将标签添加到它在预先固定的条件下显示的链接，使用我们自己在 2026 年 12 月在一个小型新网站上进行的点击，每个计划在第一次询问之前都写入带时间戳的存储库。在 ChatGPT 的网络应用程序（已登录，免费计划）上，每次点击打开我们页面的答案中的链接时都会带有标签，但没有引荐来源网址（20 次中的 20 次；精确的 95% 区间为 83% 到 100%）。该标签是链接地址的一部分：从答案中复制的链接保留了它（10 个中的 10 个），所有者浏览器中共享聊天页面上的链接也是如此（3 个中的 3 个）。当我们将完整地址粘贴到聊天中并要求返回时，返回的链接在三个臂中的每个臂中的 5 个请求中的 5 个中携带标签（每个请求的 48% 到 100%）：ChatGPT 代理八天前请求的页面，可用 CDN 日志中没有来自 ChatGPT-User、OAI-SearchBot 或 GPTBot 的匹配请求的页面，以及回答 404 的地址。我们自己的消息中的相同地址不包含标签。因此，标记的访问本身不足以确定 ChatGPT 引用了该页面或其代理请求了该页面；由于任何人都可以添加该标签，因此也不能确定 ChatGPT 显示了该链接。在相同的设置中，来自 Claude 的 Web 应用程序的点击既不带有标签，也不带有引荐来源网址（两次运行中分别为 20 次和 15 次，分别为 0 次和 0 次），而来自 Perplexity (10) 和 Gemini (9) 的点击则带有引荐来源网址但没有标签。所有结果均来自一个网站、每个助理一个帐户、一个自动浏览器和几天的统计结果，并且具有描述性。",
-      "authors": "Keisuke Watanabe",
-      "url": "https://huggingface.co/papers/2612.28568",
+      "id": "2612.41084",
+      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+      "title_zh": "World2Code：重新思考视频传播在代码世界模型中的作用",
+      "description": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. Our key idea is to leverage video models for world creation and dynamic event generation, while using executable code to maintain persistent states and govern causal interactions. Starting from a real-world, coarse-conditioned, or freely generated video, World2Code recovers an executable world with editable physical properties, interaction rules, and autonomous agent policies through geometric reconstruction, semantic reasoning, and physics-based verification. During world evolution, we introduce coarse-grained event proxies that allow video models to synthesize complex motions, interactions, and secondary effects without explicitly modeling every detail. Inspired by recursive self-improvement (RSI), we establish a feedback loop between video generation and inverse world modeling, progressively converting generated content into explicitly controllable world states. Qualitative results across diverse scenes demonstrate that World2Code transforms monocular videos into interactive 3D worlds supporting free exploration, causal interventions, and rich dynamic generation.",
+      "description_zh": "视频世界模型利用视频扩散模型来生成动态和交互式虚拟世界，但难以维持持久的世界状态和因果一致性。代码世界模型 (CWM) 通过可执行代码和显式 3D 代理解决这些挑战。然而，它们对详细几何代理的依赖使得复杂的动态建模成本高昂，并且通常将视频模型简化为被动渲染器。我们引入了 World2Code，这是一个将粗条件或自由生成的视频与反码世界建模集成在一起的框架，以实现世界可控性和生成灵活性。我们的关键想法是利用视频模型进行世界创建和动态事件生成，同时使用可执行代码来维护持久状态并管理因果交互。从真实世界、粗条件或自由生成的视频开始，World2Code 通过几何重建、语义推理和基于物理的验证，恢复具有可编辑物理属性、交互规则和自主代理策略的可执行世界。在世界演化过程中，我们引入了粗粒度事件代理，允许视频模型合成复杂的运动、交互和次级效果，而无需显式地建模每个细节。受递归自我改进（RSI）的启发，我们在视频生成和逆向世界建模之间建��了反馈循环，逐步将生成的内容转换为明确可控的世界状态。不同场景的定性结果表明，World2Code 将单眼视频转换为交互式 3D 世界，支持自由探索、因果干预和丰富的动态生成。",
+      "authors": "Xuechen Wang, Yangguang Zhang, Yanming Yang, Bingshan Hu, Wenguan Wang, Weiwei Xu, Chi Zhang",
+      "url": "https://huggingface.co/papers/2612.41084",
       "score": 2,
       "meta": {
         "source": "huggingface",
         "upvotes": "2",
-        "paperId": "2612.28568"
+        "paperId": "2612.41084"
       }
     },
     {
-      "id": "2612.38888",
-      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
-      "title_zh": "你的LLM真的忘记了吗？在LLM培训后测量事实回忆",
-      "description": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory. Using repeated rollouts across intermediate checkpoints, we show that individual facts' recall probabilities fluctuate substantially during post-training, repeatedly increasing and decreasing even when aggregate accuracy remains relatively stable. Although changes in the underlying probability of recalling each fact largely explain the magnitude of these fluctuations, sampling variability alone produces a large share of disappearances and reappearances. Thus, we show that prior methods can substantially overestimate persistent knowledge loss. Finally, we derive a certified lower bound on factual knowledge loss, measured in bits. We show that our metric is more consistent than existing ones and can be easily extended to account for recall fluctuations.",
-      "description_zh": "训练后塑造 LLM 行为，例如，通过使模型与用户偏好保持一致，并通过长推理轨迹扩展测试时计算。虽然训练后很少向模型传授有关世界的新事实，但它可能会导致忘记训练前获得的事实知识。以前对这种现象的研究要么依赖于掩盖个别事实的总体措施，要么仅比较两个检查点。我们提出了一种不同的方法来解决这个问题，研究在整个训练后轨迹中回忆单个事实的概率是如何改变的。通过跨中间检查点的重复推出，我们发现单个事实的召回概率在训练后会大幅波动，即使总体准确性保持相对稳定，也会反复增加和减少。尽管回忆每个事实的潜在概率的变化在很大程度上解释了这些波动的幅度，但仅抽样变异性就产生了很大一部分的消失和再现。因此，我们表明，先前的方法可能会大大高估持续性知识损失。最后，我们推导出事实知识损失的经过认证的下限（以比特为单位）。我们表明，我们的指标比现有指标更加一致，并且可以轻松扩展以考虑召回���动。",
-      "authors": "Thomas De Min, Dawid J. Kopiczko, Stéphane Lathuilière, Elisa Ricci, Massimiliano Mancini, Yuki M. Asano",
-      "url": "https://huggingface.co/papers/2612.38888",
-      "score": 18,
+      "id": "2612.37025",
+      "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners",
+      "title_zh": "R^2：几何回归器是有效的点云配准学习器",
+      "description": "We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression. Instead of learning explicit correspondences or descriptors, R^2 predicts a shared, pair-conditioned canonical space for both partial observations. Using a compact set of geometric anchors, R^2 assigns canonical coordinates to sampled points from both views, including points outside the overlapping regions. Correspondences are then derived naturally from the predicted canonical geometry through mutual nearest-neighbor matching, and the rigid transformation is recovered in the original Euclidean space using a closed-form SVD-based Kabsch solver. To improve canonicalization under partial overlap, we introduce a cross-view geometric coupling loss that complements the coordinate regression loss with relational supervision. The resulting framework requires only pairwise pose supervision to construct canonical targets and does not rely on annotated point-wise correspondence labels. Experiments on 3DMatch and 3DLoMatch demonstrate that R^2 achieves competitive registration accuracy with a simple RANSAC-free inference pipeline and favorable speed--accuracy trade-offs.",
+      "description_zh": "我们提出了 R^2，一种点云配准框架，它将配准重塑为一次性共享几何回归。 R^2 不是学习显式对应关系或描述符，而是为两个部分观测值预测共享的成对条件规范空间。使用一组紧凑的几何锚点，R^2 将规范坐标分配给来自两个视图的采样点，包括重叠区域之外的点。然后通过相互最近邻匹配从预测的规范几何中自然地导出对应关系，并使用基于闭合形式 SVD 的 Kabsch 求解器在原始欧几里得空间中恢复刚性变换。为了提高部分重叠下的规范化，我们引入了跨视图几何耦合损失，它通过关系监督补充了坐标回归损失。由此产生的框架仅需要成对姿势监督来构建规范目标，并且不依赖于带注释的逐点对应标签。 3DMatch 和 3DLoMatch 上的实验表明，R^2 通过简单的无 RANSAC 推理管道和有利的速度与精度权衡实现了有竞争力的配准精度。",
+      "authors": "Hao Deng, Xiangtai Yang, Runzhao Yao, Hao Hu, Zhiqiang Tian, Lin Wang, Shaoyi Du",
+      "url": "https://huggingface.co/papers/2612.37025",
+      "score": 1,
       "meta": {
         "source": "huggingface",
-        "upvotes": "18",
-        "paperId": "2612.38888"
+        "upvotes": "1",
+        "paperId": "2612.37025"
       }
     },
     {
-      "id": "2612.36801",
-      "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
-      "title_zh": "B2B-Parts-Rec：用于研究企业对企业推荐问题的新颖数据集",
-      "description": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparatively unexplored, largely because inter-and intra-company transactional data are highly proprietary and no comparable public datasets exist. To support the development of RS tailored to the B2B setting, we introduce B2B-Parts-Rec, the first publicly available large-scale dataset of real-world B2B industrial procurement transactions, comprising 24,512 orders with 285,919 order lines collected over six years from a global network of industrial companies operating in the food and beverage manufacturing sector. After a rigorous anonymization process, we release an analysis pipeline that characterizes the domain's distinctive statistical properties, including a strong popularity skew, marked seasonality, and a pronounced dominance of repeat purchases over item discovery. Furthermore, we provide a reproducible evaluation framework for sequential recommendation models, including a repeat-aware baseline, considering two complementary evaluation protocols. To demonstrate that our dataset indeed contains features suitable for designing novel B2B recommendation models, we conduct experiments with a two-stage hybrid re-ranking approach, FASER (Feature-Augmented Sequential Ranking). FASER combines SASRec with LightGBM and serves as a proof of concept showing that explicitly encoding B2B-specific contextual features, such as machine compatibility and purchase recency, can lead to marked performance gains over existing sequential baselines. All code is publicly available at https://github.com/Infraste03/B2B-Parts-Rec, and the dataset is archived on Zenodo at https://zenodo.org/records/19492687.",
-      "description_zh": "推荐系统（RS）研究几乎完全由企业对消费者（B2C）基准主导，例如电子商务和媒体流，部分原因是这些领域公共数据集的广泛可用性。企业对企业 (B2B) 领域仍然相对未经探索，主要是因为公司间和公司内部交易数据具有高度专有性，并且不存在可比较的公共数据集。为了支持针对 B2B 设置的 RS 开发，我们引入了 B2B-Parts-Rec，这是第一个公开的真实 B2B 工业采购交易的大规模数据集，包含六年来从食品和饮料制造行业运营的工业公司全球网络收集的 24,512 个订单和 285,919 个订单行。经过严格的匿名化过程后，我们发布了一个分析管道，该管道描述了该领域独特的统计属性，包括强烈的流行度偏差、明显的季节性以及重复购买相对于商品发现的明显主导地位。此外，我们为顺序推荐模型提供了一个可重复的评估框架，包括重复感知基线，考虑到两个互补的评估协议。为了证明我们的数据集确实包含适合设计新颖的 B2B 推荐模型的特征，我们使用两阶段混合重新排序方法 FASER（特征增强顺序排序）进行实验。 FASER 将 SASRec 与 LightGBM 结合起来，并作为概念证明，表明显式编码 B2B 特定的上下文特征（例如机器兼容性和购买新近度）可以导致比现有顺序基线显着的性能提升。所有代码均可在 https://github.com/Infraste03/B2B-Parts-Rec 上公开获取，数据集存档在 Zenodo 上：https://zenodo.org/records/19492687。",
-      "authors": "Francesca Stefano, Francesco Zanichelli, Dietmar Jannach",
-      "url": "https://huggingface.co/papers/2612.36801",
-      "score": 0,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "0",
-        "paperId": "2612.36801"
-      }
-    },
-    {
-      "id": "2612.23287",
-      "title": "Meta-Learning Adaptations for Pretrained Language Models",
-      "title_zh": "预训练语言模型的元学习适应",
-      "description": "Can a language model learn a classification task from examples once and then classify new cases without reading those examples again? We train the Experience Updater, a 7.9-million-parameter network that predicts how each example should change one layer of a frozen language model. Ridge regression combines these predictions into a single update. With 32 examples per task, the updated model reaches 74.9% accuracy across 53 public tasks, a gain of 4.7 percentage points over prompting (95% interval 0.8 to 8.7). A linear classifier on features from the same layer reaches 77.8%, although it loses more accuracy when we corrupt the labels. On a private expense classification task, the default update reduces accuracy in two time periods, showing the risk of using one strength for every task.",
-      "description_zh": "语言模型是否可以从示例中学习一次分类任务，然后对新案例进行分类，而无需再次阅读这些示例？我们训练体验更新器，这是一个包含 790 万参数的网络，可预测每个示例应如何更改冻结语言模型的一层。岭回归将这些预测合并为一个更新。每个任务有 32 个示例，更新后的模型在 53 个公共任务中达到了 74.9% 的准确率，比提示提高了 4.7 个百分点（95% 区间为 0.8 到 8.7）。来自同一层的特征的线性分类器达到 77.8%，尽管当我们破坏标签时它会失去更多的准确性。在私人费用分类任务中，默认更新会降低两个时间段内的准确性，显示出对每项任务使用一种优势的风险。",
-      "authors": "Mohammed Mazin, Mishal Muneer",
-      "url": "https://huggingface.co/papers/2612.23287",
+      "id": "2612.35130",
+      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+      "title_zh": "MetaEDA-Bench：人工智能代理能否构建设计芯片的工具？",
+      "description": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA.\n  We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. The standalone tasks cover register-transfer level (RTL) design, gate-level netlist construction, placement, clock tree synthesis, detailed routing and repair of design-rule violations. End-to-end tasks span specification to layout. The MetaEDA Score measures delivery and resource use against fixed references.\n  Tools written by GPT-6.3 Astra and DeepSeek-V4.1-Flash-1214 delivered accepted layouts for 15 and seven circuits, respectively. GPT and DeepSeek both delivered RV32IM layouts despite failing to route a fixed implementation of the same specification. Neither used its exported RTL to select gates. On all five circuits with paired commercial results for both agents, commercial tools used less cell area when they started from GPT's gate-level netlist than when they synthesized its RTL.\n  These results show that AI agents can develop circuit-specific EDA tools and jointly optimize circuits and their implementation tools to explore design alternatives beyond conventional design flows. Detailed benchmark results and design files are available at https://metaeda-bench.com/.",
+      "description_zh": "设计人员使用现有的电子设计自动化 (EDA) 工具将规格转化为布局。人工智能代理可以为给定的电路构建这样的工具吗？我们将此任务称为 MetaEDA。\n  我们引入了 MetaEDA-Bench，它在 90 个独立任务和 15 个端到端任务中评估相同 15 个开源电路上的代理。独立任务涵盖寄存器传输级 (RTL) 设计、门级网表构建、布局、时钟树综合、详细布线和设计规则违规修复。端到端任务涵盖规范到布局。 MetaEDA 分数根据固定参考衡量交付和资源使用情况。\n  GPT-6.3 Astra 和 DeepSeek-V4.1-Flash-1214 编写的工具分别为 15 个和 7 个电路提供了可接受的布局。 GPT 和 DeepSeek 都提供了 RV32IM 布局，尽管未能路由相同规范的固定实现。两者都没有使用其导出的 RTL 来选择门。在两个代理都具有配对商业结果的所有五个电路中，商业工具从 GPT 的门级网表开始时使用的单元面积比合成 RTL 时使用的单元面积要少。\n  这些结果表明，人工智能代理可以开发特定于电路的 EDA 工具，并联合优化电路及其实现工具，以探索传统设计流程之外的设计替代方案。详细的基准测试结果和设计文件可在 https://metaeda-bench.com/ 上获取。",
+      "authors": "Yi Ren, Zhihang Yuan, Chenhao Xue, Shenglu Hua, Bingzhe Wu, Runsheng Wang, Yuan Xie, Yibo Lin, Guangyu Sun",
+      "url": "https://huggingface.co/papers/2612.35130",
       "score": 2,
       "meta": {
         "source": "huggingface",
         "upvotes": "2",
-        "paperId": "2612.23287"
+        "paperId": "2612.35130"
       }
     },
     {
-      "id": "2612.37769",
-      "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
-      "title_zh": "谁在场上很重要：通过足球广播跟踪进行技能感知意图预测",
-      "description": "Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players in the same spot get the same forecast, whoever they are. Most of the few that take identity into account do it through a player ID. An ID adds one dimension per player, so it needs a lot of data for every one of them and overfits when a season or two is all there is; it also says nothing about a player the model has not seen. We model the players as individual agents instead, each described by what he usually does and how well: a few statistics and ratings from his club seasons before the tournament. We test this on broadcast tracking of the 2022 FIFA World Cup. At every action on the ball we forecast the type of action, and for a pass the intended receiver, the height and the end point; for a carry, its end point. First, the network reads the scene: where every player is and how he moves, but not who he is. Then the descriptors are added, and each forecast gets its own set of them. In cross-validation over 44 matches and on ten held-out test matches, the descriptors improve the forecast of the action and of the receiver, and both improve even for players the model never saw in training. Broadcast tracking needs one more step: the provider's estimates of players outside the camera view use later frames. We replace them with an honest state, each unseen player standing where he was last seen, which recovers about two fifths of the leaked gain. Finally, a professional analyst judged every action in the 90 minutes of the World Cup final; where he would have chosen another action, the model is less sure of the player's choice too. The code is at https://github.com/andreyshelopugin/WhoIsOnThePitch.",
-      "description_zh": "大多数预测足球运动员将如何处理球的模型都将球员视为可互换的：同一地点的两名球员，无论他们是谁，都会得到相同的预测。大多数考虑身份的游戏都是通过玩家 ID 来实现的。 ID 为每个球员增加了一个维度，因此每个球员都需要大量数据，并且当一两个赛季就足够了时就会过度拟合；它还没有提及模型未见过的玩家。相反，我们将球员建模为个人经纪人，每个人都通过他通常做的事情和做得如何来描述：比赛前他的俱乐部赛季的一些统计数据和评级。我们在 2022 年 FIFA 世界杯的转播跟踪中对此进行了测试。对于球上的每一个动作，我们都会预测动作类型，以及传球的预期接球手、高度和终点；对于进位来说，是它的终点。首先，网络读取场景：每个玩家在哪里以及他如何移动，但不知道他是谁。然后添加描述符，每个预测都有自己的一组描述符。在超过 44 场比赛和 10 场保留的测试比赛的交叉验证中，描述符改善了对动作和接球手的预测，甚至对于模型在训练中从���见过的球员也有所改善。广播跟踪还需要一步：提供商对摄像机视图之外的玩家的估计使用较晚的帧。我们用诚实的状态替换它们，每个看不见的玩家都站在他最后一次出现的地方，这恢复了泄漏增益的大约五分之二。最后由专业分析师对世界杯决赛90分钟的每一个动作进行评判；当他选择另一个动作时，模型也不太确定玩家的选择。代码位于 https://github.com/andreyshelopugin/WhoIsOnThePitch。",
-      "authors": "Andrei Shelopugin, Kirill Klem, Nikita Vasyukhin",
-      "url": "https://huggingface.co/papers/2612.37769",
-      "score": 1,
+      "id": "2612.31909",
+      "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
+      "title_zh": "BambooSR：具有物理感知隐式神经表示的超分辨率暗物质检测",
+      "description": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals. In the PandaX-4T detector, the transverse position of an interaction is encoded in a secondary-scintillation (S2) light pattern that is sparsely and irregularly sampled by 169 top-array photomultiplier tubes, with inactive channels and incomplete coverage further degrading reconstruction near the detector wall. We introduce BambooSR, which formulates this readout as a continuous-field super-resolution problem. Rather than mapping sensor counts directly to a position, BambooSR reconstructs an event-conditioned light field over the readout plane, guided by physics priors on direct propagation and boundary reflection, and integrates it over finite sensor footprints to produce readouts on a denser virtual layout, including responses at non-operational sensors. To enable supervised training and evaluation, we construct the first signal super-resolution benchmark for a large liquid-xenon time-projection chamber, comprising 112,890 paired low- and high-resolution readouts from photon-level simulation, together with 5,583 real PandaX-4T Run 2 wall events for downstream evaluation. BambooSR outperforms implicit neural representation and geometric baselines, with the largest gains near the detector wall and around the inactive sensor. On real PandaX-4T wall events, BambooSR improves calibrated position-reconstruction resolution by 39.6%. We plan to release the code and dataset.",
+      "description_zh": "暗物质直接探测实验从微弱的光信号中重建稀有粒子的相互作用。在 PandaX-4T 探测器中，相互作用的横向位置被编码在二次闪烁 (S2) 光图案中，该光图案由 169 个顶部阵列光电倍增管稀疏且不规则地采样，不活动的通道和不完整的覆盖进一步降低了探测器壁附近的重建性能。我们引入了 BambooSR，它将这种读数表述为连续场超分辨率问题。 BambooSR 不是将传感器计数直接映射到某个位置，而是在直接传播和边界反射的物理先验的指导下，在读出平面上重建事件条件光场，并将其集成到有限的传感器足迹上，以在更密集的虚拟布局上生成读数，包括非操作传感器的响应。为了实现监督训练和评估，我们为大型液氙时间投影室构建了第一个信号超分辨率基准，其中包括来自光子级模拟的 112,890 个成对的低分辨率和高分辨率读数，以及用于下游评估的 5,583 个真实的 PandaX-4T Run 2 墙事件。 BambooSR 的性能优于隐式神经表示和几何基线，在探测器壁附近和不活动传感器周围的增益最大。在真实的 PandaX-4T 墙事件中，BambooSR 将校准位置重建分辨率提高了 39.6%。我们计划发布代码和数据集。",
+      "authors": "Xiaoyan Fan, Lin Gu, Youhui Yun, Chencheng Han, Xun Chen, Jiamin Wang, Xu Wang, Shibo Zhang, Yuhan Xie, Shuhong Liu, Ning Zhou, Ziteng Cui",
+      "url": "https://huggingface.co/papers/2612.31909",
+      "score": 8,
       "meta": {
         "source": "huggingface",
-        "upvotes": "1",
-        "paperId": "2612.37769"
+        "upvotes": "8",
+        "paperId": "2612.31909"
       }
     },
     {
-      "id": "2612.39004",
-      "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
-      "title_zh": "经济和金融基础本体论：从经济主张到有根据的结论",
-      "description": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential warrants. It spans four foundations, eight core modules and 39 subject areas (1,905 classes, 493 object properties). An executable epistemic gate evaluates each proposed use of a finding, and an answer X-ray traces the decision to the exact wording it affects. We evaluated EFFO using OWL 2 DL reasoning, SHACL validation and controlled contrasts. The gate licensed independent corroboration in only one of eight configurations. In a separate synthetic payroll case, it withheld corroboration when two studies shared an identifying assumption. Two literature cases trace agreement on US markups to a common estimate and identify the evidence still needed to transfer supplier-credit findings to strategic interbank payment delays.",
-      "description_zh": "经济学和金融学研究可以对不同的数量使用相同的术语，或者在共享支配其解释的假设的同时就估计达成一致。经济和金融基础本体论 (EFFO) 将经济命题与其模型、测量和证据保证联系起来。它涵盖四个基础、八个核心模块和 39 个主题领域（1,905 个类、493 个对象属性）。可执行的认知门会评估每个发现的建议用途，而答案 X 射线会跟踪该决定到其影响的确切措辞。我们使用 OWL 2 DL 推理、SHACL 验证和受控对比来评估 EFFO。该门仅授权八种配置中的一种进行独立证实。在一个单独的综合工资案例中，当两项研究共享一个识别假设时，它拒绝证实。两个文献案例将美国加价协议追溯到共同估计，并确定了将供应商信贷调查结果转移到战略性银行间支付延迟所需的证据。",
-      "authors": "Hicham El Kaissi",
-      "url": "https://huggingface.co/papers/2612.39004",
-      "score": 1,
+      "id": "2612.40749",
+      "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+      "title_zh": "是什么推动了政策上的自我蒸馏？从特权信息到认知对比",
+      "description": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance. To understand the underlying mechanism of OPSD, we systematically examine how different forms of privileged context affect training performance. Intriguingly, we uncover the Epistemic Contrast Law: the difference in the level of reflection between teacher and student, measured before training, strongly predicts the student's performance after training. This shows that reflection contrast, rather than solution content, governs the effectiveness of OPSD, while single-context distillation remains capped by the teacher. Building on this, we propose Epistemic Contrastive Self-Distillation (EpiC), which contrasts a frozen model under deliberative and direct contexts to form a static target without reference solutions or verifiers. Within a unified optimization framework, we theoretically show that EpiC preserves strict convexity with a unique optimum beyond a single teacher, and that its closed-form target avoids iterative repulsive drift. Across 14 configurations spanning six models, three families, and four regimes, EpiC consistently improves over base models and outperforms standard OPSD, surpassing native thinking baselines on competition math in cross-mode distillation while generalizing across reasoning domains.",
+      "description_zh": "按策略自蒸馏 (OPSD) 提供了一种有吸引力的方法，通过利用特权上下文（例如参考解决方案或环境反馈）来提高大型语言模型的推理能力。然而，最近的研究表明，这种背景并不能可靠地改善推理，甚至会降低性能。为了理解 OPSD 的根本机制，我们系统地研究了不同形式的特权环境如何影响训练绩效。有趣的是，我们发现了认知对比定律：训练前测量的教师和学生之间反思水平的差异，可以强烈预测训练后学生的表现。这表明，反思对比，而不是解决方案内容，决定了 OPSD 的有效性，而单上下文蒸馏仍然受到教师的限制。在此基础上，我们提出了认知对比自蒸馏（EpiC），它将在深思熟虑和直接的背景下对比冻结模型，以形成没有参考解决方案或验证者的静态目标。在统一的优化框架内，我们从理论上证明，EpiC 保留了严格的凸性，具有超越单个教师的独特最优值，并且其封闭形式目标避免了迭代排斥漂移。在跨越 6 个模型、3 个系列和 4 个体系的 14 种配置中，EpiC 持续改进基础模型并超越标准 OPSD，在跨模式蒸馏中超越竞争数学的本机思维基线，同时在推理领域进行泛化。",
+      "authors": "Yongkang Yang, Zhezheng Hao, Jiarui Yu, Hong Wang, Lixin Liu, Qiang Lin, Xiaoyun Liang, Hande Dong",
+      "url": "https://huggingface.co/papers/2612.40749",
+      "score": 7,
       "meta": {
         "source": "huggingface",
-        "upvotes": "1",
-        "paperId": "2612.39004"
+        "upvotes": "7",
+        "paperId": "2612.40749"
       }
     },
     {
-      "id": "2612.33904",
-      "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",
-      "title_zh": "身份的几何：每个高斯的几何锚定实例分割",
-      "description": "3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit object-level decomposition, limiting its use in interactive applications requiring object manipulation. Existing methods address this by attaching learnable identity features to Gaussians and optimizing them through rendered 2D masks. However, this rendering-based formulation ties object identity to image-space supervision rather than complete 3D object structure, leaving occluded, partially visible and interior Gaussians poorly constrained. We introduce GAIN-GS (Geometry-Anchored INstance segmentation for Gaussian Splatting), a framework that reformulates 3D instance segmentation as a direct, in-scene Gaussian classification problem. First, a median-depth pixel-to-Gaussian correspondence anchors 2D mask evidence to the object surface. Second, the explicit Gaussians serve as cross-view anchors that align inconsistent mask identities and accumulate multi-view support into per-Gaussian labels. Finally, an in-scene classifier infers consistent identities for under constrained Gaussians. To directly evaluate 3D volumetric completeness, we score instance identities at the Gaussian level rather than only through rendered masks. Across challenging benchmarks, our method achieves superior per-Gaussian classification while also improving conventional mIoU and Panoptic Quality.",
-      "description_zh": "3D 高斯分布提供实时、高保真视图合成，但缺乏明确的对象级分解，限制了其在需要对象操作的交互式应用程序中的使用。现有方法通过将可学习的身份特征附加到高斯并通过渲染的 2D 掩模对其进行优化来解决这个问题。然而，这种基于渲染的公式将对象身份与图像空间监督联系起来，而不是完整的 3D 对象结构，从而使遮挡、部分可见和内部高斯受到较差的约束。我们引入了 GAIN-GS（用于高斯分布的几何锚定实例分割），该框架将 3D 实例分割重新表述为直接的场景内高斯分类问题。首先，中值深度像素到高斯对应将 2D 掩模证据锚定到对象表面。其次，显式高斯函数充当跨视图锚点，对齐不一致的掩模身份并将多视图支持累积到每个高斯标签中。最后，场景内分类器推断出受限高斯的一致身份。为了直接评估 3D 体积完整性，我们在高斯级别对实例身份进行评分，而不是仅通过渲染蒙版。在具有挑战性的基准测试中，我们的方法实现了卓越的每高斯��类，同时还提高了传统的 mIoU 和全景质量。",
-      "authors": "Jinwoo Lee, Suin Lee, Hyunjung Shim",
-      "url": "https://huggingface.co/papers/2612.33904",
-      "score": 1,
+      "id": "2612.37946",
+      "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+      "title_zh": "超越单一代理：多代理 LLM 系统中针对即时感染的信息流控制",
+      "description": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses, such as FIDES and CaMeL, are limited to enforcing information-flow control (IFC) within one agent. We show that such single-agent IFC breaks down in multi-agent systems. FIDES blocks an attack within a single agent, but the same attack succeeds across two agents because the data loses its untrusted label as it passes between them. Treating all inter-agent messages as untrusted, in contrast, blocks the attack at the expense of severely limiting legitimate agent collaboration. We resolve this dilemma with MASIF, which extends IFC from single-agent to multi-agent settings through (i) a global variable store that lets agents exchange untrusted content as opaque references, (ii) global taint tracking with attribute-based access control, and (iii) trust-differentiated communication, where trusted agents forward references and untrusted agents interact only through a schema-enforcing boundary. Together, these mechanisms prevent free-form attacker-controlled text from reaching the privileged context of any trusted agent, independent of the model. To evaluate defenses against prompt infection, we introduce Massette. This new benchmark transforms AgentDojo to support multi-agent settings with three suites, including a clinical decision-support suite and injection tasks that propagate across up to four agent boundaries. Across three open-weight models, MASIF reduces the attack-success rate to at most 0.6%, and to zero with an additional per-tool argument rule.",
+      "description_zh": "在基于 LLM 的多代理系统中，经过充分研究的提示注入问题会升级，因为单个注入的有效负载可以通过常规代理间消息进行传播。这种现象称为即时感染。通过利用代理间的信任，即时感染可能导致数据泄露和未经授权的操作。到目前为止，FIDES 和 CaMeL 等架构级防御仅限于在一个代理内实施信息流控制 (IFC)。我们证明这种单智能体 IFC 在多智能体系统中会崩溃。 FIDES 会阻止单个代理内的攻击，但同一攻击会在两个代理之间成功，因为数据在它们之间传递时会丢失其不可信标签。相反，将所有代理间消息视为不可信消息可以阻止攻击，但代价是严重限制合法代理协作。我们通过 MASIF 解决了这一困境，它通过以下方式将 IFC 从单代理设置扩展到多代理设置：(i) 全局变量存储，让代理将不可信内容交换为不透明引用；(ii) 通过基于属性的访问控制进行全局污点跟踪；以及 (iii) 信任差异化通信，其中可信代理转发引用和不可信代理仅通过模式执行边界进行交互。这些机制共同防止攻击者控制的自由格式文本到达任何可信代理的特权上下文，而与模型无关。为了评估对即时感染的防御能力，我们引入了 Massette。这个新的基准将 AgentDojo 转变为通过三个套件支持多代理设置，包括临床决策支持套件和跨最多四个代理边界传播的注射任务。在三个开放权重模型中，MASIF 将攻击成功率降低至最多 0.6%，并通过附加的每个工具参数规则将攻击成功率降低至零。",
+      "authors": "Marlena Flüh, Tolga Erdönmez, Johannes Lohmöller, Soo-Yon Kim, Sandra Geisler, Daniel Truhn, Klaus Wehrle, Jan Pennekamp",
+      "url": "https://huggingface.co/papers/2612.37946",
+      "score": 5,
       "meta": {
         "source": "huggingface",
-        "upvotes": "1",
-        "paperId": "2612.33904"
+        "upvotes": "5",
+        "paperId": "2612.37946"
       }
     },
     {
-      "id": "2612.39690",
-      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
-      "title_zh": "会话主套件：运行长期自治循环",
-      "description": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomous loop of such agents running across many sessions. One long-lived master session plans and reviews, worker agents from several providers implement the changes, and one human decides. First, decisions persist: tasks, questions, and answers live in an append-only ledger, and a hook can hold compaction back while the master's handover note is out of date. Second, token use is managed through context limits, a short start load, a search index, and model tiers. One developer used the kit in four projects; 1,409 of the 1,498 tasks in the ledger were done at the time of the snapshot. Between two recorded periods, the average context per request of the main sessions fell from about 380k to 185k tokens. With the routine functions automated, a single master session coordinated several projects side by side. In recorded lookups, the index returned 19% less text than the first step of the agents' own text search for documentation and 61% less for code. A separate reviewer agent reported 331 candidate faults and missing tests in the first rounds of 21 review jobs, before release; in a blind trial, single reviews found more than one joint review.",
-      "description_zh": "基于大型语言模型 (LLM) 的编码代理可以工作数小时，但当其上下文窗口已满时，会话就会结束或进行总结，并且每个后续请求都会再次处理窗口中的文本。本文介绍了 Session Master Kit，这是一个开源协调工具包，可让此类代理在多个会话中保持自主循环运行。一个长期的主会话计划和审查，来自多个提供商的工作代理实施更改，然后由一个人决定。首先，决策持续存在：任务、问题和答案都存在于仅追加的分类账中，并且当主控的移交记录过时时，挂钩可以阻止压缩。其次，令牌的使用是通过上下文限制、短启动负​​载、搜索索引和模型层进行管理的。一名开发人员在四个项目中使用了该套件；分类账中的 1,498 项任务中有 1,409 项是在快照时完成的。在两个记录周期之间，主要会话的每个请求的平均上下文从大约 380k 令牌下降到 185k 令牌。通过自动化日常功能，单个主会话可以并行协调多个项目。在记录的查找中，索引返回的文本比代理自己的文档文本搜索的第���步少 19%，代码返回的文本少 61%。在发布前，一名单独的审稿人在第一轮 21 项审稿工作中报告了 331 个候选错误和缺失的测试；在一项盲审中，单一审查发现了多个联合审查。",
-      "authors": "Leszek Sliwko",
-      "url": "https://huggingface.co/papers/2612.39690",
-      "score": 1,
+      "id": "2612.39025",
+      "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+      "title_zh": "大特工正在注视着你：对可能不起作用的事情的实证研究",
+      "description": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and implement a method to recover hidden information. Among 15 agent configurations, GPT-6.3 Astra achieves a 77.2 percent average pass rate and solves 51 of 60 tasks at least once in three attempts. Even rejected answers can reveal substantial information. On a household occupancy task, all seven audited submissions correctly identified at least 46 of 48 hours despite receiving zero credit. The data has not changed. The observer has.",
+      "description_zh": "您的电表可能会知道您何时离开家。您的零食袋可能会记住附近播放的音乐。甚至人工智能回复的节奏也可能揭示它来自哪个部署。传统上，从此类辅助通道中提取信息需要专门的专业知识，而知道如何读表的人可能不知道如何听零食袋的声音。一个通用编码代理可以完成这一切吗？我们推出了 BenchImpossible，这是跨 5 个现实世界设置的 60 个推理任务的基准。给定���录的观察结果和单个用户提示，代理必须独立设计和实施一种方法来恢复隐藏信息。在 15 种代理配置中，GPT-6.3 Astra 的平均通过率达到 77.2%，并且每 3 次尝试至少解决一次 60 项任务中的 51 项。即使被拒绝的答案也可以揭示大量信息。在一项家庭居住任务中，尽管得分为零，但所有七份经过审核的提交材料都正确识别了 48 小时中的至少 46 小时。数据没有改变。观察者有。",
+      "authors": "Xilin Xia, Qianzhen Chen, Tianfu Wang, Zhezheng Hao, Ziyan Liu, Lixin Liu, Heying Chen, Yiyang Lu, Haochen Luo, Zishen Meng, Hongyuan Zhu, Liyi Chen",
+      "url": "https://huggingface.co/papers/2612.39025",
+      "score": 11,
       "meta": {
         "source": "huggingface",
-        "upvotes": "1",
-        "paperId": "2612.39690"
+        "upvotes": "11",
+        "paperId": "2612.39025"
       }
     },
     {
-      "id": "2612.39766",
-      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-      "title_zh": "WebsiteBench：人工智能代理可以通过浏览器探索重建网站吗？",
-      "description": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/",
-      "description_zh": "人工智能代理可以仅通过与网站交互来重建网站吗？我们推出 WebsiteBench，这是由专家构建和审查的 70 个全栈网站的基准。在每项任务中，代理有 16 小时的时间通过浏览器探索参考网站，并构建与其外观和行为相匹配的离线副本。代理可以在整个开发过程中重新访问参考网站，但无法访问其源代码。我们使用 46,916 个隐藏测试来评估重建，涵盖页面响应、视觉保真度、多步骤交互以及重新启动后的状态持久性。在八个前沿模型中，总体测试通过率在 7.3% 到 26.1% 之间。性能最佳的模型 Claude Opus 5.5 通过了 71.2% 的单个页面响应测试，但仅通过了 21.8% 的交互式工作流程测试。我们的轨迹分析揭示了三种失败模式：（1）探索不足，（2）未能实施观察到的行为，以及（3）尽管剩余大量时间，但还是提前停止。代理无法重现他们在参考网站上探索的 89.7% 的有状态工作流程。在 18 个网站上进行的一项单独实验中，为 Grok 4.6 提供人类探索痕迹将其平均每个站点得分从 2.8% 提高到 9.8%。这些发现表明，发现网站如何工作以及将这种理解转化为工作代码仍然是当前人工智能代理面临的重大挑战。代码和数据可在项目页面上找到：https://website-bench.com/",
-      "authors": "Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao Zhang, Dingjie Song, Junwen Miao, Tianlin Qu, Xinyang Bai, Yuxuan Wu, Jiarong Liang, Songcheng Cai, Qiulin Shang, Qiqi Lin, Rui-Jie Zhu, Cong Wei, Ruoxi Ning, Ziyang Wu, Yubo Wang, Cheng Luo, Haowen Xue, Yanfu Chen, Yulin Qiu, Liya Zhu, Zonglin Wu, Yipeng Zhu, Xinrui Qin, Xiangchao Chen, Zelin Zhao, Zining Huang, Yueyang Wang, Zehao Jin, Wenlong Deng, Jingyuan Zhang, Mingyang Gao, Jingzhe Ding, Xingwei Qu, Jiajun Shi, Keming Wu, Ziyan Jiang, Weicheng Gu, Xian Wu, Xueguang Ma, Wentao Ma, Yi Lu, Yuyu Zhang, Jimmy Lin, Haodong Duan, Rui Meng, Ge Zhang, Dongfu Jiang, Wenhu Chen, Ping Nie, Shen Yan, Kelsey R. Allen",
-      "url": "https://huggingface.co/papers/2612.39766",
-      "score": 193,
+      "id": "2612.40954",
+      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+      "title_zh": "从策略到系统：使用 EmbodiedPerf 表征和优化嵌入式 AI 执行",
+      "description": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation. It covers manipulation, whole-body control, and co-execution across diverse task suites, runtimes, and server and edge platforms. Its unified contract standardizes inference- and task-level latency and energy measurements alongside task outcomes. Characterizing these workloads reveals insights that guide two applications: a performance model linking operator- and inference-level costs to task efficiency, and Policy Backbone, a runtime that coordinates policies on a shared GPU. Given measured call and action counts, the model captures the effects of four optimizations with task-latency and energy errors within 11.2% and 3.1%. Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to 5.8times on Jetson Thor, 3.0times on H100, and 2.8times on Jetson Orin, and raises a humanoid controller's landing success in closed-loop simulation from 28 to 47 of 50 trials. Together, EmbodiedPerf and its applications provide a common basis for measuring, understanding, and improving the efficiency of embodied AI systems. Project page: https://wan-research-group.github.io/EmbodiedPerf/.",
+      "description_zh": "嵌入式人工智能策略的能力越来越强，但其不断增长的计算需求给机器人有限的机载计算和能源预算带来了压力。提高效率需要系统地了解执行成本和瓶颈。然而，现有的评估（1）缺乏可比的衡量标准，（2）忽视了高层政策和低层控制之间的共同执行干扰，（3）经常使用推理指标作为任务级效率的代理。因此，公布的效率数据很难进行比较，并且隐藏了控制延迟和任务成本。我们推出了 EmbodiedPerf，这是一个用于可比较、干扰感知和基于任务的效率评估的基准套���和方法。它涵盖了跨不同任务套件、运行时以及服务器和边缘平台的操纵、全身控制和共同执行。其统一合约将推理和任务级延迟和能量测量以及任务结果标准化。描述这些工作负载的特征揭示了指导两个应用程序的见解：将算子级成本和推理级成本与任务效率联系起来的性能模型，以及协调共享 GPU 上的策略的运行时策略 Backbone。给定测量的调用和操作计数，该模型捕获了四种优化的效果，任务延迟和能量误差分别在 11.2% 和 3.1% 以内。相对于相同后端的不协调协同执行，Policy Backbone 将 Jetson Thor 上的控制 P99 响应时间缩短了 5.8 倍，在 H100 上缩短了 3.0 倍，在 Jetson Orin 上缩短了 2.8 倍，并将人形控制器在闭环模拟中的着陆成功率从 50 次试验中的 28 次提高到 47 次。 EmbodiedPerf 及其应用程序共同为测量、理解和提高嵌入式 AI 系统的效率提供了共同基础。项目页面：https://wan-research-group.github.io/EmbodiedPerf/。",
+      "authors": "Yichong Zhang, Jiayi Qian, Yanxiang Zhu, Zizhuo Wang, Jason Jabbour, Zishen Wan",
+      "url": "https://huggingface.co/papers/2612.40954",
+      "score": 3,
       "meta": {
         "source": "huggingface",
-        "upvotes": "193",
-        "paperId": "2612.39766"
+        "upvotes": "3",
+        "paperId": "2612.40954"
       }
     },
     {
-      "id": "2612.32044",
-      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-      "title_zh": "集中梯度放大遗忘：持续多模态学习的主方向投影",
-      "description": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of recent gradients. Based on this insight, we propose Dominant-direction Gradient Projection (DiGPro), which maintains a short buffer of recent gradient directions, extracts their dominant subspace with adaptive rank selection, and attenuates the parallel component for each optimizer step. Crucially, DiGPro requires no prior-task data or stored subspaces, operating on the current gradient history. Experiments on cross-modal and vision-centric continual learning benchmarks show DiGPro consistently reduces forgetting and attains competitive final results. Project repository: https://github.com/AMAP-ML/DiGPro.",
-      "description_zh": "在顺序任务上训练的多模态大语言模型（MLLM）会遭受灾难性遗忘。我们在基于 LoRA 的多模态连续指令调优中研究了这个问题。通过分析 LoRA 参数的对角 Fisher 信息，我们发现遗忘不仅会因任务间共享的高敏感度参数而被放大，还会因这些共享参数的更新集中而被放大，即一些任务将其变化均匀地分布在参数上，而另一些任务则将大部分变化打包到一个狭窄的子集中，从而对先前任务所依赖的参数造成不成比例的干扰。我们进一步观察到这种集中体现在最近梯度的主导方向上。基于这一见解，我们提出了主方向梯度投影（DiGPro），它维护最近梯度方向的短缓冲区，通过自适应排名选择提取其主子空间，并衰减每个优化器步骤的并行分量。至关重要的是，DiGPro 无需先验任务数据或存储的子空间，即可对当前梯度历史进行操作。跨模式和以视觉为中心的持续学习基准的实验表明，DiGPro 持续减少遗忘并获得有竞争力的最终结果。项目存储库：https://github.com/AMAP-ML/DiGPro。",
-      "authors": "Chengxiang Huang, Haopeng Zhang, Yuzhe Han, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz",
-      "url": "https://huggingface.co/papers/2612.32044",
-      "score": 62,
+      "id": "2612.37326",
+      "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
+      "title_zh": "SafeJev：通过问题条件激活监控实现可扩展监控",
+      "description": "A safety monitor may need to check the same conversation for several behaviours, including some that are hard to infer from the reply alone. SafeJev-9B compresses a frozen language model's activations once and scores a batch of trained yes/no questions over the resulting vectors. Across six detection tasks on Llama-3.3-70B, it achieves a mean AUROC of 0.768 versus 0.692 for a prompted probe. The gain comes from detecting knowledge denial (0.873 versus 0.378). Without that task the means are 0.748 and 0.755, and SafeJev-9B performs near chance on the related forced-choice task (0.541). Multilayer perceptron heads nearly match the reader's mean (0.764), but none of twelve linear or neural classifier checkpoints exceeds 0.75 on knowledge denial. At 90% test recall on three smaller targets, the reader raises fewer off-target alarms than a linear probe trained with the same labels. Scoring five questions together takes 69.7 ms versus 320.9 ms in separate passes. Capture and transfer add 1.2 ms to the 70B target's 59.5 ms forward pass. These results identify when a shared reader helps and what it costs to run several trained checks.",
+      "description_zh": "安全监控员可能需要检查同一对话中的多种行为，包括一些仅从回复中很难推断出的行为。 SafeJev-9B 对冻结语言模型的激活进行一次压缩，并对生成的向量对一批经过训练的是/否问题进行评分。在 Llama-3.3-70B 上的六项检测任务中，它的平均 AUROC 为 0.768，而提示探针的平均 AUROC 为 0.692。收益来自检测知识否认（0.873 与 0.378）。如果没有该任务，平均值为 0.748 和 0.755，并且 SafeJev-9B 在相关强制选择任务上的表现几乎是偶然的 (0.541)。多层感知器头几乎匹配读者的平均值 (0.764)，但 12 个线性或神经分类器检查点中没有一个在知识否认方面超过 0.75。在三个较小目标上的测试召回率为 90% 时，阅读器发出的脱靶警报比使用相同标签训练的线性探针要少。对五个问题进行评分总共需要 69.7 毫秒，而单独评分则需要 320.9 毫秒。捕获和传输使 70B 目标的 59.5 ms 前向传递时间增加了 1.2 ms。这些结果可以确定共享读取器何时提供帮助以及运行多次训练有素的检查的成本。",
+      "authors": "Hongjian Zhou, Sean Wu, Jinge Wu, Jaewon Lee, Junchi Yu, Fenglin Liu, Lei Clifton, David A. Clifton",
+      "url": "https://huggingface.co/papers/2612.37326",
+      "score": 7,
       "meta": {
         "source": "huggingface",
-        "upvotes": "62",
-        "paperId": "2612.32044"
-      }
-    },
-    {
-      "id": "2612.39322",
-      "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT",
-      "title_zh": "用PITT学习双曲偏微分方程算子要注意什么",
-      "description": "Transformers such as the Physics-Informed Token Transformer (PITT) are increasingly applied to time-dependent PDEs, yet what their attention actually does, or whether it is even used, is rarely tested. Attention maps offer only correlational evidence: a model can achieve comparable accuracy while ignoring attention. We therefore intervene directly on the attention mechanism of a lightweight grid-token variant of PITT on inviscid Burgers and variable-coefficient linear advection, testing whether it performs characteristic backtracking, that is, attending upstream along the characteristic line. On multi-jump Burgers, blocking attention to the characteristic key set raises the L_1 error 57--263times more than blocking a mass-matched control, and the attended offset correlates with the backtracking displacement (Spearman ρ=+0.608pm0.091 over three seeds). Tracking is however bounded: on single Riemann problems it is partial, with causal dependence but contracted offset magnitude. On single Riemann problems we rule out a diagnostic artifact, but the residual contraction remains unattributed. On variable-coefficient advection it is strong at large gaps but reverses sign at short gaps; under the pre-registered criterion the overall verdict is negative. Moreover, attention does not reduce error relative to a parameter-matched convolution: the learned model nearly matches the convolution control in L_1 on Burgers. The contribution is given as a causal, scenario- and gap-bounded account of characteristic-line backtracking rather than an accuracy gain.",
-      "description_zh": "像物理信息令牌变压器（PITT）这样的变压器越来越多地应用于时间相关的偏微分方程，但它们的注意力实际上做了什么，或者是否被使用，却很少被测试。注意力图仅提供相关证据：模型可以在忽略注意力的情况下达到相当的准确性。因此，我们直接干预 PITT 的轻量级网格代币变体在无粘汉堡和变系数线性平流上的注意力机制，测试它是否执行特征回溯，即沿着特征线关注上游。在多跳汉堡上，阻止对特征键集的关注比阻止质量匹配控制提高了 L_1 误差 57--263 倍，并且关注的偏移量与回溯位移相关（对于三个种子，Spearman ρ=+0.608pm0.091）。然而，跟踪是有限的：在单个黎曼问题上，它是部分的，具有因果依赖性，但偏移幅度缩小。在单个黎曼问题上，我们排除了诊断伪影，但残余收缩仍然无法归因。在变系数平流中，它在大间隙处很强，但在短间隙处符号相反；根据预先登记的标准，总体判断是否定的。此外，注意力���会减少相对于参数匹配卷积的误差：学习模型几乎与 Burgers 上 L_1 中的卷积控制匹配。该贡献是作为特征线回溯的因果、场景和间隙限制的说明而不是精度增益给出的。",
-      "authors": "Shuyang Xiang",
-      "url": "https://huggingface.co/papers/2612.39322",
-      "score": 1,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "1",
-        "paperId": "2612.39322"
+        "upvotes": "7",
+        "paperId": "2612.37326"
       }
     }
   ]
