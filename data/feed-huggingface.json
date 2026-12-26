@@ -1,8 +1,23 @@
 {
   "source": "huggingface",
-  "updatedAt": "2026-12-25T23:32:23.934Z",
+  "updatedAt": "2026-12-26T22:59:28.400Z",
   "count": 15,
   "items": [
+    {
+      "id": "2612.41052",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "title_zh": "PhysBarrier-WM：无分裂多面体控制屏障、无状态对立抖动和结构保持在线世界模型",
+      "description": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift.\n  We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes. It runs 15.03x-15.19x faster than torch.compile PGD-64, 11.3x faster than GPU IPM QP, 47.7x-171.0x faster than 8-core C OSQP, and 835.4x-3,329.8x faster than 8-core HiGHS. Across ROCm and CUDA, 1 kHz graphs hold 0.075-0.115 ms p99 (B=1); R=1 FP32 controls confirm 0.0 MiB Layer 2+3 VRAM. A causal compliant world model adapts contact residuals while keeping the one-step object-control Jacobian identically zero (B_obj = 0).\n  On 3D ManiSkill3 holdouts, PhysBarrier-WM hits 82.3% OOD safe success (0.39% penetration). A 10-seed audit confirms 76.6% bore entry and 67.3% safe success on OOD peg insertion (10/10 wins vs. 10.3% without adaptation). Disturbance-consistent ISSf and 4-DoF SE(3) coupling resolve 3D epilogue lockup, cutting 6.5-12.0 N penetration up to 78.3% and rescuing 1.5 mm clearance 20.6x (0.94% to 19.27%). Across 150 GPUDrive_mini scenes, it cuts reactive failures 3.0x (32.00% to 10.67%, 0.4781 ms p99). It shields frozen Diffusion and Flow-Matching policies without retraining (matching 30.47%/30.63% nominal expert rates), winning 3/3 Diffusion OOD loads via geometric DCBF while exposing bilateral rigid-wall DOB chatter. 1 kHz MuJoCo and pydrake loops hold 0.000 mm overshoot (+1.952 mm margin) via velocity lookahead.",
+      "description_zh": "用于多接触操作的 GPU 并行控制器面临三种耦合故障模式。规划者利用确定性 4 位量化阶梯来产生奖励幻觉。 QP 滤波器在分裂和扭曲发散下失速。与此同时，当接触扳手移动时，固定型号的屏障护罩会锁定。\n  我们推出了 PhysBarrier-WM，一种三层控制和安全防护架构。无状态减法对偶抖动消除了 4 位偏差，无需可变 RNG 状态。一种无除法 Primal-KKT 多胞体离散控制屏障滤波器 (DCBF) 在一个 Triton 内核中运行，在 400,000 个 HiGHS 审核的多胞体中具有零除法和零 FP64 假阴性。它的运行速度比 torch.compile PGD-64 快 15.03x-15.19 倍，比 GPU IPM QP 快 11.3 倍，比 8 核 C OSQP 快 47.7x-171.0 倍，比 8 核 HiGHS 快 835.4x-3,329.8 倍。在 ROCm 和 CUDA 中，1 kHz 图表保持 0.075-0.115 ms p99 (B=1)； R=1 FP32 控制确认 0.0 MiB 第 2+3 层 VRAM。符合因果关系的世界模型适应接触残差，同时保持单步对象控制雅可比行列式为零（B_obj = 0）。\n  在 3D ManiSkill3 抵抗中，PhysBarrier-WM 达到 82.3% OOD 安全成功率（0.39% 渗透率）。 10 颗种子的审核确认了 76.6% 的钻孔进入率和 67.3% 的 OOD 钉插入安全成功率（10/10 获胜 vs. 没有适应的 10.3%）。干扰一致的 ISSf 和 4-DoF SE(3) 耦合解决了 3D 尾声锁定问题，将 6.5-12.0 N 穿透力削减至 78.3%，并挽救 1.5 mm 间隙 20.6x（0.94% 至 19.27%）。在 150 个 GPUDrive_mini 场景中，它将反应性故障减少了 3.0 倍（32.00% 到 10.67%，0.4781 ms p99）。它无需再训练即可保护冻结的扩散和流量匹配策��（匹配 30.47%/30.63% 名义专家率），通过几何 DCBF 赢得 3/3 扩散 OOD 负载，同时暴露双边刚性壁 DOB 喋喋不休。 1 kHz MuJoCo 和 pydrake 环路通过速度前瞻保持 0.000 毫米超调（+1.952 毫米余量）。",
+      "authors": "Lngel Kyo",
+      "url": "https://huggingface.co/papers/2612.41052",
+      "score": 0,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "0",
+        "paperId": "2612.41052"
+      }
+    },
     {
       "id": "2507.14503",
       "title": "Knowledge Distillation as Conditional Generation",
@@ -11,10 +26,10 @@
       "description_zh": "知识蒸馏（KD）通常通过匹配配对的教师和学生表示或预测来转移知识，忽略教师知识与学生表示的可预测性的潜在变化。在本文中，我们将 KD 重新表述为条件生成问题，并提出知识蒸馏的条件生成（CondKD），它对给定学生表示的教师表示的条件分布进行建模，为捕获知识转移中的条件不确定性提供了一个灵活的框架。然而，直接将条件生成应用于 KD 面临两个挑战：高维优化的诅咒和缺乏标签的语义监督。为了解决这些问题，我们引入了分割令牌化（SplitTok）策略，实现稳定有效的无监督 KD。此外，我们开发了分布收缩技术，将标签监督集成到条件重建过程中。我们的理论分析表明，分布收缩为多任务学习提供了稳定的梯度替代，从而能够实现高效的监督训练，而不会在多步采样图像表示上出现显式分类损失。有了这样一个简化和统一的目标，我们的训练消除了繁重的超参数调整，并有效地扩展到强大的训练计划。实验表明，在 CC3M 上的无监督 KD 下，CondKD 比 KL 基线提高了 16.29%。通过标签监督，我们的方法在 ImageNet 上的 ResNet-50 上在 600 个 epoch 内达到了 82.36% top-1 准确率，无需额外数据，建立了新的最先进水平。代码可在 https://github.com/jiequacui/Representation-Learning-As-Conditional-Generation 获取。",
       "authors": "Jiequan Cui, Beier Zhu, Qingshan Xu, Pengguang Chen, Bei Yu, Hanwang Zhang, Richang Hong",
       "url": "https://huggingface.co/papers/2507.14503",
-      "score": 1,
+      "score": 2,
       "meta": {
         "source": "huggingface",
-        "upvotes": "1",
+        "upvotes": "2",
         "paperId": "2507.14503"
       }
     },
@@ -26,10 +41,10 @@
       "description_zh": "确定自适应梯度下降的最优收敛速度是一阶优化中的一个基本问题。对于平滑凸最小化，Silver Stepsize Schedule 在预先固定的确定性计划中获得最佳最坏情况率 θ(T^{-s})，其中 s=log_2(1+2) 约 1.2716。我们构建了一个确定性自适应步长策略，在每次迭代中使用一个一阶预言评估，在所有维度和范围内统一实现 O(T^{-51/40}) 的最后迭代目标误差。由于 51/40=1.275>s，这在自适应梯度下降和预定确定性梯度下降之间建立了最坏情况预言复杂性的多项式分离。我们的递归组合框架还产生一个随机时间表，该时间表在优化开始之前进行采样，并为每个固定目标获得相同的期望指数。我们进一步改善了强凸最小化对条件数的依赖性，并量化了通过有限数量的函数值评估可实现的加速度。",
       "authors": "Maxim Divilkovskiy",
       "url": "https://huggingface.co/papers/2612.38130",
-      "score": 9,
+      "score": 10,
       "meta": {
         "source": "huggingface",
-        "upvotes": "9",
+        "upvotes": "10",
         "paperId": "2612.38130"
       }
     },
@@ -41,10 +56,10 @@
       "description_zh": "递归自我改进（RSI）依赖于一个简单的循环：人工智能系统自我改进，每个更新的版本都会重复这个过程。随着代理工具越来越多地影响语言模型如何使用上下文、工具和反馈，不断发展这些工具为实现这一循环提供了一种可行的近期方法。但今天的特工能改进他们自己的安全带吗？这些收益是否可以推广到看不见的任务？哪些线束改变有帮助？为了回答这些问题，我们引入了 RSIBench，这是一个测试代理是否可以改进自己的工具的基准。在每一轮中，代理都会使用任务轨迹来修改其开源 Pi 工具，同时模型权重保持固定。如果安全带修订版提高了训练任务的性能，它将取代当前的安全带。然后，代理使用修改后的工具来解决任务并提出下一个修订。与大多数先前的工作不同，我们评估了保留任务的最终利用。我们针对终端、环境学习、软件工程和科学领域的 100 项任务评估了 7 个模型。我们将 RSI 提升定义为最终线束的保留分数减去初始线束的保留分数。 Claude Opus 5 在所有保留任务中的 RSI 提升了 +8.33 个百分点 (pp)。然而，对于 GPT-5.5，总体增益很小（+0.55 pp）并且不均匀：它在科学训练任务上有所改进，但在保留任务上损失了 8.33 pp，并且跨域传输在源-目标对之间有所不同，强调了评估保留任务上的 RSI 的重要性。总体而言，RSIBench 为迈向 RSI 的具体步骤提供了一个实证测试平台：模型是否可以在继承循环下修改自己的工具，并将这些收益推广到未见过的任务。代码和数据可在项目页面上找到：https://rsigym.org/",
       "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, Hao Zhang, Yiwen Xie, Zhishang Xiang, Junwen Miao, Dingjie Song, Zining Huang, Liya Zhu, Jiarong Liang, Cong Wei, Rui-Jie Zhu, Ruoxi Ning, Haohang Huang, Xuan Lu, Wenlong Deng, Jingzhe Ding, Yifu Luo, Zehao Jin, Zelin Zhao, Hao Yu, Shukai Liu, Siwei Wu, Zhiheng Lyu, Jiajun Shi, Yu Wang, Yueyang Wang, Yuxuan Wu, Jingyuan Zhang, Han Zhou, Penghui Du, Xingwei Qu, Haodong Duan, Ziyang Wu, Cheng Luo, Jun Feng, Yuyu Zhang, Mohan Zhang, Xiaoyu Shen, Yaxin Du, Chengyi Yang, Zhiling Yan, Yuwen Li, Haotian Luo, Xian Wu, Jiajun Wu, Shaoyong Li, Yipeng Zhu, Zhengkang Guo, Tuney Zheng, Jian Yang, Yuhao Wu, Chenghua Lin, Ge Zhang, Dongfu Jiang, Ping Nie, Rui Meng, Wenhu Chen, Shen Yan, Kelsey R. Allen",
       "url": "https://huggingface.co/papers/2612.41450",
-      "score": 100,
+      "score": 180,
       "meta": {
         "source": "huggingface",
-        "upvotes": "100",
+        "upvotes": "180",
         "paperId": "2612.41450"
       }
     },
@@ -56,10 +71,10 @@
       "description_zh": "语言模型能否识别上下文提示何时改变其自身行为，并且显式推理是否有助于它看到这种转变？新兴的人工智能监督提案依靠自我报告、事后审讯和思维链监控来捕捉隐蔽的评估条件行为或紧急失败装置。通过直接模式和思维链模式测试来自 2 个家庭的 3 个开放权重模型（11,520 次试验），我们发现了相反的情况：模型在上下文线索下可靠地转变，但缺乏特权的自我访问，否认线索影响，并在小样本监督自我报告下保持偶然性。在 128 项配对任务中，涵盖监督、立场、评分机键和针对匹配假动作的寄存器触发器，模型预测自己的变化并不比盲目的外部观察者更好（仅在 28 个直接单元中的 2 个中击败了他们）。令人惊讶的是，思想链充当了不在场证据：它限制了可验证的错误键游戏，但保留了社会和登记偏见，同时瓦解了匹配观察者归因（例如，登记上的 0.89 到 0.02）。线性探针表明，模型特定的交换前体可以以隐藏状态存在，但通过口头报告、单层消融或直接读出 LoRA 报告器无法到达（0.458--0.526 宏 AUROC 与提示检测时的 1.000）。因此，可靠的审计需要受控的���为反事实和机械检查。",
       "authors": "Emilio Ferrara",
       "url": "https://huggingface.co/papers/2612.34295",
-      "score": 1,
+      "score": 2,
       "meta": {
         "source": "huggingface",
-        "upvotes": "1",
+        "upvotes": "2",
         "paperId": "2612.34295"
       }
     },
@@ -68,13 +83,13 @@
       "title": "Language Models as Observers of Their Own Bias",
       "title_zh": "语言模型作为自身偏见的观察者",
       "description": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt risk like an outside observer. Across Qwen3.6-27B, Gemma-4-31B, and Mistral Small 3.2 (ten builds, seven quantized), 160 CEB stereotype-continuation prompts, and 400 judge-free BBQ items, we find no detectable first-person advantage. First, adding self-reports to label-free cross-family observers yields near-zero held-out gains on endorsement (upper bounds at or below +0.08 in eight of nine cells, versus +0.15 to +0.45 for an oracle) and at most +0.03 on refusal. Second, causal activation steering (+42.3 percentage points on Qwen) and 54-adapter LoRA planting across all three families shift behavior and linearly encode the planted axis in hidden states (83-85% accuracy), yet move SELF, OTHER, and Llama 3 together, whereas the same rule in context separates them sharply. Third, on BBQ, Qwen's SELF lead (+0.064) transfers equally to Mistral (+0.057) and more strongly to Gemma (+0.107). Bias self-reports thus reflect self-simulation and egocentric projection of a shared assistant persona rather than introspection, meaning safety audits must benchmark self-reports against outside observers and keep behavioral testing as the reference.",
-      "description_zh": "自我诊断、自我批评和廉价偏见审计假设语言模型可以报告自己的行为倾向。我们测试模型在回答之前是否有权了解他们的刻板印象偏见，或者只是像外部观察者一样推断即时风险。在 Qwen3.6-27B、Gemma-4-31B 和 Mistral Small 3.2（十个构建，七个量化）、160 个 CEB 刻板印象延续提示和 400 个无判断的烧烤项目中，我们没有发现可察觉的第一人称优势。首先，将自我报告添加到无标签的跨家庭观察者中，在认可方面产生接近于零的保留收益（九个单元格中有八个的上限等于或低于+0.08，而预言机的上限为+0.15至+0.45），拒绝时最多为+0.03。其次，因果激活转向（Qwen 上增加了 42.3 个百分点）和 54 个适配器 LoRA 种植在所有三个家族中改变了行为，并对隐藏状态下的种植轴进行了线性编码（准确度为 83-85%），但将 SELF、OTHER 和 Llama 3 移动到一起，而上下文中的相同规则将它们明显分开。第三，在烧烤方面，Qwen 的 SELF 领先优势 (+0.064) 同等地转移到 Mistral (+0.057)，并且更强烈地转移到 Gemma (+0.107)。因此，偏见自我报告反映了共享助理角色的自我模拟和以自我为中心的投射，而不是内省，这意味着安全审计必须将自我报告与外部观察者进行比较，并以行为测试作为参考。",
+      "description_zh": "自我诊断、自我批评和廉价偏见审计假设语言模型可以报告自己的行为倾向。我们测试模型在回答之前是否有权了解其刻板印象偏见，或者只是像外部观察者一样推断即时风险。在 Qwen3.6-27B、Gemma-4-31B 和 Mistral Small 3.2（十个构建，七个量化）、160 个 CEB 刻板印象延续提示和 400 个无判断的烧烤项目中，我们没有发现可察觉的第一人称优势。首先，将自我报告添加到无标签的跨家庭观察者中，在认可方面产生接近于零的保留收益（九个单元格中有八个的上限等于或低于+0.08，而预言机的上限为+0.15至+0.45），拒绝时最多为+0.03。其次，因果激活转向（Qwen 上增加了 42.3 个百分点）和 54 个适配器 LoRA 种植在所有三个家族中改变了行为，并对隐藏状态下的种植轴进行了线性编码（准确度为 83-85%），但将 SELF、OTHER 和 Llama 3 移动到一起，而上下文中的相同规则将它们明显分开。第三，在烧烤方面，Qwen 的 SELF 领先优势 (+0.064) 同等地转移到 Mistral (+0.057)，并且更强烈地转移到 Gemma (+0.107)。因此，偏见自我报告反映了共享助理角色的自我模拟和以自我为中心的投射，而不是内省，这意味着安全审计必须将自我报告与外部观察者进行比较，并以行为测试作为参考。",
       "authors": "Emilio Ferrara",
       "url": "https://huggingface.co/papers/2612.34280",
-      "score": 2,
+      "score": 3,
       "meta": {
         "source": "huggingface",
-        "upvotes": "2",
+        "upvotes": "3",
         "paperId": "2612.34280"
       }
     },
@@ -83,13 +98,13 @@
       "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
       "title_zh": "LLM 审稿人是否青睐 LLM 重写的论文？来自中立和接受最大化重写的证据",
       "description": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. We introduce AIRBench, a matched benchmark built from 117 accepted papers whose arXiv sources predate ChatGPT and serve as human-written proxies. From each source manuscript (H), we independently generate two rewrites. The neutral rewrite (A) aims to improve clarity while preserving scientific content, as assessed by multiple LLMs without access to reviews or scores. The acceptance-maximizing rewrite (C) may alter results, invent experiments, or exaggerate claims. Five LLMs review each body-TeX version in a separate session, producing 1,755 reviews. Most Ratings tie. Relative to H, A and C attain tie-adjusted win rates of 53.4% and 55.9%; both directions persist when evaluation is restricted to reviewer models that did not participate in semantic auditing. Compared with A, C receives higher Contribution, lower Presentation, little pooled Soundness change, and a small but uncertain Rating increase. These patterns reveal reviewer-dependent sensitivity to neutral AI rewriting and a distinct scoring shift under acceptance maximization: higher Contribution without clearer Soundness separation. AI review should reward clearer writing while keeping scientific judgments tied to evidence.",
-      "description_zh": "LLM越来越多地帮助撰写和审阅科学论文。这种重叠引发了一个公平性问题：LLM审稿人是否更喜欢LLM重写的手稿，而不是同一作品的人工编写版本？即使科学没有改变，这种偏好可能会对不使用LLM的作者不利。更深层的担忧是，当重写超出源证据时，响应是否仍然存在。我们介绍 AIRBench，这是一个由 117 篇已接受论文构建的匹配基准，这些论文的 arXiv 来源早于 ChatGPT，并充当人工编写的代理。从每个源手稿（H）中，我们独立地生成两次重写。中性重写 (A) 旨在提高清晰度，同时保留科学内容，由多个LLM进行评估，无需获得评论或分数。接受最大化重写（C）可能会改变结果、发明实验或夸大主张。五名LLM在单独的会议中审查每个 body-TeX 版本，产生 1,755 条评论。大多数收视率平局。相对于H，A和C的平局调整胜率分别为53.4%和55.9%；当评估仅限���未参与语义审核的审阅者模型时，这两个方向仍然存在。与 A 相比，C 的贡献度较高，展示度较低，汇总稳健性变化较小，评级增加较小但不确定。这些模式揭示了审稿人对中性人工智能重写的敏感性以及接受最大化下明显的评分变化：更高的贡献，但没有更清晰的健全性分离。人工智能审查应该奖励更清晰的写作，同时将科学判断与证据联系起来。",
+      "description_zh": "LLM越来越多地帮助撰写和审阅科学论文。这种重叠引发了一个公平性问题：LLM审稿人是否更喜欢LLM重写的手稿，而不是同一作品的人工编写版本？即使科学没有改变，这种偏好可能会对不使用LLM的作者不利。更深层的担忧是，当重写超出源证据时，响应是否仍然存在。我们介绍 AIRBench，这是一个由 117 篇已接受论文构建的匹配基准，这些论文的 arXiv 来源早于 ChatGPT，并充当人工编写的代理。从每个源手稿（H）中，我们独立地生成两次重写。中性重写 (A) 旨在提高清晰度，同时保留科学内容，由多个LLM进行评估，无需获得评论或分数。接受最大化重写（C）可能会改变结果、发明实验或夸大主张。五名LLM在单独的会议中审查每个 body-TeX 版本，产生 1,755 条评论。大多数收视率平局。相对于H，A和C的平局调整胜率分别为53.4%和55.9%；当评估仅��于未参与语义审核的审阅者模型时，这两个方向仍然存在。与 A 相比，C 的贡献较高，表现较低，汇总稳健性变化较小，评级增加较小但不确定。这些模式揭示了审稿人对中性人工智能重写的敏感性以及接受最大化下明显的评分变化：更高的贡献，但没有更清晰的健全性分离。人工智能审查应该奖励更清晰的写作，同时将科学判断与证据联系起来。",
       "authors": "Jie Ying",
       "url": "https://huggingface.co/papers/2612.41229",
-      "score": 3,
+      "score": 4,
       "meta": {
         "source": "huggingface",
-        "upvotes": "3",
+        "upvotes": "4",
         "paperId": "2612.41229"
       }
     },
@@ -98,7 +113,7 @@
       "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
       "title_zh": "World2Code：重新思考视频传播在代码世界模型中的作用",
       "description": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. Our key idea is to leverage video models for world creation and dynamic event generation, while using executable code to maintain persistent states and govern causal interactions. Starting from a real-world, coarse-conditioned, or freely generated video, World2Code recovers an executable world with editable physical properties, interaction rules, and autonomous agent policies through geometric reconstruction, semantic reasoning, and physics-based verification. During world evolution, we introduce coarse-grained event proxies that allow video models to synthesize complex motions, interactions, and secondary effects without explicitly modeling every detail. Inspired by recursive self-improvement (RSI), we establish a feedback loop between video generation and inverse world modeling, progressively converting generated content into explicitly controllable world states. Qualitative results across diverse scenes demonstrate that World2Code transforms monocular videos into interactive 3D worlds supporting free exploration, causal interventions, and rich dynamic generation.",
-      "description_zh": "视频世界模型利用视频扩散模型来生成动态和交互式虚拟世界，但难以维持持久的世界状态和因果一致性。代码世界模型 (CWM) 通过可执行代码和显式 3D 代理解决这些挑战。然而，它们对详细几何代理的依赖使得复杂的动态建模成本高昂，并且通常将视频模型简化为被动渲染器。我们引入了 World2Code，这是一个将粗条件或自由生成的视频与反码世界建模集成在一起的框架，以实现世界可控性和生成灵活性。我们的关键想法是利用视频模型进行世界创建和动态事件生成，同时使用可执行代码来维护持久状态并管理因果交互。从真实世界、粗条件或自由生成的视频开始，World2Code 通过几何重建、语义推理和基于物理的验证，恢复具有可编辑物理属性、交互规则和自主代理策略的可执行世界。在世界演化过程中，我们引入了粗粒度事件代理，允许视频模型合成复杂的运动、交互和次级效果，而无需显式地建模每个细节。受递归自我改进（RSI）的启发，我们在视频生成和逆向世界建模之间建��了反馈循环，逐步将生成的内容转换为明确可控的世界状态。不同场景的定性结果表明，World2Code 将单眼视频转换为交互式 3D 世界，支持自由探索、因果干预和丰富的动态生成。",
+      "description_zh": "视频世界模型利用视频扩散模型来生成动态和交互式虚拟世界，但难以维持持久的世界状态和因果一致性。代码世界模型 (CWM) 通过可执行代码和显式 3D 代理解决这些挑战。然而，它们对详细几何代理的依赖使得复杂的动态建模成本高昂，并且通常将视频模型简化为被动渲染器。我们引入了 World2Code，这是一个将粗条件或自由生成的视频与反码世界建模集成在一起的框架，以实现世界可控性和生成灵活性。我们的关键想法��利用视频模型进行世界创建和动态事件生成，同时使用可执行代码来维护持久状态并管理因果交互。从真实世界、粗条件或自由生成的视频开始，World2Code 通过几何重建、语义推理和基于物理的验证，恢复具有可编辑物理属性、交互规则和自主代理策略的可执行世界。在世界演化过程中，我们引入了粗粒度事件代理，允许视频模型合成复杂的运动、交互和次级效果，而无需显式地建模每个细节。受递归自我改进（RSI）的启发，我们在视频生成和逆向世界建模之间建立了反馈循环，逐步将生成的内容转换为明确可控的世界状态。不同场景的定性结果表明，World2Code 将单眼视频转换为交互式 3D 世界，支持自由探索、因果干预和丰富的动态生成。",
       "authors": "Xuechen Wang, Yangguang Zhang, Yanming Yang, Bingshan Hu, Wenguan Wang, Weiwei Xu, Chi Zhang",
       "url": "https://huggingface.co/papers/2612.41084",
       "score": 2,
@@ -146,10 +161,10 @@
       "description_zh": "暗物质直接探测实验从微弱的光信号中重建稀有粒子的相互作用。在 PandaX-4T 探测器中，相互作用的横向位置被编码在二次闪烁 (S2) 光图案中，该光图案由 169 个顶部阵列光电倍增管稀疏且不规则地采样，不活动的通道和不完整的覆盖进一步降低了探测器壁附近的重建性能。我们引入了 BambooSR，它将这种读数表述为连续场超分辨率问题。 BambooSR 不是将传感器计数直接映射到某个位置，而是在直接传播和边界反射的物理先验的指导下，在读出平面上重建事件条件光场，并将其集成到有限的传感器足迹上，以在更密集的虚拟布局上生成读数，包括非操作传感器的响应。为了实现监督训练和评估，我们为大型液氙时间投影室构建了第一个信号超分辨率基准，其中包括来自光子级模拟的 112,890 个成对的低分辨率和高分辨率读数，以及用于下游评估的 5,583 个真实的 PandaX-4T Run 2 墙事件。 BambooSR 的性能优于隐式神经表示和几何基线，在探测器壁附近和不活动传感器周围的增益最大。在真实的 PandaX-4T 墙事件中，BambooSR 将校准位置重建分辨率提高了 39.6%。我们计划发布代码和数据集。",
       "authors": "Xiaoyan Fan, Lin Gu, Youhui Yun, Chencheng Han, Xun Chen, Jiamin Wang, Xu Wang, Shibo Zhang, Yuhan Xie, Shuhong Liu, Ning Zhou, Ziteng Cui",
       "url": "https://huggingface.co/papers/2612.31909",
-      "score": 8,
+      "score": 9,
       "meta": {
         "source": "huggingface",
-        "upvotes": "8",
+        "upvotes": "9",
         "paperId": "2612.31909"
       }
     },
@@ -158,13 +173,13 @@
       "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
       "title_zh": "是什么推动了政策上的自我蒸馏？从特权信息到认知对比",
       "description": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance. To understand the underlying mechanism of OPSD, we systematically examine how different forms of privileged context affect training performance. Intriguingly, we uncover the Epistemic Contrast Law: the difference in the level of reflection between teacher and student, measured before training, strongly predicts the student's performance after training. This shows that reflection contrast, rather than solution content, governs the effectiveness of OPSD, while single-context distillation remains capped by the teacher. Building on this, we propose Epistemic Contrastive Self-Distillation (EpiC), which contrasts a frozen model under deliberative and direct contexts to form a static target without reference solutions or verifiers. Within a unified optimization framework, we theoretically show that EpiC preserves strict convexity with a unique optimum beyond a single teacher, and that its closed-form target avoids iterative repulsive drift. Across 14 configurations spanning six models, three families, and four regimes, EpiC consistently improves over base models and outperforms standard OPSD, surpassing native thinking baselines on competition math in cross-mode distillation while generalizing across reasoning domains.",
-      "description_zh": "按策略自蒸馏 (OPSD) 提供了一种有吸引力的方法，通过利用特权上下文（例如参考解决方案或环境反馈）来提高大型语言模型的推理能力。然而，最近的研究表明，这种背景并不能可靠地改善推理，甚至会降低性能。为了理解 OPSD 的根本机制，我们系统地研究了不同形式的特权环境如何影响训练绩效。有趣的是，我们发现了认知对比定律：训练前测量的教师和学生之间反思水平的差异，可以强烈预测训练后学生的表现。这表明，反思对比，而不是解决方案内容，决定了 OPSD 的有效性，而单上下文蒸馏仍然受到教师的限制。在此基础上，我们提出了认知对比自蒸馏（EpiC），它将在深思熟虑和直接的背景下对比冻结模型，以形成没有参考解决方案或验证者的静态目标。在统一的优化框架内，我们从理论上证明，EpiC 保留了严格的凸性，具有超越单个教师的独特最优值，并且其封闭形式目标避免了迭代排斥漂移。在跨越 6 个模型、3 个系列和 4 个体系的 14 种配置中，EpiC 持续改进基础模型并超越标准 OPSD，在跨模式蒸馏中超越竞争数学的本机思维基线，同时在推理领域进行泛化。",
+      "description_zh": "按策略自蒸馏 (OPSD) 提供了一种有吸引力的方法，通过利用特权上下文（例如参考解决方案或环境反馈）来提高大型语言模型的推理能力。然而，最近的研究表明，这种背景并不能可靠地改善推理，甚至会降低性能。为了理解 OPSD 的根本机制，我们系统地研究了不同形式的特权环境如何影响训练绩效。有趣的是，我们发现了认知对比定律：训练前测量的教师和学生之间反思水平的差异，可以强烈预测训练后学生的表现。这表明，反思对比，而不是解决方案内容，决定了 OPSD 的有效性，而单上下文蒸馏仍然受到教师的限制。在此基础上，我们提出了认知对比自蒸馏（EpiC），它将在深思熟虑和直接的背景下对比冻结模型，以形成没有参考解决方案或验证者的静态目标。在统一的优化框架内，我们从理论上证明，EpiC 保留了严格的凸性，具有超越单个教师的独特最优值，并且其封闭形式目标避免了迭代排斥漂移。在跨越 6 个模型、3 个系列和 4 个体系的 14 种配置中，EpiC 持续改进基础模型��超越标准 OPSD，在跨模式蒸馏中超越竞争数学的本机思维基线，同时在推理领域进行泛化。",
       "authors": "Yongkang Yang, Zhezheng Hao, Jiarui Yu, Hong Wang, Lixin Liu, Qiang Lin, Xiaoyun Liang, Hande Dong",
       "url": "https://huggingface.co/papers/2612.40749",
-      "score": 7,
+      "score": 8,
       "meta": {
         "source": "huggingface",
-        "upvotes": "7",
+        "upvotes": "8",
         "paperId": "2612.40749"
       }
     },
@@ -173,13 +188,13 @@
       "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
       "title_zh": "超越单一代理：多代理 LLM 系统中针对即时感染的信息流控制",
       "description": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses, such as FIDES and CaMeL, are limited to enforcing information-flow control (IFC) within one agent. We show that such single-agent IFC breaks down in multi-agent systems. FIDES blocks an attack within a single agent, but the same attack succeeds across two agents because the data loses its untrusted label as it passes between them. Treating all inter-agent messages as untrusted, in contrast, blocks the attack at the expense of severely limiting legitimate agent collaboration. We resolve this dilemma with MASIF, which extends IFC from single-agent to multi-agent settings through (i) a global variable store that lets agents exchange untrusted content as opaque references, (ii) global taint tracking with attribute-based access control, and (iii) trust-differentiated communication, where trusted agents forward references and untrusted agents interact only through a schema-enforcing boundary. Together, these mechanisms prevent free-form attacker-controlled text from reaching the privileged context of any trusted agent, independent of the model. To evaluate defenses against prompt infection, we introduce Massette. This new benchmark transforms AgentDojo to support multi-agent settings with three suites, including a clinical decision-support suite and injection tasks that propagate across up to four agent boundaries. Across three open-weight models, MASIF reduces the attack-success rate to at most 0.6%, and to zero with an additional per-tool argument rule.",
-      "description_zh": "在基于 LLM 的多代理系统中，经过充分研究的提示注入问题会升级，因为单个注入的有效负载可以通过常规代理间消息进行传播。这种现象称为即时感染。通过利用代理间的信任，即时感染可能导致数据泄露和未经授权的操作。到目前为止，FIDES 和 CaMeL 等架构级防御仅限于在一个代理内实施信息流控制 (IFC)。我们证明这种单智能体 IFC 在多智能体系统中会崩溃。 FIDES 会阻止单个代理内的攻击，但同一攻击会在两个代理之间成功，因为数据在它们之间传递时会丢失其不可信标签。相反，将所有代理间消息视为不可信消息可以阻止攻击，但代价是严重限制合法代理协作。我们通过 MASIF 解决了这一困境，它通过以下方式将 IFC 从单代理设置扩展到多代理设置：(i) 全局变量存储，让代理将不可信内容交换为不透明引用；(ii) 通过基于属性的访问控制进行全局污点跟踪；以及 (iii) 信任差异化通信，其中可信代理转发引用和不可信代理仅通过模式执行边界进行交互。这些机制共同防止攻击者控制的自由格式文本到达任何可信代理的特权上下文，而与模型无关。为了评估对即时感染的防御能力，我们引入了 Massette。这个新的基准将 AgentDojo 转变为通过三个套件支持多代理设置，包括临床决策支持套件和跨最多四个代理边界传播的注射任务。在三个开放权重模型中，MASIF 将攻击成功率降低至最多 0.6%，并通过附加的每个工具参数规则将攻击成功率降低至零。",
+      "description_zh": "在基于 LLM 的多代理系统中，经过充分研究的提示注入问题会升级，因为单个注入的有效负载可以通过常规代理间消息进行传播。这种现象称为即时感染。通过利用代理间的信任，即时感染可能导致数据泄露和未经授权的操作。到目前为止，FIDES 和 CaMeL 等架构级防御仅限于在一个代理内强制执行信息流控制 (IFC)。我们证明这种单智能体 IFC 在多智能体系统中会崩溃。 FIDES 会阻止单个代理内的攻击，但同一攻击会在两个代理之间成功，因为数据在它们之间传递时会丢失其不可信标签。相反，将所有代理间消息视为不可信消息可以阻止攻击，但代价是严重限制合法代理协作。我们通过 MASIF 解决了这一困境，它通过以下方式将 IFC 从单代理设置扩展到多代理设置：(i) 全局变量存储，让代理将不可信内容交换为不透明引用；(ii) 通过基于属性的访问控制进行全局污点跟踪；以及 (iii) 信任差异化通信，其中可信代理转发引用和不可信代理仅通过模式执行边界进行交互。这些机制共同防止攻击者控制的自由格式文本到达任何可信代理的特权上下文，而与模型无关。为了评估对即时感染的防御能力，我们引入了 Massette。这个新的基准将 AgentDojo 转变为通过三个套件支持多代理设置，包括临床决策支持套件和跨最多四个代理边界传播的注射任务。在三个开放权重模型中，MASIF 将攻击成功率降低至最多 0.6%，并通过附加的每个工具参数规则将攻击成功率降低至零。",
       "authors": "Marlena Flüh, Tolga Erdönmez, Johannes Lohmöller, Soo-Yon Kim, Sandra Geisler, Daniel Truhn, Klaus Wehrle, Jan Pennekamp",
       "url": "https://huggingface.co/papers/2612.37946",
-      "score": 5,
+      "score": 6,
       "meta": {
         "source": "huggingface",
-        "upvotes": "5",
+        "upvotes": "6",
         "paperId": "2612.37946"
       }
     },
@@ -188,13 +203,13 @@
       "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
       "title_zh": "大特工正在注视着你：对可能不起作用的事情的实证研究",
       "description": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and implement a method to recover hidden information. Among 15 agent configurations, GPT-6.3 Astra achieves a 77.2 percent average pass rate and solves 51 of 60 tasks at least once in three attempts. Even rejected answers can reveal substantial information. On a household occupancy task, all seven audited submissions correctly identified at least 46 of 48 hours despite receiving zero credit. The data has not changed. The observer has.",
-      "description_zh": "您的电表可能会知道您何时离开家。您的零食袋可能会记住附近播放的音乐。甚至人工智能回复的节奏也可能揭示它来自哪个部署。传统上，从此类辅助通道中提取信息需要专门的专业知识，而知道如何读表的人可能不知道如何听零食袋的声音。一个通用编码代理可以完成这一切吗？我们推出了 BenchImpossible，这是跨 5 个现实世界设置的 60 个推理任务的基准。给定���录的观察结果和单个用户提示，代理必须独立设计和实施一种方法来恢复隐藏信息。在 15 种代理配置中，GPT-6.3 Astra 的平均通过率达到 77.2%，并且每 3 次尝试至少解决一次 60 项任务中的 51 项。即使被拒绝的答案也可以揭示大量信息。在一项家庭居住任务中，尽管得分为零，但所有七份经过审核的提交材料都正确识别了 48 小时中的至少 46 小时。数据没有改变。观察者有。",
+      "description_zh": "您的电表可能会知道您何时离开家。您的零食袋可能会记住附近播放的音乐。甚至人工智能回复的节奏也可能揭示它来自哪个部署。传统上，从此类辅助通道中提取信息需要专门的专业知识，而知道如何读表的人可能不知道如何听零食袋的声音。一个通用编码代理可以完成这一切吗？我们推出了 BenchImpossible，这是跨 5 个现实世界设置的 60 个推理任务的基准。给定��录的观察结果和单个用户提示，代理必须独立设计和实施一种方法来恢复隐藏信息。在 15 种代理配置中，GPT-6.3 Astra 的平均通过率达到 77.2%，并且每 3 次尝试至少解决一次 60 项任务中的 51 项。即使被拒绝的答案也可以揭示大量信息。在一项家庭居住任务中，所有七份经过审核的提交材料都正确识别了 48 小时中的至少 46 个小时，尽管得分为零。数据没有改变。观察者有。",
       "authors": "Xilin Xia, Qianzhen Chen, Tianfu Wang, Zhezheng Hao, Ziyan Liu, Lixin Liu, Heying Chen, Yiyang Lu, Haochen Luo, Zishen Meng, Hongyuan Zhu, Liyi Chen",
       "url": "https://huggingface.co/papers/2612.39025",
-      "score": 11,
+      "score": 12,
       "meta": {
         "source": "huggingface",
-        "upvotes": "11",
+        "upvotes": "12",
         "paperId": "2612.39025"
       }
     },
@@ -211,21 +226,6 @@
         "source": "huggingface",
         "upvotes": "3",
         "paperId": "2612.40954"
-      }
-    },
-    {
-      "id": "2612.37326",
-      "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
-      "title_zh": "SafeJev：通过问题条件激活监控实现可扩展监控",
-      "description": "A safety monitor may need to check the same conversation for several behaviours, including some that are hard to infer from the reply alone. SafeJev-9B compresses a frozen language model's activations once and scores a batch of trained yes/no questions over the resulting vectors. Across six detection tasks on Llama-3.3-70B, it achieves a mean AUROC of 0.768 versus 0.692 for a prompted probe. The gain comes from detecting knowledge denial (0.873 versus 0.378). Without that task the means are 0.748 and 0.755, and SafeJev-9B performs near chance on the related forced-choice task (0.541). Multilayer perceptron heads nearly match the reader's mean (0.764), but none of twelve linear or neural classifier checkpoints exceeds 0.75 on knowledge denial. At 90% test recall on three smaller targets, the reader raises fewer off-target alarms than a linear probe trained with the same labels. Scoring five questions together takes 69.7 ms versus 320.9 ms in separate passes. Capture and transfer add 1.2 ms to the 70B target's 59.5 ms forward pass. These results identify when a shared reader helps and what it costs to run several trained checks.",
-      "description_zh": "安全监控员可能需要检查同一对话中的多种行为，包括一些仅从回复中很难推断出的行为。 SafeJev-9B 对冻结语言模型的激活进行一次压缩，并对生成的向量对一批经过训练的是/否问题进行评分。在 Llama-3.3-70B 上的六项检测任务中，它的平均 AUROC 为 0.768，而提示探针的平均 AUROC 为 0.692。收益来自检测知识否认（0.873 与 0.378）。如果没有该任务，平均值为 0.748 和 0.755，并且 SafeJev-9B 在相关强制选择任务上的表现几乎是偶然的 (0.541)。多层感知器头几乎匹配读者的平均值 (0.764)，但 12 个线性或神经分类器检查点中没有一个在知识否认方面超过 0.75。在三个较小目标上的测试召回率为 90% 时，阅读器发出的脱靶警报比使用相同标签训练的线性探针要少。对五个问题进行评分总共需要 69.7 毫秒，而单独评分则需要 320.9 毫秒。捕获和传输使 70B 目标的 59.5 ms 前向传递时间增加了 1.2 ms。这些结果可以确定共享读取器何时提供帮助以及运行多次训练有素的检查的成本。",
-      "authors": "Hongjian Zhou, Sean Wu, Jinge Wu, Jaewon Lee, Junchi Yu, Fenglin Liu, Lei Clifton, David A. Clifton",
-      "url": "https://huggingface.co/papers/2612.37326",
-      "score": 7,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "7",
-        "paperId": "2612.37326"
       }
     }
   ]
