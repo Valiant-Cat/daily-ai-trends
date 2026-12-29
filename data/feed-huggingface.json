@@ -1,231 +1,231 @@
 {
   "source": "huggingface",
-  "updatedAt": "2026-12-27T23:14:09.328Z",
+  "updatedAt": "2026-12-29T02:35:48.776Z",
   "count": 15,
   "items": [
     {
-      "id": "2612.41052",
-      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
-      "title_zh": "PhysBarrier-WM：无分裂多面体控制屏障、无状态对立抖动和结构保持在线世界模型",
-      "description": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift.\n  We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes. It runs 15.03x-15.19x faster than torch.compile PGD-64, 11.3x faster than GPU IPM QP, 47.7x-171.0x faster than 8-core C OSQP, and 835.4x-3,329.8x faster than 8-core HiGHS. Across ROCm and CUDA, 1 kHz graphs hold 0.075-0.115 ms p99 (B=1); R=1 FP32 controls confirm 0.0 MiB Layer 2+3 VRAM. A causal compliant world model adapts contact residuals while keeping the one-step object-control Jacobian identically zero (B_obj = 0).\n  On 3D ManiSkill3 holdouts, PhysBarrier-WM hits 82.3% OOD safe success (0.39% penetration). A 10-seed audit confirms 76.6% bore entry and 67.3% safe success on OOD peg insertion (10/10 wins vs. 10.3% without adaptation). Disturbance-consistent ISSf and 4-DoF SE(3) coupling resolve 3D epilogue lockup, cutting 6.5-12.0 N penetration up to 78.3% and rescuing 1.5 mm clearance 20.6x (0.94% to 19.27%). Across 150 GPUDrive_mini scenes, it cuts reactive failures 3.0x (32.00% to 10.67%, 0.4781 ms p99). It shields frozen Diffusion and Flow-Matching policies without retraining (matching 30.47%/30.63% nominal expert rates), winning 3/3 Diffusion OOD loads via geometric DCBF while exposing bilateral rigid-wall DOB chatter. 1 kHz MuJoCo and pydrake loops hold 0.000 mm overshoot (+1.952 mm margin) via velocity lookahead.",
-      "description_zh": "用于多接触操作的 GPU 并行控制器面临三种耦合故障模式。规划者利用确定性 4 位量化阶梯来产生奖励幻觉。 QP 滤波器在分裂和扭曲发散下失速。与此同时，当接触扳手移动时，固定型号的屏障护罩会锁定。\n  我们推出了 PhysBarrier-WM，一种三层控制和安全防护架构。无状态减法对偶抖动消除了 4 位偏差，无需可变 RNG 状态。一种无除法 Primal-KKT 多胞体离散控制屏障滤波器 (DCBF) 在一个 Triton 内核中运行，在 400,000 个 HiGHS 审核的多胞体中具有零除法和零 FP64 假阴性。它的运行速度比 torch.compile PGD-64 快 15.03x-15.19 倍，比 GPU IPM QP 快 11.3 倍，比 8 核 C OSQP 快 47.7x-171.0 倍，比 8 核 HiGHS 快 835.4x-3,329.8 倍。在 ROCm 和 CUDA 中，1 kHz 图表保持 0.075-0.115 ms p99 (B=1)； R=1 FP32 控制确认 0.0 MiB 第 2+3 层 VRAM。符合因果关系的世界模型适应接触残差，同时保持单步对象控制雅可比行列式为零（B_obj = 0）。\n  在 3D ManiSkill3 抵抗中，PhysBarrier-WM 达到 82.3% OOD 安全成功率（0.39% 渗透率）。 10 颗种子的审核确认了 76.6% 的钻孔进入率和 67.3% 的 OOD 钉插入安全成功率（10/10 获胜 vs. 没有适应的 10.3%）。干扰一致的 ISSf 和 4-DoF SE(3) 耦合解决了 3D 尾声锁定问题，将 6.5-12.0 N 穿透力削减至 78.3%，并挽救 1.5 mm 间隙 20.6x（0.94% 至 19.27%）。在 150 个 GPUDrive_mini 场景中，它将反应性故障减少了 3.0 倍（32.00% 到 10.67%，0.4781 ms p99）。它无需再训练即可保护冻结的扩散和流量匹配策��（匹配 30.47%/30.63% 名义专家率），通过几何 DCBF 赢得 3/3 扩散 OOD 负载，同时暴露双边刚性壁 DOB 喋喋不休。 1 kHz MuJoCo 和 pydrake 环路通过速度前瞻保持 0.000 毫米超调（+1.952 毫米余量）。",
-      "authors": "Lngel Kyo",
-      "url": "https://huggingface.co/papers/2612.41052",
-      "score": 0,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "0",
-        "paperId": "2612.41052"
-      }
-    },
-    {
-      "id": "2507.14503",
-      "title": "Knowledge Distillation as Conditional Generation",
-      "title_zh": "知识蒸馏作为条件生成",
-      "description": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative problem and propose Conditional Generation for Knowledge Distillation (CondKD), which models the conditional distribution of teacher representations given student representations, providing a flexible framework for capturing conditional uncertainty in knowledge transfer. However, directly applying conditional generation to KD faces two challenges: the curse of high-dimensional optimization and the lack of semantic supervision from labels. To address these issues, we introduce a Split Tokenization (SplitTok) strategy, achieving stable and effective unsupervised KD. Additionally, we develop the Distribution Contraction technique to integrate label supervision into the conditional reconstruction process. Our theoretical analysis shows that Distribution Contraction provides a stable gradient surrogate for multi-task learning, enabling efficient supervised training without explicit classification loss on multi-step sampling image representations. With such a simplified and unified objective, our training eliminates heavy hyperparameter tuning and effectively scales to strong training schedules. Experiments demonstrate that CondKD improves over the KL baseline by 16.29\\% under unsupervised KD on CC3M. With label supervision, our method achieves 82.36\\% top-1 accuracy with ResNet-50 on ImageNet in 600 epochs without extra data, establishing a new state-of-the-art. Code is available at https://github.com/jiequancui/Representation-Learning-As-Conditional-Generation.",
-      "description_zh": "知识蒸馏（KD）通常通过匹配配对的教师和学生表示或预测来转移知识，忽略教师知识与学生表示的可预测性的潜在变化。在本文中，我们将 KD 重新表述为条件生成问题，并提出知识蒸馏的条件生成（CondKD），它对给定学生表示的教师表示的条件分布进行建模，为捕获知识转移中的条件不确定性提供了一个灵活的框架。然而，直接将条件生成应用于 KD 面临两个挑战：高维优化的诅咒和缺乏标签的语义监督。为了解决这些问题，我们引入了分割令牌化（SplitTok）策略，实现稳定有效的无监督 KD。此外，我们开发了分布收缩技术，将标签监督集成到条件重建过程中。我们的理论分析表明，分布收缩为多任务学习提供了稳定的梯度替代，从而能够实现高效的监督训练，而不会在多步采样图像表示上出现显式分类损失。有了这样一个简化和统一的目标，我们的训练消除了繁重的超参数调整，并有效地扩展到强大的训练计划。实验表明，在 CC3M 上的无监督 KD 下，CondKD 比 KL 基线提高了 16.29%。通过标签监督，我们的方法在 ImageNet 上的 ResNet-50 上在 600 个 epoch 内达到了 82.36% top-1 准确率，无需额外数据，建立了新的最先进水平。代码可在 https://github.com/jiequacui/Representation-Learning-As-Conditional-Generation 获取。",
-      "authors": "Jiequan Cui, Beier Zhu, Qingshan Xu, Pengguang Chen, Bei Yu, Hanwang Zhang, Richang Hong",
-      "url": "https://huggingface.co/papers/2507.14503",
-      "score": 2,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "2",
-        "paperId": "2507.14503"
-      }
-    },
-    {
-      "id": "2612.38130",
-      "title": "Adaptive Gradient Descent Breaks the Silver Rate",
-      "title_zh": "自适应梯度下降打破白银率",
-      "description": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716. We construct a deterministic adaptive stepsize policy that achieves a last-iterate objective error of O(T^{-51/40}) uniformly over all dimensions and horizons, using one first-order oracle evaluation per iteration. Since 51/40=1.275>s, this establishes a polynomial separation in worst-case oracle complexity between adaptive and predetermined deterministic gradient descent. Our recursive composition framework also yields a randomized schedule that is sampled before optimization begins and attains the same exponent in expectation for every fixed objective. We further improve the dependence on the condition number for strongly convex minimization and quantify the acceleration achievable with a limited number of function-value evaluations.",
-      "description_zh": "确定自适应梯度下降的最优收敛速度是一阶优化中的一个基本问题。对于平滑凸最小化，Silver Stepsize Schedule 在预先固定的确定性计划中获得最佳最坏情况率 θ(T^{-s})，其中 s=log_2(1+2) 约 1.2716。我们构建了一个确定性自适应步长策略，在每次迭代中使用一个一阶预言评估，在所有维度和范围内统一实现 O(T^{-51/40}) 的最后迭代目标误差。由于 51/40=1.275>s，这在自适应梯度下降和预定确定性梯度下降之间建立了最坏情况预言复杂性的多项式分离。我们的递归组合框架还产生一个随机时间表，该时间表在优化开始之前进行采样，并为每个固定目标获得相同的期望指数。我们进一步改善了强凸最小化对条件数的依赖性，并量化了通过有限数量的函数值评估可实现的加速度。",
-      "authors": "Maxim Divilkovskiy",
-      "url": "https://huggingface.co/papers/2612.38130",
-      "score": 10,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "10",
-        "paperId": "2612.38130"
-      }
-    },
-    {
-      "id": "2612.41450",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "title_zh": "RSIBench：人工智能代理可以改进自己的装备吗？",
-      "description": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
-      "description_zh": "递归自我改进（RSI）依赖于一个简单的循环：人工智能系统自我改进，每个更新的版本都会重复这个过程。随着代理工具越来越多地影响语言模型如何使用上下文、工具和反馈，不断发展这些工具为实现这一循环提供了一种可行的近期方法。但今天的特工能改进他们自己的安全带吗？这些收益是否可以推广到看不见的任务？哪些线束改变有帮助？为了回答这些问题，我们引入了 RSIBench，这是一个测试代理是否可以改进自己的工具的基准。在每一轮中，代理都会使用任务轨迹来修改其开源 Pi 工具，同时模型权重保持固定。如果安全带修订版提高了训练任务的性能，它将取代当前的安全带。然后，代理使用修改后的工具来解决任务并提出下一个修订。与大多数先前的工作不同，我们评估了保留任务的最终利用。我们针对终端、环境学习、软件工程和科学领域的 100 项任务评估了 7 个模型。我们将 RSI 提升定义为最终线束的保留分数减去初始线束的保留分数。 Claude Opus 5 在所有保留任务中的 RSI 提升了 +8.33 个百分点 (pp)。然而，对于 GPT-5.5，总体增益很小（+0.55 pp）并且不均匀：它在科学训练任务上有所改进，但在保留任务上损失了 8.33 pp，并且跨域传输在源-目标对之间有所不同，强调了评估保留任务上的 RSI 的重要性。总体而言，RSIBench 为迈向 RSI 的具体步骤提供了一个实证测试平台：模型是否可以在继承循环下修改自己的工具，并将这些收益推广到未见过的任务。代码和数据可在项目页面上找到：https://rsigym.org/",
-      "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, Hao Zhang, Yiwen Xie, Zhishang Xiang, Junwen Miao, Dingjie Song, Zining Huang, Liya Zhu, Jiarong Liang, Cong Wei, Rui-Jie Zhu, Ruoxi Ning, Haohang Huang, Xuan Lu, Wenlong Deng, Jingzhe Ding, Yifu Luo, Zehao Jin, Zelin Zhao, Hao Yu, Shukai Liu, Siwei Wu, Zhiheng Lyu, Jiajun Shi, Yu Wang, Yueyang Wang, Yuxuan Wu, Jingyuan Zhang, Han Zhou, Penghui Du, Xingwei Qu, Haodong Duan, Ziyang Wu, Cheng Luo, Jun Feng, Yuyu Zhang, Mohan Zhang, Xiaoyu Shen, Yaxin Du, Chengyi Yang, Zhiling Yan, Yuwen Li, Haotian Luo, Xian Wu, Jiajun Wu, Shaoyong Li, Yipeng Zhu, Zhengkang Guo, Tuney Zheng, Jian Yang, Yuhao Wu, Chenghua Lin, Ge Zhang, Dongfu Jiang, Ping Nie, Rui Meng, Wenhu Chen, Shen Yan, Kelsey R. Allen",
-      "url": "https://huggingface.co/papers/2612.41450",
-      "score": 186,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "186",
-        "paperId": "2612.41450"
-      }
-    },
-    {
-      "id": "2612.34295",
-      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
-      "title_zh": "作为不在场证据的推理：新兴人工智能失败设备中的内省盲目性和观察者崩溃",
-      "description": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices. Testing 3 open-weight models from 2 families across direct and chain-of-thought modes (11,520 trials), we find the opposite: models shift reliably under contextual cues yet lack privileged self-access, deny cue influence, and stay at chance under small-sample supervised self-reporting. Across 128 paired tasks spanning oversight, stance, grader-key, and register triggers against matched shams, models forecast their own shifts no better than blinded external observers (beating them in only 2 of 28 direct cells). Surprisingly, chain-of-thought acts as an alibi: it curbs verifiable wrong-key gaming yet preserves social and register biases, while collapsing matched-observer attribution (e.g., 0.89 to 0.02 on register). Linear probes show that model-specific swap precursors can exist in hidden states yet stay unreachable by verbal reports, single-layer ablation, or direct-readout LoRA reporters (0.458--0.526 macro AUROC vs. 1.000 on cue detection). Reliable auditing therefore requires controlled behavioral counterfactuals and mechanistic inspection.",
-      "description_zh": "语言模型能否识别上下文提示何时改变其自身行为，并且显式推理是否有助于它看到这种转变？新兴的人工智能监督提案依靠自我报告、事后审讯和思维链监控来捕捉隐蔽的评估条件行为或紧急失败装置。通过直接模式和思维链模式测试来自 2 个家庭的 3 个开放权重模型（11,520 次试验），我们发现了相反的情况：模型在上下文线索下可靠地转变，但缺乏特权的自我访问，否认线索影响，并在小样本监督自我报告下保持偶然性。在 128 项配对任务中，涵盖监督、立场、评分机键和针对匹配假动作的寄存器��发器，模型预测自己的变化并不比盲目的外部观察者更好（仅在 28 个直接单元中的 2 个中击败了他们）。令人惊讶的是，思想链充当了不在场证据：它限制了可验证的错误键游戏，但保留了社会和登记偏见，同时瓦解了匹配观察者归因（例如，登记上的 0.89 到 0.02）。线性探针表明，模型特定的交换前体可以以隐藏状态存在，但通过口头报告、单层消融或直接读出 LoRA 报告器无法到达（0.458--0.526 宏 AUROC 与提示检测时的 1.000）。因此，可靠的审计需要受控的行��反事实和机械检查。",
-      "authors": "Emilio Ferrara",
-      "url": "https://huggingface.co/papers/2612.34295",
-      "score": 3,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "3",
-        "paperId": "2612.34295"
-      }
-    },
-    {
-      "id": "2612.34280",
-      "title": "Language Models as Observers of Their Own Bias",
-      "title_zh": "语言模型作为自身偏见的观察者",
-      "description": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt risk like an outside observer. Across Qwen3.6-27B, Gemma-4-31B, and Mistral Small 3.2 (ten builds, seven quantized), 160 CEB stereotype-continuation prompts, and 400 judge-free BBQ items, we find no detectable first-person advantage. First, adding self-reports to label-free cross-family observers yields near-zero held-out gains on endorsement (upper bounds at or below +0.08 in eight of nine cells, versus +0.15 to +0.45 for an oracle) and at most +0.03 on refusal. Second, causal activation steering (+42.3 percentage points on Qwen) and 54-adapter LoRA planting across all three families shift behavior and linearly encode the planted axis in hidden states (83-85% accuracy), yet move SELF, OTHER, and Llama 3 together, whereas the same rule in context separates them sharply. Third, on BBQ, Qwen's SELF lead (+0.064) transfers equally to Mistral (+0.057) and more strongly to Gemma (+0.107). Bias self-reports thus reflect self-simulation and egocentric projection of a shared assistant persona rather than introspection, meaning safety audits must benchmark self-reports against outside observers and keep behavioral testing as the reference.",
-      "description_zh": "自我诊断、自我批评和廉价偏见审计假设语言模型可以报告自己的行为倾向。我们测试模型在回答之前是否有权了解他们的刻板印象偏见，或者只是像外部观察者一样推断即时风险。在 Qwen3.6-27B、Gemma-4-31B 和 Mistral Small 3.2（十个构建，七个量化）、160 个 CEB 刻板印象延续提示和 400 个无判断的烧烤项目中，我们没有发现可察觉的第一人称优势。首先，将自我报告添加到无标签的跨家庭观察者中，在认可方面产生接近于零的保留收益（九个单元格中有八个的上限等于或低于+0.08，而预言机的上限为+0.15至+0.45），拒绝时最多为+0.03。其次，因果激活转向（Qwen 上增加了 42.3 个百分点）和 54 个适配器 LoRA 种植在所有三个家族中改变了行为，并对隐藏状态下的种植轴进行了线性编码（准确度为 83-85%），但将 SELF、OTHER 和 Llama 3 移动到一起，而上下文中的相同规则将它们明显分开。第三，在烧烤方面，Qwen 的 SELF 领先优势 (+0.064) 同等地转移到 Mistral (+0.057)，并且更强烈地转移到 Gemma (+0.107)。因此，偏见自我报告反映了共享助理角色的自我模拟和以自我为中心的投射，而不是内省，这意味着安全审计必须将自我报告与外部观察者进行比较，并以行为测试作为参考。",
-      "authors": "Emilio Ferrara",
-      "url": "https://huggingface.co/papers/2612.34280",
-      "score": 3,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "3",
-        "paperId": "2612.34280"
-      }
-    },
-    {
-      "id": "2612.41229",
-      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
-      "title_zh": "LLM 审稿人是否青睐 LLM 重写的论文？来自中立和接受最大化重写的证据",
-      "description": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. We introduce AIRBench, a matched benchmark built from 117 accepted papers whose arXiv sources predate ChatGPT and serve as human-written proxies. From each source manuscript (H), we independently generate two rewrites. The neutral rewrite (A) aims to improve clarity while preserving scientific content, as assessed by multiple LLMs without access to reviews or scores. The acceptance-maximizing rewrite (C) may alter results, invent experiments, or exaggerate claims. Five LLMs review each body-TeX version in a separate session, producing 1,755 reviews. Most Ratings tie. Relative to H, A and C attain tie-adjusted win rates of 53.4% and 55.9%; both directions persist when evaluation is restricted to reviewer models that did not participate in semantic auditing. Compared with A, C receives higher Contribution, lower Presentation, little pooled Soundness change, and a small but uncertain Rating increase. These patterns reveal reviewer-dependent sensitivity to neutral AI rewriting and a distinct scoring shift under acceptance maximization: higher Contribution without clearer Soundness separation. AI review should reward clearer writing while keeping scientific judgments tied to evidence.",
-      "description_zh": "LLM越来越多地帮助撰写和审阅科学论文。这种重叠引发了一个公平性问题：LLM审稿人是否更喜欢LLM重写的手稿，而不是同一作品的人工编写版本？即使科学没有改变，这种偏好可能会对不使用LLM的作者不利。更深层的担忧是，当重写超出源证据时，响应是否仍然存在。我们介绍 AIRBench，这是一个由 117 篇已接受论文构建的匹配基准，这些论文的 arXiv 来源早于 ChatGPT，并充当人工编写的代理。从每个源手稿（H）中，我们独立地生成两次重写。中性重写 (A) 旨在提高清晰度，同时保留科学内容，由多个LLM进行评估，无需获得评论或分数。接受最大化重写（C）可能会改变结果、发明实验或夸大主张。五名LLM在单独的会议中审查每个 body-TeX 版本，产生 1,755 条评论。大多数收视率平局。相对于H，A和C的平局调整胜率分别为53.4%和55.9%；当评估仅限于未参与语义审核的审阅者模型时，这两个方向仍然存在。与 A 相比，C 的贡献较高，表现较低，汇总稳健性变化较小，评级增加较小但不确定。这些模式揭示了审稿人对中性人工智能重写的敏感性以及接受最大化下明显的评分变化：更高的贡献，但没有更清晰的健全性分离。人工智能审查应该奖励更清晰的写作，同时将科学判断与证据联系起来。",
-      "authors": "Jie Ying",
-      "url": "https://huggingface.co/papers/2612.41229",
-      "score": 4,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "4",
-        "paperId": "2612.41229"
-      }
-    },
-    {
-      "id": "2612.41084",
-      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
-      "title_zh": "World2Code：重新思考视频传播在代码世界模型中的作用",
-      "description": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. Our key idea is to leverage video models for world creation and dynamic event generation, while using executable code to maintain persistent states and govern causal interactions. Starting from a real-world, coarse-conditioned, or freely generated video, World2Code recovers an executable world with editable physical properties, interaction rules, and autonomous agent policies through geometric reconstruction, semantic reasoning, and physics-based verification. During world evolution, we introduce coarse-grained event proxies that allow video models to synthesize complex motions, interactions, and secondary effects without explicitly modeling every detail. Inspired by recursive self-improvement (RSI), we establish a feedback loop between video generation and inverse world modeling, progressively converting generated content into explicitly controllable world states. Qualitative results across diverse scenes demonstrate that World2Code transforms monocular videos into interactive 3D worlds supporting free exploration, causal interventions, and rich dynamic generation.",
-      "description_zh": "视频世界模型利用视频扩散模型来生成动态和交互式虚拟世界，但难以维持持久的世界状态和因果一致性。代码世界模型 (CWM) 通过可执行代码和显式 3D 代理解决这些挑战。然而，它们对详细几何代理的依赖使得复杂的动态建模成本高昂，并且通常将视频模型简化为被动渲染器。我们引入了 World2Code，这是一个将粗条件或自由生成的视频与反码世界建模集成在一起的框架，以实现世界可控性和生成灵活性。我们的关键想法是利用视频模型进行世界创建和动态事件生成，同时使用可执行代码来维护持久状态并管理因果交互。从真实世界、粗条件或自由生成的视频开始，World2Code 通过几何重建、语义推理和基于物理的验证，恢复具有可编辑物理属性、交互规则和自主代理策略的可执行世界。在世界演化过程中，我们引入了粗粒度事件代理，允许视频模型合成复杂的运动、交互和次级效果，而无需显式地建模每个细节。受递归自我改进（RSI）的启发，我们在视频生成和逆向世界建模之间建��了反馈循环，逐步将生成的内容转换为明确可控的世界状态。不同场景的定性结果表明，World2Code 将单眼视频转换为交互式 3D 世界，支持自由探索、因果干预和丰富的动态生成。",
-      "authors": "Xuechen Wang, Yangguang Zhang, Yanming Yang, Bingshan Hu, Wenguan Wang, Weiwei Xu, Chi Zhang",
-      "url": "https://huggingface.co/papers/2612.41084",
-      "score": 3,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "3",
-        "paperId": "2612.41084"
-      }
-    },
-    {
-      "id": "2612.37025",
-      "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners",
-      "title_zh": "R^2：几何回归器是有效的点云配准学习器",
-      "description": "We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression. Instead of learning explicit correspondences or descriptors, R^2 predicts a shared, pair-conditioned canonical space for both partial observations. Using a compact set of geometric anchors, R^2 assigns canonical coordinates to sampled points from both views, including points outside the overlapping regions. Correspondences are then derived naturally from the predicted canonical geometry through mutual nearest-neighbor matching, and the rigid transformation is recovered in the original Euclidean space using a closed-form SVD-based Kabsch solver. To improve canonicalization under partial overlap, we introduce a cross-view geometric coupling loss that complements the coordinate regression loss with relational supervision. The resulting framework requires only pairwise pose supervision to construct canonical targets and does not rely on annotated point-wise correspondence labels. Experiments on 3DMatch and 3DLoMatch demonstrate that R^2 achieves competitive registration accuracy with a simple RANSAC-free inference pipeline and favorable speed--accuracy trade-offs.",
-      "description_zh": "我们提出了 R^2，一种点云配准框架，它将配准重塑为一次性共享几何回归。 R^2 不是学习显式对应关系或描述符，而是为两个部分观测值预测共享的成对条件规范空间。使用一组紧凑的几何锚点，R^2 将规范坐标分配给来自两个视图的采样点，包括重叠区域之外的点。然后通过相互最近邻匹配从预测的规范几何中自然地导出对应关系，并使用基于闭合形式 SVD 的 Kabsch 求解器在原始欧几里得空间中恢复刚性变换。为了提高部分重叠下的规范化，我们引入了跨视图几何耦合损失，它通过关系监督补充了坐标回归损失。由此产生的框架仅需要成对姿势监督来构建规范目标，并且不依赖于带注释的逐点对应标签。 3DMatch 和 3DLoMatch 上的实验表明，R^2 通过简单的无 RANSAC 推理管道和有利的速度与精度权衡实现了有竞争力的配准精度。",
-      "authors": "Hao Deng, Xiangtai Yang, Runzhao Yao, Hao Hu, Zhiqiang Tian, Lin Wang, Shaoyi Du",
-      "url": "https://huggingface.co/papers/2612.37025",
+      "id": "2612.40160",
+      "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+      "title_zh": "产品误差网络：用于修正美国大陆雷达降雨误差概率偏差的深度学习框架",
+      "description": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation. However, these products are known to degrade substantially in regions with coverage gaps and complex mountainous terrain, including large swaths of California and the Pacific Northwest. While machine learning methods have been proposed for deterministic bias correction, prior studies have been limited to regional or local scales and focus on daily rather than hourly precipitation. In practice, stakeholders need hourly estimates of both product bias and uncertainty across the U.S. to make informed decisions and support probabilistic modeling applications. To address this gap, we propose a deep learning framework that generates probabilistic bias corrections of the Multi-Radar Multi-Sensor (MRMS) radar QPE across CONUS at hourly-to-daily timescales. Our proposed product error networks learn to correct diverse and event-specific error sources (overshooting, beam blockage, radar outages) by mapping from auxiliary variables to surface observations. Evaluated during 2025 (a full year of test data), our method enhances both deterministic and probabilistic MRMS skill in the West---reducing hourly mean absolute error by 23.2% while improving probability score by 21.4% compared to established probabilistic models. Our results demonstrate that product error networks enhance the real-world utility of gridded radar rainfall products by correcting systematic biases and generating high-resolution uncertainty estimates, information which is currently unavailable in operations.",
+      "description_zh": "地面雷达网络提供大面积近乎实时的降水观测，为美国本土 (CONUS) 的交通管理者、飞行员、水文学家和气象学家提供必要的决策支持。出于实际原因，原始雷达观测数据被处理成网格数据集，从而能够在水文建模、水平衡研究和预测验证中得到更多应用。然而，众所周知，这些产品在覆盖范围差距和复杂山区地形的地区（包括加利福尼亚州和太平洋西北地区的大片地区）会大幅降解。虽然已经提出了机器学习方法来校正确定性偏差，但先前的研究仅限于区域或局部尺度，并且侧重于每日而不是每小时的降水量。在实践中，利益相关者需要每小时对美国各地的产品偏差和不确定性进行估计，以做出明智的决策并支持概率建模应用。为了解决这一差距，我们提出了一个深度学习框架，该框架可以在每小时到每天的时间尺度上对整个美国大陆的多雷达多传感器（MRMS）雷达 QPE 进行概率偏差校正。我们提出的产品误差网络通过从辅助变量映射到表面观测来学习纠正各种特定于事件的误差源（超调、波束阻塞、雷达中断）。在 2025 年（一整年的测试数据）期间进行评估，我们的方法增强了西方的确定性和概率性 MRMS 技能——与已建立的概率模型相比，每小时平均绝对误差减少了 23.2%，同时概率得分提高了 21.4%。我们的结果表明，产品误差网络通过纠正系统偏差和生成高分辨率的不确定性估计（目前在操作中无法获得的信息）来增强网格雷达降雨产品的现实实用性。",
+      "authors": "Levi Harris, Danish Mansoor, Auroop Ganguly",
+      "url": "https://huggingface.co/papers/2612.40160",
       "score": 1,
       "meta": {
         "source": "huggingface",
         "upvotes": "1",
-        "paperId": "2612.37025"
+        "paperId": "2612.40160"
       }
     },
     {
-      "id": "2612.35130",
-      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
-      "title_zh": "MetaEDA-Bench：人工智能代理能否构建设计芯片的工具？",
-      "description": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA.\n  We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. The standalone tasks cover register-transfer level (RTL) design, gate-level netlist construction, placement, clock tree synthesis, detailed routing and repair of design-rule violations. End-to-end tasks span specification to layout. The MetaEDA Score measures delivery and resource use against fixed references.\n  Tools written by GPT-6.3 Astra and DeepSeek-V4.1-Flash-1214 delivered accepted layouts for 15 and seven circuits, respectively. GPT and DeepSeek both delivered RV32IM layouts despite failing to route a fixed implementation of the same specification. Neither used its exported RTL to select gates. On all five circuits with paired commercial results for both agents, commercial tools used less cell area when they started from GPT's gate-level netlist than when they synthesized its RTL.\n  These results show that AI agents can develop circuit-specific EDA tools and jointly optimize circuits and their implementation tools to explore design alternatives beyond conventional design flows. Detailed benchmark results and design files are available at https://metaeda-bench.com/.",
-      "description_zh": "设计人员使用现有的电子设计自动化 (EDA) 工具将规格转化为布局。人工智能代理可以为给定的电路构建这样的工具吗？我们将此任务称为 MetaEDA。\n  我们引入了 MetaEDA-Bench，它可以在 90 个独立任务和 15 个端到端任务中评估相同 15 个开源电路上的代理。独立任务涵盖寄存器传输级 (RTL) 设计、门级网表构建、布局、时钟树综合、详细布线和设计规则违规修复。端到端任务涵盖规范到布局。 MetaEDA 分数根据固定参考衡量交付和资源使用情况。\n  GPT-6.3 Astra 和 DeepSeek-V4.1-Flash-1214 编写的工具分别为 15 个和 7 个电路提供了可接受的布局。 GPT 和 DeepSeek 都提供了 RV32IM 布局，尽管未能路由相同规范的固定实现。两者都没有使用其导出的 RTL 来选择门。在两个代理都具有配对商业结果的所有五个电路中，商业工具从 GPT 的门级网表开始时使用的单元面积比合成 RTL 时使用的单元面积要少。\n  这些结果表明，人工智能代理可以开发特定于电路的 EDA 工具，并联合优化电路及其实现工具，以探索传统设计流程之外的设计替代方案。详细的基准测试结果和设计文件可在 https://metaeda-bench.com/ 上获取。",
-      "authors": "Yi Ren, Zhihang Yuan, Chenhao Xue, Shenglu Hua, Bingzhe Wu, Runsheng Wang, Yuan Xie, Yibo Lin, Guangyu Sun",
-      "url": "https://huggingface.co/papers/2612.35130",
-      "score": 3,
+      "id": "2612.38166",
+      "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+      "title_zh": "AF-JEV：忠实于音频的 JEV 模型，在学习新技能时不断聆听",
+      "description": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening. We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs selection, binary judgement, and scoring through three primitives: Choice, Noul, and Score. Rather than replaying more generic data, PCR selects replay data that makes the model listen: within the same compute budget, it replaces part of the replay with stress items whose answer depends on the emphasis. AF-JEV improves same-text stress pairs by +5.2 points over matched replay with no detectable penalty to other skills. Extended to 53 tasks, it matches or outperforms AudioJev, Qwen-Audio-Jev, and Optio-Audio-Jev on all directly comparable benchmark configurations. Experiments on Qwen2-Audio further confirm that PCR is model-agnostic. What is replayed, not only how much, decides whether a JEV model keeps listening.",
+      "description_zh": "许多音频应用程序需要快速决策，例如谁在说话、如何说话以及在哪里说话，而不是文字记录。最近的 JEV 模型在一次前向传递中做出音频决策，无需解码答案。然而，训练 JEV 模型仍然是一个挑战：当使用适配器添加新技能且没有重播时，模型会停止监听。我们提出 AF-JEV（Audio-Faithful JEV），这是一种基于开放权重 Muse Spark Open 构建的 JEV 模型，并使用 Prosody-Contrast Replay（PCR）进行训练；它通过三个原语执行选择、二元判断和评分：Choice、Noul 和 Score。 PCR 不是重放更通用的数据，而是选择使模型倾听的重放数据：在相同的计算预算内，它用压力项目替换部分重放，压力项目的答案取决于重点。与匹配重播相比，AF-JEV 将同文本压力对提高了 5.2 分，并且对其他技能没有明显的惩罚。扩展到 53 项任务，它在所有可直接比较的基准配置上均匹配或优于 AudioJev、Qwen-Audio-Jev 和 Optio-Audio-Jev。 Qwen2-Audio 上的实验进一步证实 PCR 与模型无关。重播的内容，而不仅���是重播的数量，决定了 JEV 模型是否会继续监听。",
+      "authors": "Yang Liu, Yifeng Fan, Li Wan, Yiteng Huang, Florian Pinel, Yong Xu, Jinxi Guo, Surya Appini, Ankur Bansal, Yangyang Shi, Saurabh Adya, Ming Sun, Florian Metze, Ahmed Aly",
+      "url": "https://huggingface.co/papers/2612.38166",
+      "score": 1,
       "meta": {
         "source": "huggingface",
-        "upvotes": "3",
-        "paperId": "2612.35130"
+        "upvotes": "1",
+        "paperId": "2612.38166"
       }
     },
     {
-      "id": "2612.31909",
-      "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
-      "title_zh": "BambooSR：具有物理感知隐式神经表示的超分辨率暗物质检测",
-      "description": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals. In the PandaX-4T detector, the transverse position of an interaction is encoded in a secondary-scintillation (S2) light pattern that is sparsely and irregularly sampled by 169 top-array photomultiplier tubes, with inactive channels and incomplete coverage further degrading reconstruction near the detector wall. We introduce BambooSR, which formulates this readout as a continuous-field super-resolution problem. Rather than mapping sensor counts directly to a position, BambooSR reconstructs an event-conditioned light field over the readout plane, guided by physics priors on direct propagation and boundary reflection, and integrates it over finite sensor footprints to produce readouts on a denser virtual layout, including responses at non-operational sensors. To enable supervised training and evaluation, we construct the first signal super-resolution benchmark for a large liquid-xenon time-projection chamber, comprising 112,890 paired low- and high-resolution readouts from photon-level simulation, together with 5,583 real PandaX-4T Run 2 wall events for downstream evaluation. BambooSR outperforms implicit neural representation and geometric baselines, with the largest gains near the detector wall and around the inactive sensor. On real PandaX-4T wall events, BambooSR improves calibrated position-reconstruction resolution by 39.6%. We plan to release the code and dataset.",
-      "description_zh": "暗物质直接探测实验从微弱的光信号中重建稀有粒子的相互作用。在 PandaX-4T 探测器中，相互作用的横向位置被编码在二次闪烁 (S2) 光图案中，该光图案由 169 个顶部阵列光电倍增管稀疏且不规则地采样，不活动的通道和不完整的覆盖进一步降低了探测器壁附近的重建性能。我们引入了 BambooSR，它将这种读数表述为连续场超分辨率问题。 BambooSR 不是将传感器计数直接映射到某个位置，而是在直接传播和边界反射的物理先验的指导下，在读出平面上重建事件条件光场，并将其集成到有限的传感器足迹上，以在更密集的虚拟布局上生成读数，包括非操作传感器的响应。为了实现监督训练和评估，我们为大型液氙时间投影室构建了第一个信号超分辨率基准，其中包括来自光子级模拟的 112,890 个成对的低分辨率和高分辨率读数，以及用于下游评估的 5,583 个真实的 PandaX-4T Run 2 墙事件。 BambooSR 的性能优于隐式神经表示和几何基线，在探测器壁附近和不活动传感器周围的增益最大。在真实的 PandaX-4T 墙事件中，BambooSR 将校准位置重建分辨率提高了 39.6%。我们计划发布代码和数据集。",
-      "authors": "Xiaoyan Fan, Lin Gu, Youhui Yun, Chencheng Han, Xun Chen, Jiamin Wang, Xu Wang, Shibo Zhang, Yuhan Xie, Shuhong Liu, Ning Zhou, Ziteng Cui",
-      "url": "https://huggingface.co/papers/2612.31909",
-      "score": 9,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "9",
-        "paperId": "2612.31909"
-      }
-    },
-    {
-      "id": "2612.40749",
-      "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
-      "title_zh": "是什么推动了政策上的自我蒸馏？从特权信息到认知对比",
-      "description": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance. To understand the underlying mechanism of OPSD, we systematically examine how different forms of privileged context affect training performance. Intriguingly, we uncover the Epistemic Contrast Law: the difference in the level of reflection between teacher and student, measured before training, strongly predicts the student's performance after training. This shows that reflection contrast, rather than solution content, governs the effectiveness of OPSD, while single-context distillation remains capped by the teacher. Building on this, we propose Epistemic Contrastive Self-Distillation (EpiC), which contrasts a frozen model under deliberative and direct contexts to form a static target without reference solutions or verifiers. Within a unified optimization framework, we theoretically show that EpiC preserves strict convexity with a unique optimum beyond a single teacher, and that its closed-form target avoids iterative repulsive drift. Across 14 configurations spanning six models, three families, and four regimes, EpiC consistently improves over base models and outperforms standard OPSD, surpassing native thinking baselines on competition math in cross-mode distillation while generalizing across reasoning domains.",
-      "description_zh": "按策略自蒸馏 (OPSD) 提供了一种有吸引力的方法，通过利用特权上下文（例如参考解决方案或环境反馈）来提高大型语言模型的推理能力。然而，最近的研究表明，这种背景并不能可靠地改善推理，甚至会降低性能。为了理解 OPSD 的根本机制，我们系统地研究了不同形式的特权环境如何影响训练绩效。有趣的是，我们发现了认知对比定律：训练前测量的教师和学生之间反思水平的差异，可以强烈预测训练后学生的表现。这表明，反思对比，而不是解决方案内容，决定了 OPSD 的有效性，而单上下文蒸馏仍然受到教师的限制。在此基础上，我们提出了认知对比自蒸馏（EpiC），它将在深思熟虑和直接的背景下对比冻结模型，以形成没有参考解决方案或验证者的静态目标。在统一的优化框架内，我们从理论上证明，EpiC 保留了严格的凸性，具有超越单个教师的独特最优值，并且其封闭形式目标避免了迭代排斥漂移。在跨越 6 个模型、3 个系列和 4 个体系的 14 种配置中，EpiC 持续改进基础模型��超越标准 OPSD，在跨模式蒸馏中超越竞争数学的本机思维基线，同时在推理领域进行泛化。",
-      "authors": "Yongkang Yang, Zhezheng Hao, Jiarui Yu, Hong Wang, Lixin Liu, Qiang Lin, Xiaoyun Liang, Hande Dong",
-      "url": "https://huggingface.co/papers/2612.40749",
-      "score": 9,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "9",
-        "paperId": "2612.40749"
-      }
-    },
-    {
-      "id": "2612.37946",
-      "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
-      "title_zh": "超越单一代理：多代理 LLM 系统中针对即时感染的信息流控制",
-      "description": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses, such as FIDES and CaMeL, are limited to enforcing information-flow control (IFC) within one agent. We show that such single-agent IFC breaks down in multi-agent systems. FIDES blocks an attack within a single agent, but the same attack succeeds across two agents because the data loses its untrusted label as it passes between them. Treating all inter-agent messages as untrusted, in contrast, blocks the attack at the expense of severely limiting legitimate agent collaboration. We resolve this dilemma with MASIF, which extends IFC from single-agent to multi-agent settings through (i) a global variable store that lets agents exchange untrusted content as opaque references, (ii) global taint tracking with attribute-based access control, and (iii) trust-differentiated communication, where trusted agents forward references and untrusted agents interact only through a schema-enforcing boundary. Together, these mechanisms prevent free-form attacker-controlled text from reaching the privileged context of any trusted agent, independent of the model. To evaluate defenses against prompt infection, we introduce Massette. This new benchmark transforms AgentDojo to support multi-agent settings with three suites, including a clinical decision-support suite and injection tasks that propagate across up to four agent boundaries. Across three open-weight models, MASIF reduces the attack-success rate to at most 0.6%, and to zero with an additional per-tool argument rule.",
-      "description_zh": "在基于 LLM 的多代理系统中，经过充分研究的提示注入问题会升级，因为单个注入的有效负载可以通过常规代理间消息进行传播。这种现象称为即时感染。通过利用代理间的信任，即时感染可能导致数据泄露和未经授权的操作。到目前为止，FIDES 和 CaMeL 等架构级防御仅限于在一个代理内强制执行信息流控制 (IFC)。我们证明这种单智能体 IFC 在多智能体系统中会崩溃。 FIDES 会阻止单个代理内的攻击，但同一攻击会在两���代理之间成功，因为数据在它们之间传递时会丢失其不可信标签。相反，将所有代理间消息视为不可信消息可以阻止攻击，但代价是严重限制合法代理协作。我们通过 MASIF 解决了这一困境，它通过以下方式将 IFC 从单代理设置扩展到多代理设置：(i) 全局变量存储，让代理将不可信内容交换为不透明引用；(ii) 通过基于属性的访问控制进行全局污点跟踪；以及 (iii) 信任差异化通信，其中可信代理转发引用和不可信代理仅通过模式执行边界进行交互。这些机制共同防止攻击者控制的自由格式文本到达任何可信代理的特权上下文，而与模型无关。为了评估对即时感染的防御能力，我们引入了 Massette。这个新的基准将 AgentDojo 转变为通过三个套件支持多代理设置，包括临床决策支持套件和跨最多四个代理边界传播的注射任务。在三个开放权重模型中，MASIF 将攻击成功率降低至最多 0.6%，并通过附加的每个工具参数规则将攻击成功率降低至零。",
-      "authors": "Marlena Flüh, Tolga Erdönmez, Johannes Lohmöller, Soo-Yon Kim, Sandra Geisler, Daniel Truhn, Klaus Wehrle, Jan Pennekamp",
-      "url": "https://huggingface.co/papers/2612.37946",
+      "id": "2612.27322",
+      "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+      "title_zh": "MinervaE：使用两种枢轴语言训练开源多语言 MoE",
+      "description": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training strategies that treat multiple languages as equally central. To address this, we introduce MinervaE, an open-source multilingual Mixture-of-Experts (MoE) language model with 20B total parameters, of which 3B are active per token. MinervaE is pretrained on approximately 8.3T tokens spanning 24 European languages, with English and Italian serving as pivot languages. We release the training data, intermediate checkpoints, and comprehensive documentation. MinervaE features a bi-pivot tokenizer optimized for Italian morphology and tokenization efficiency, and a three-stage pretraining strategy that progressively improves data quality. The model achieves strong general performance and leading results on Italian linguistic and cultural benchmarks. MinervaE offers an open, reproducible case study of large-scale multilingual training with dual pivot languages.",
+      "description_zh": "大型语言模型 (LLM) 的能力越来越强，但其能力背后的数据和训练过程通常仍然不透明。虽然最近的开源工作提高了可重复性，但它们仍然主要以英语为中心，限制了将多种语言视为同等中心的培训策略的研究。为了解决这个问题，我们引入了 MinervaE，这是一种开源多语言专家混合 (MoE) 语言模型，共有 20B 个参数，其中每个代币有 3B 个参数处于活动状态。 MinervaE 在大约 8.3T 代币上进行了预训练，涵盖 24 种欧洲语言，其中英语和意大利语作为关键语言。我们发布训练数据、中间检查点和综合文档。 MinervaE 具有针对意大利语形态和标记化效率进行优化的双枢轴标记器，以及可逐步提高数据质量的三阶段预训练策略。该模型在意大利语言和文化基准上取得了强劲的总体表现和领先结果。 MinervaE 提供了一个开放的、可重复的双枢语言大规模多语言培训案例研究。",
+      "authors": "Luca Moroni, Raffaele Pisano, Bruno Francesco Nocera, Luca Gioffré, Marina Iuliana Aur, Elena Marafatto, Alberte Fernández-Castro, Francesco Ortame, Roberto Navigli",
+      "url": "https://huggingface.co/papers/2612.27322",
       "score": 6,
       "meta": {
         "source": "huggingface",
         "upvotes": "6",
-        "paperId": "2612.37946"
+        "paperId": "2612.27322"
       }
     },
     {
-      "id": "2612.39025",
-      "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
-      "title_zh": "大特工正在注视着你：对可能不起作用的事情的实证研究",
-      "description": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and implement a method to recover hidden information. Among 15 agent configurations, GPT-6.3 Astra achieves a 77.2 percent average pass rate and solves 51 of 60 tasks at least once in three attempts. Even rejected answers can reveal substantial information. On a household occupancy task, all seven audited submissions correctly identified at least 46 of 48 hours despite receiving zero credit. The data has not changed. The observer has.",
-      "description_zh": "您的电表可能会知道您何时离开家。您的零食袋可能会记住附近播放的音乐。甚至人工智能回复的节奏也可能揭示它来自哪个部署。传统上，从此类辅助通道中提取信息需要专门的专业知识，而知道如何读表的人可能不知道如何听零食袋的声音。一个通用编码代理可以完成这一切吗？我们推出了 BenchImpossible，这是跨 5 个现实世界设置的 60 个推理任务的基准。给定���录的观察结果和单个用户提示，代理必须独立设计和实施一种方法来恢复隐藏信息。在 15 种代理配置中，GPT-6.3 Astra 的平均通过率达到 77.2%，并且每 3 次尝试至少解决一次 60 项任务中的 51 项。即使被拒绝的答案也可以揭示大量信息。在一项家庭居住任务中，尽管得分为零，但所有七份经过审核的提交材料都正确识别了 48 小时中的至少 46 个小时。数据没有改变。观察者有。",
-      "authors": "Xilin Xia, Qianzhen Chen, Tianfu Wang, Zhezheng Hao, Ziyan Liu, Lixin Liu, Heying Chen, Yiyang Lu, Haochen Luo, Zishen Meng, Hongyuan Zhu, Liyi Chen",
-      "url": "https://huggingface.co/papers/2612.39025",
-      "score": 13,
+      "id": "2612.40950",
+      "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+      "title_zh": "SIFT-4D：学习选择性迁移以实现现实视频中的前馈 4D 重建和跟踪",
+      "description": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision. Thus, effectively transferring this real-world knowledge without causing imbalanced learning or capability degradation remains a critical challenge. We introduce SIFT-4D, a reinforcement learning framework for selective knowledge transfer from real-world videos. SIFT-4D combines motion-aware filtering and supervision with a lightweight policy that dynamically adjusts the contribution of real-world data during training. Guided by a validation-based reward, this policy closes the loop between model performance and data utilization, enabling the transfer process to adapt to the model's evolving learning needs. Compared to state-of-the-art methods, our approach reduces the end-point error (EPE) in world-coordinate tracking by 47.6% on real-world Stereo4D videos and 12.1% on WorldTrack, while also achieving competitive performance in camera pose estimation for dynamic scenes and 3D reconstruction of static scenes. The project page is available at https://zhengxunzhi.github.io/sift4d/.",
+      "description_zh": "强大的 4D 重建和跟踪对于理解动态世界至关重要。虽然最近的前馈 4D 模型可以在合成数据上有效扩展，但将它们适应现实世界的视频仍然在很大程度上尚未得到充分探索。视觉基础模型可以提供来自真实视频的丰富多样的伪标签来补充训练数据；然而，这些标签本质上是嘈杂的、冗余的，并且在几何和运动监督中分布不均匀。因此，有效地转移现实世界的知识而不导致学习不平衡或能力下降仍然是一个严峻的挑战。我们介绍 SIFT-4D，这是一种用于从现实世界视频选择性知识迁移的强化学习框架。 SIFT-4D 将运动感知过滤和监督与轻量级策略相结合，可在训练期间动态调整真实世界数据的贡献。在基于验证的奖励的指导下，该策略关闭了模型性能和数据利用之间的循环，使迁移过程能够适应模型不断变化的学习需求。与最先进的方法相比，我们的方法将真实世界 Stereo4D 视频上的世界坐标跟踪的端点误差 (EPE) 减少了 47.6%，在 WorldTrack 上减少了 12.1%，同时在动态场景的相机姿态估计和静态场景的 3D 重建方面也实现了具有竞争力的性能。项目页面位于https://zhengxunzhi.github.io/sift4d/。",
+      "authors": "Xunzhi Zheng, Dan Xu",
+      "url": "https://huggingface.co/papers/2612.40950",
+      "score": 0,
       "meta": {
         "source": "huggingface",
-        "upvotes": "13",
-        "paperId": "2612.39025"
+        "upvotes": "0",
+        "paperId": "2612.40950"
       }
     },
     {
-      "id": "2612.40954",
-      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
-      "title_zh": "从策略到系统：使用 EmbodiedPerf 表征和优化嵌入式 AI 执行",
-      "description": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation. It covers manipulation, whole-body control, and co-execution across diverse task suites, runtimes, and server and edge platforms. Its unified contract standardizes inference- and task-level latency and energy measurements alongside task outcomes. Characterizing these workloads reveals insights that guide two applications: a performance model linking operator- and inference-level costs to task efficiency, and Policy Backbone, a runtime that coordinates policies on a shared GPU. Given measured call and action counts, the model captures the effects of four optimizations with task-latency and energy errors within 11.2% and 3.1%. Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to 5.8times on Jetson Thor, 3.0times on H100, and 2.8times on Jetson Orin, and raises a humanoid controller's landing success in closed-loop simulation from 28 to 47 of 50 trials. Together, EmbodiedPerf and its applications provide a common basis for measuring, understanding, and improving the efficiency of embodied AI systems. Project page: https://wan-research-group.github.io/EmbodiedPerf/.",
-      "description_zh": "嵌入式人工智能策略的能力越来越强，但其不断增长的计算需求给机器人有限的机载计算和能源预算带来了压力。提高效率需要系统地了解执行成本和瓶颈。然而，现有的评估（1）缺乏可比的衡量标准，（2）忽视了高层政策和低层控制之间的共同执行干扰，（3）经常使用推理指标作为任务级效率的代理。因此，公布的效率数据很难进行比较，并且隐藏了控制延迟和任务成本。我们推出了 EmbodiedPerf，这是一个用于可比较、干扰感知和基于任务的效率评估的基准套件和方法。它涵盖了跨不同任务套件、运行时以及服务器和边缘平台的操纵、全身控制和共同执行。其统一合约将推理和任务级延迟和能量测量以及任务结果标准化。描述这些工作负载的特征揭示了指导两个应用程序的见解：将算子级成本和推理级成本与任务效率联系起来的性能模型，以及协调共享 GPU 上的策略的运行时策略 Backbone。给定测量的调用和操作计数，该模型捕获了四种优化的效果，任务延迟和能量误差分别在 11.2% 和 3.1% 以内。相对于相同后端的不协调协同执行，Policy Backbone 将 Jetson Thor 上的控制 P99 响应时间缩短了 5.8 倍，在 H100 上缩短了 3.0 倍，在 Jetson Orin 上缩短了 2.8 倍，并将人形控制器在闭环模拟中的着陆成功率从 50 次试验中的 28 次提高到 47 次。 EmbodiedPerf 及其应用程序共同为测量、理解和提高嵌入式 AI 系统的效率提供了共同基础。项目页面：https://wan-research-group.github.io/EmbodiedPerf/。",
-      "authors": "Yichong Zhang, Jiayi Qian, Yanxiang Zhu, Zizhuo Wang, Jason Jabbour, Zishen Wan",
-      "url": "https://huggingface.co/papers/2612.40954",
+      "id": "2612.32646",
+      "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+      "title_zh": "面向日常以自我为中心的助理：在重复的日常经历中对记忆进行基准测试",
+      "description": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memory methods recognize daily routines and detect deviations as similar days accumulate? To answer it, we present EgoSandbox, a scalable framework that composes multi-day egocentric histories from existing recordings according to configurable schedules and automatically generates grounded question-answer pairs. With it, we build EgoDays, a benchmark that follows five profiles for 28 days each and contains 1,000 questions. Experiments show that the best memory method reaches only 43.4% accuracy, versus 77.7% with the evidence frames given. Further analysis reveals that memory methods struggle to identify the right day among many similar ones, even when relevant evidence is retained. We hope EgoSandbox and EgoDays open a path toward assistants that remember not only what happens every day, but also what makes each day different.",
+      "description_zh": "在多模式大语言模型的支持下，智能眼镜上的以自我为中心的助手有望通过回忆人们忘记的日常生活细节来扩展人类记忆。然而日常生活充满了熟悉的惯例，其细节每天都在变化。助理必须区分这些相似的经历，并在需要时回忆起正确的经历。现有的基准依赖于记录的历史，其例程是固定的，并且扩展成本高昂，因此留下了一个关键问题：记忆方法能否识别日常例程并随着相似日子的积累检测偏差？为了回答这个问题，我们提出了 EgoSandbox，这是���个可扩展的框架，它根据可配置的时间表从现有记录中组合多天的以自我为中心的历史，并自动生成接地的问答对。借助它，我们构建了 EgoDays，这是一个基准，跟踪五个配置文件，每个配置文件为期 28 天，并包含 1,000 个问题。实验表明，最好的记忆方法只能达到 43.4% 的准确率，而在给定证据框架的情况下，准确率可达 77.7%。进一步的分析表明，即使保留了相关证据，记忆方法也很难在许多相似的日子中识别出正确的日子。我们希望 EgoSandbox 和 EgoDays 开辟一条道路，让助手不仅能记住每天发生的事情，还能记住每天的不同之处。",
+      "authors": "Juhyun Park, Hyunjun Jang, Seungwon Lim, Sunghwan Kim, Junhee Cho, Dongwook Choi, Minseok Kang, Dongha Lee, Jinyoung Yeo",
+      "url": "https://huggingface.co/papers/2612.32646",
+      "score": 5,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "5",
+        "paperId": "2612.32646"
+      }
+    },
+    {
+      "id": "2612.40707",
+      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+      "title_zh": "BenchSage：根据简单语言请求构建可执行代理基准",
+      "description": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reusable skills. It pairs this library with a four-role pipeline where independent agents review the plan before construction and verify the finished tasks through execution. We evaluate 14 solver models across 30 benchmarks constructed for Coding and Scientific Discovery. Baseline methods produce easy tasks where most models score above 81% and ranking reliability drops near zero. BenchSage instead achieves the highest task discrimination, split-half reliability, and LLM-judged validity. Inspecting solver trajectories on the BenchSage benchmarks further reveals where agents fail. On Coding, agents often stop as soon as existing tests pass, so their changes fail on edge cases or break existing functionality. On Scientific Discovery, scripts run cleanly, yet agents fail silently when they skip data cleaning or state conclusions that contradict their own output. We hope BenchSage makes it practical to build reliable benchmarks on demand and identify where agents fall short as they move into new domains.",
+      "description_zh": "评估人工智能代理需要测试它们在真实环境中的行为方式，而手工构建和验证的成本很高。现有的自动化方法要么生成静态问答集，要么依赖代理从头开始设计和检查任务，这通常会产生不可靠的测试。我们引入了 BenchSage，这是一个自治管道，可将简单语言请求转换为经过验证的代理基准。 BenchSage 将 15 个领域的 1167 篇现有基准论文和存储库提炼为 269 项可重用技能。它将该库与一个四角色管道配对，独立代理在施工前审查计划并通过执行验证已完成的任务。我们评估了为编码和科学发现构建的 30 个基准中的 14 个求解器模型。基线方法产生简单的任务，其中大多数模型得分高于 81%，并且排名可靠性下降到接近零。相反，BenchSage 实现了最高的任务区分度、分半可靠性和LLM判断的有效性。在 BenchSage 基准测试上检查求解器轨迹进一步揭示了代理失败的地方。在编码方面，代理通常会在现有测试通过后立即停止，因此他们的更改在边缘情况下会失败或破坏现有功能。在科学发现中，脚本可以干净地运行，但当代理跳过数据清理或陈述与自己的输出相矛盾的结论时，它们会默默地失败。我们希望 BenchSage 能够根据需要构建可靠的基准，并确定代理在进入新领域时的不足之处。",
+      "authors": "Yixuan Tang, Yi Yang",
+      "url": "https://huggingface.co/papers/2612.40707",
       "score": 3,
       "meta": {
         "source": "huggingface",
         "upvotes": "3",
-        "paperId": "2612.40954"
+        "paperId": "2612.40707"
+      }
+    },
+    {
+      "id": "2612.41448",
+      "title": "Motion World Models for Robot Control",
+      "title_zh": "机器人控制的运动世界模型",
+      "description": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone. Then a transformer Action Expert maps the Motion Dreamer's internal features to robot action chunks in one forward pass. Our joint training design makes effective use of the pretrained diffusion model, enabling adaptation with limited data and modest fine-tuning. Joint motion and depth prediction also improves the quality of predicted RGB frames. Across multiple robot learning benchmarks, MWMs achieve higher task success rates than strong baselines, including RGB-only world models. We release the code and models at https://lostxine.github.io/MWMs/.",
+      "description_zh": "我们引入了运动世界模型 (MWM)，这是一种语言条件机器人控制框架，可通过仅 RGB 视觉条件联合预测未来的 RGB 帧、密集像素运动和相对深度。 MWM 将预训练的图像-文本-视频扩散模型应用到 Motion Dreamer 中。给定当前的 RGB 观察结果和语言指令，Motion Dreamer 可以使用视图平铺来组合摄像机视图和每帧中的所有三种模式来预测视频。预测的运动和几何形状使未来的场景变化变得明确，为机器人控制提供比单独 RGB 更丰富的线索。然后，变压器动作专家在一次前向传递中将 Motion Dreamer 的内部特征映射到机器人动作块。我们的联合训练设计有效地利用了预训练的扩散模型，能够适应有限的数据和适度的微调。联合运动和深度预测还提高了预测 RGB 帧的质量。在多个机器人学习基准中，MWM 比强基准（包括仅 RGB 世界模型）实现了更高的任务成功率。我们在 https://lostxine.github.io/MWMs/ 发布了代码和模型。",
+      "authors": "Xiang Li, Yichi Zhang, Kanchana Ranasinghe, Ryan Burgert, Michael S. Ryoo",
+      "url": "https://huggingface.co/papers/2612.41448",
+      "score": 3,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "3",
+        "paperId": "2612.41448"
+      }
+    },
+    {
+      "id": "2612.40750",
+      "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+      "title_zh": "UniLatent：跨异构图像和视频 VAE 的可扩展潜在对齐",
+      "description": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space U from anchor tuples via analytic phase cores, symmetric grafting, and offline spectral pullback. Folding per-codec LoRA into one frozen backbone cuts backbone storage 3.14times (and nearly halves small standalone copies at compact rank) at zero merged overhead. Two-hop routing matches full-budget pairwise bridges on unseen video and leads editing by +7.59 dB. It speeds video up to 4.12times on NPU (and across all 3D routes on A800) with native compositing.",
+      "description_zh": "视觉生成模型依赖于单标记器孤岛中不兼容的 VAE、捕获解码器、超级解析器、编辑器和扩散变压器。我们提出了 UniLatent，一个规范空间 O(N) 潜在集线器，可在没有非锚定对的情况下实现跨 13 个 2D 和 3D VAE 的无像素互操作性。通过分析相位核心、对称嫁接和离线频谱回调，将看不见的分词器从锚元组添加到一个规范空间 U。将每个编解码器 LoRA 折叠到一个冻结主干中，可以在零合并开销的情况下将主干存储减少 3.14 倍（并且在紧凑级别上几乎将小型独立副本减少一半）。两跳路由与未见过的视频上的全预算成对桥接相匹配，并领先编辑 +7.59 dB。它通过本机合成将 NPU 上的视频速度提高了 4.12 倍（以及 A800 上的所有 3D 路线）。",
+      "authors": "Zihao He, Songhua Liu",
+      "url": "https://huggingface.co/papers/2612.40750",
+      "score": 2,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "2",
+        "paperId": "2612.40750"
+      }
+    },
+    {
+      "id": "2612.37545",
+      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+      "title_zh": "Basil 1B：通过资源高效的训练构建推理扩散语言模型",
+      "description": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with reinforcement learning, train three domain experts and merge them, rescaling each merged update so that the sum does not break the model. On four reasoning benchmarks, Basil matches diffusion models of 1.7B to 8B parameters trained with 55 to 185 times more compute, and outperforms autoregressive models of its size. Self-speculative decoders and a dedicated inference engine let it commit several tokens per forward pass: it generates about 900 tokens per second on one H200 at its best accuracy, and more than 1,400 in FP8. We describe the full recipe: the training mixtures, what each stage cost, and the role of each component.",
+      "description_zh": "我们推出了 Basil 1B，这是一种拥有 10 亿个参数的块扩散语言模型，经过从头开始训练，可以推理数学、代码和科学。预训练和微调在单个节点上使用了大约 89B 令牌和 1,500 H200 GPU 小时，整个管道（包括强化学习）大约 2 倍 10^{21} FLOP，远低于我们对比较模型的估计。 Basil 在 32 个 token 的块内使用均匀状态扩散、中间层循环的扩散变压器以及去噪通道之间的自调节。经过监督微调后，我们用强化学习对其进行后训练，训练三名领域专家并将它们合并，重新调整每个合并的更新，以便总和不会破坏模型。在四个推理基准上，Basil 匹配了经过 55 到 185 倍计算量训练的 1.7B 到 8B 参数的扩散模型，并且性能优于同等规模的自回归模型。自推测解码器和专用推理引擎让它在每次前向传递中提交多个令牌：在 H200 上以最佳精度每秒生成约 900 个令牌，在 FP8 中生成超过 1,400 个令牌。我们描述了完整的配方：训练混合物、每个阶段的成本以及每个组件的作用。",
+      "authors": "Andrea Miele, Riccardo Tripodi, Robin Faro, Kimon Protopapas, Aurelien Lucchi, Ilija Bogunovic",
+      "url": "https://huggingface.co/papers/2612.37545",
+      "score": 12,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "12",
+        "paperId": "2612.37545"
+      }
+    },
+    {
+      "id": "2612.27098",
+      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+      "title_zh": "Skydive Duo：桥接，不要吞咽——用于无漂移多模态和全双工语音的可微潜在桥接",
+      "description": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic prior across separate causal histories, we introduce Skydive Duo, a differentiable latent bridging framework. Skydive Duo couples a frozen LLM with a lightweight speech tower via layer-wise low-rank additive projections, and reuses that single frozen LLM and shared speech tower across four state-isolated lockstep streams trained on natural two-track dialogues with non-destructive silence gating. Across frozen 27B and 313B Mixture-of-Experts (MoE) backbones, it updates under 1% of parameters with zero text-path drift for 4.30x real-time unified speech understanding and synthesis, while full-duplex weight symmetry cuts trainable parameters by 44.7% and delivers 160 ms first-audible responses. Even with listening-stream text emission shut off, where text relays fail, latent bridging answers unseen spoken queries, composes frozen speech experts to surpass the 130B monolith Chimera-130B, and couples frozen Wan2.1 video diffusion with a 100% frozen pi0.5 policy (15.0% lower LIBERO error), showing that foundation models need not swallow every modality when differentiable latent bridging can grow specialist organs around drift-free anchors.",
+      "description_zh": "桥接方式很重要。它决定了大型语言模型 (LLM) 如何感知、推理和作用于连续的感官流，而不牺牲训练后的智能。然而，流行的设计要么迫使LLM通过强力对齐吞下原始令牌，这会降低推理能力，要么通过离散文本控制来链接冻结模型，这些文本控制会剥离副语言线索，切断梯度，并强制逐轮等待。观察到冻结的线性层反向传播精确的输入激活梯度，同时并发听和说在不同的因果历史中共享一个语言声学先验，我们引入了 Skydive Duo，一种可微的潜在桥接框架。 Skydive Duo 通过逐层低秩加性投影将冻结的 LLM 与轻量级语音塔结合起来，并在四个状态隔离的锁步流上重复使用单个冻结的 LLM 和共享语音塔，这些流经过非破坏性静默门控的自然双轨对话训练。在冻结的 27B 和 313B 专家混合 (MoE) 主干中，它更新了不到 1% 的参数，文本路径漂移为零，实现 4.30 倍实时统一语音理解和合成，而全双工权重对称性将可训练参数减少了 44.7%，并提供 160 毫秒的第一声响应。即使在文本中继失败的聆听流文本发射关闭的情况下，潜在桥接也会回答看不见的口头���询，组成冻结语音专家以超越 130B 整体 Chimera-130B，并将冻结的 Wan2.1 视频扩散与 100% 冻结 pi0.5 策略结合起来（LIBERO 误差降低 15.0%），这表明当可微的潜在桥接可以在周围生长专业器官时，基础模型不需要吞并所有模态无漂移锚。",
+      "authors": "Qize Yu, Ziteng Cui, Yue Chen, Hongming Chen, Haojun Zhang, Duyu Chen, Jiarui Lu, Wenxuan Song, Yan Qin, Minghua He, Zetian Song, Yuran Wang, Jade Yang, Bowen Ping, Zeyu Zhu, Xianming Liu, Haoang Li, Xiaofan Li, Ping Luo, Zijian Wang, Yi Zou, Shuchang Zhou",
+      "url": "https://huggingface.co/papers/2612.27098",
+      "score": 14,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "14",
+        "paperId": "2612.27098"
+      }
+    },
+    {
+      "id": "2612.41334",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "title_zh": "NumericBridge：大规模减少现有 GPU 和 NPU 堆栈中的数值差异",
+      "description": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can autonomously adapt both environments, run experiments, identify the cause, implement and verify a fix, and draft an upstream pull request. We also establish an open community where developers extend shared cases with new measurements, tests, and fixes that agents can reuse in later investigations. By December 2026, the NumericBridge community had documented 1,109 cases, 677 issues, and 279 validated repairs. Contributors had also submitted 45 pull and merge requests to 21 upstream projects, with three already merged.",
+      "description_zh": "在现有 GPU 和 NPU 堆栈之间移动大型语言模型可以改变它们的预测和参数更新。对于人工智能基础设施工程师来说，重现、诊断和修复软件版本之间的这些差异可能非常耗时。 NPU 经验有限的用户可能不确定当结果与 GPU 基准不同时要更改什么。我们引入 NumericBridge，这是一个开源框架，用于诊断和减轻推理、监督微调和强化学习之间的数值差异。给定一个自然语言请求，代理可以自主适应两种环境，运行实验，识别原因，实施和验证修复，并起草上游拉取请求。我们还建立了一个开放社区，开发人员可以通过新的测量、测试和修复来扩展共享案例，代理可以在以后的调查中重复使用这些案例。截至 2026 年 12 月，NumericBridge 社区已记录了 1,109 个案例、677 个问题和 279 个经过验证的修复。贡献者还向 21 个上游项目提交了 45 个拉取和合并请求，其中 3 个已经合并。",
+      "authors": "Xinyuan Xie, Zheng Yu, Ruijie Zhang, Yibo Feng, Peizheng Yuan, Yexing Zhang, Xinfei Deng, Shuncai Wang, Liang Zhang, Tian Ding, Xiang Li, Bingyi Jing, Benyou Wang",
+      "url": "https://huggingface.co/papers/2612.41334",
+      "score": 15,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "15",
+        "paperId": "2612.41334"
+      }
+    },
+    {
+      "id": "2612.37753",
+      "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+      "title_zh": "UniVA-Skill：用于视频制作自动化的全栈代理工具",
+      "description": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 media tools. One protocol serves coding agents, a resumable service, and a Web timeline editor. Two mechanisms carry a creator's decisions from brief to film. Skill-to-Workflow Planning turns the brief into a storyboard for review, an execution contract with frozen prompts, and checks for the output. Approval-Bound Execution lets a media call run only if it matches the plan version that a person approved. In two paired Seedance 2.5 examples, the planned films meet 16 of 16 brief criteria and direct generations meet 11 of 16. Only the planned films show the pursuit across cuts and the camera entering a noodle bar. The same records also locate a failure. At 12.75 s, the chase film cuts within a camera move that the plan and the request both specify as continuous.",
+      "description_zh": "视频模型现在可以渲染广告或短片中的镜头。单一的提示仍然很少产生客户会接受的电影。商业作品必须遵循概要，保持各个镜头的制作工艺一致，并在交付后保持负责和可编辑。我们推出了 UniVA-Skill，这是一种开源全栈工具，为 UniVA Plan-Act 代理配备了此类生产。该工具将制作知识打包为 99 项技能和 7 个管道，超过 33 种媒体工具。一种协议提供编码代理、可恢复服务和 Web 时间轴编辑器。创作者的决定从短片到电影有两种机制。技能到工作流程规划将简报变成供审查的故事板、带有冻结提示的执行合同，并检查输出。仅当媒体通话与某人批准的计划版本匹配时，批准限制执行才允许其运行。在两个配对的 Seedance 2.5 示例中，计划的影片满足 16 个简短标准中的 16 个，直接生成满足 16 个标准中的 11 个。只有计划的影片显示了跨越剪辑的追逐以及摄像机进入面条店的情况。同样的记录也能定位故���。在 12.75 秒处，追逐影片在计划和请求均指定为连续的摄像机移动内进行剪辑。",
+      "authors": "Minghui Guo, Linghao Liu, Meng Luo, Bobo Li, Hao Fei",
+      "url": "https://huggingface.co/papers/2612.37753",
+      "score": 7,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "7",
+        "paperId": "2612.37753"
+      }
+    },
+    {
+      "id": "2612.40423",
+      "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+      "title_zh": "肋骨与墙壁的交接处：CAD 代理在部分扫描的薄壁零件上的连接证据",
+      "description": "Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop short of their wall, and gussets go missing. Such errors barely change IoU or Chamfer distance, so neither the agent nor standard benchmarks see them. JunctionAgent makes the agent review its model junction by junction and gives it junction evidence for the review: a training-free tool that cuts every junction of the candidate across its seam, compares it with the scan, and returns one verdict per junction, stating where the scan cannot decide. To measure the effect we build TWJ: thin-walled parts with ground-truth junctions, a virtual scanner, and validated junction metrics. In paired tests fixed in advance, JunctionAgent makes 65% fewer junction errors than a frontier coding agent on 112 test parts (615 to 217) and raises the share of models with no junction error from 75% to 86%, at similar run time; existing reconstruction methods reach about 1%. The gain replicates on new parts and on nine part families written after the method was frozen. Controls separate the ingredients: generic measurement tools bring no detectable gain, the review removes the errors, and the evidence saves a quarter of the run time of an agent that reviews on its own. What such an agent lacks at junctions is neither skill nor tools, but a pointer to where its feedback is blind.",
+      "description_zh": "编码代理现在可以为 3D 扫描编写可编辑的 CAD 程序，但在薄壁零件上，他们得到的整体形状是正确的，但连接处是错误的：在壁、肋骨和凸台相交的地方，圆角保持锋利，肋骨在壁附近停止，角撑板缺失。此类错误几乎不会改变 IoU 或 Chamfer 距离，因此代理和标准基准都看不到它们。 JunctionAgent 让智能体逐个检查其模型路口，并为其提供检查所需的路口证据：一种无需训练的工具，可以将候选对象的每个路口切开，与扫描进行比较，并为每个路口返回一个结论，说明扫描无法决定的地方。为了测量效果，我们构建了 TWJ：具有真实连接的薄壁零件、虚拟扫描仪和经过验证的连接指标。在预先固定的配对测试中，JunctionAgent 在 112 个测试部分（615 到 217）上的连接错误比前沿编码代理少 65%，并且在相似的运行时间下将没有连接错误的模型比例从 75% 提高到 86%；现有的重建方法达到1%左右。该增益会在新部件和方法冻结后编写的九个部件族上复制。控件将成分分开：通用测量工具不会带来可检测到的增益，审查消除了错误，并且证据节省了自行审查的代理运行时间的四分之一。这样的代理在路口缺乏的既不是技能，也不是工具，而是指向其反馈盲目的地方的指针。",
+      "authors": "Shaocong Dong, Xiangjun Gao, Lihe Ding, Ping Yin, Dan Xu",
+      "url": "https://huggingface.co/papers/2612.40423",
+      "score": 2,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "2",
+        "paperId": "2612.40423"
+      }
+    },
+    {
+      "id": "2612.40471",
+      "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+      "title_zh": "HOI-World：用于手-物体交互的联合视频和 4D 几何生成",
+      "description": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile, large-scale video generation models encode rich semantic and motion regularities, but these priors are not directly accessible for geometry-aware HOI reasoning due to a representation gap between 2D video latents and explicit 3D interaction states. We present HOI-World, which bridges this gap by extending a pretrained latent video diffusion model with a point-cloud latent branch and denoising video and geometry together in a unified latent space. We represent geometry as canonicalized 4D point clouds in which every point carries its current position, its position in the first frame, and a hand/object identity marker, enabling joint prediction of future RGB videos and aligned geometric states with built-in temporal correspondence. A lightweight post-processing stage further recovers structured interaction parameters, including rigid object motion and MANO hand parameters. Extensive experiments show that HOI-World improves contact consistency and reduces interpenetration over prior HOI motion generators. Starting from the same first frame, different prompts lead to different futures in both video and 3D.",
+      "description_zh": "预测 4D 中的手部物体交互 (HOI) 具有挑战性，因为严重的遮挡和有限的 HOI 注释使得仅从特定于任务的数据集学习广泛的交互先验变得困难。同时，大规模视频生成模型编码丰富的语义和运动规律，但由于 2D 视频潜在和显式 3D 交互状态之间的表示差距，这些先验无法直接用于几何感知 HOI 推理。我们提出了 HOI-World，它通过使用点云潜在分支扩展预训练的潜在视频扩散模型，并将视频和几何去噪在统一的潜在空间中，从而弥补了这一差距。我们将几何体表示为���范化的 4D 点云，其中每个点都带有其当前位置、第一帧中的位置以及手/物体身份标记，从而能够联合预测未来的 RGB 视频并通过内置时间对应关系对齐几何状态。轻量级后处理阶段进一步恢复结构化交互参数，包括刚性物体运动和 MANO 手部参数。大量实验表明，与之前的 HOI 运动发生器相比，HOI-World 提高了接触一致性并减少了相互渗透。从相同的第一帧开始，不同的提示会导致视频和 3D 的不同未来。",
+      "authors": "Shaocong Dong, Lihe Ding, Feiyu Yao, Chenxiao Yang, Li Yi, Dan Xu",
+      "url": "https://huggingface.co/papers/2612.40471",
+      "score": 2,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "2",
+        "paperId": "2612.40471"
+      }
+    },
+    {
+      "id": "2612.37610",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "title_zh": "说话、计划、切换：针对不断变化的用户意图采取行动的基准和交互式代理工具",
+      "description": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter. SR), measuring correct task-management actions or answers to spoken requests. We propose SHINE (Scene-memory Harness for Interaction and Non-reset Execution), an interactive agent harness whose wording, planning, verification, and recovery agents use role-specific prompts and shared time-indexed scene memory to guide a VLA executor. We further develop a recursive self-improvement (RSI) pipeline that refines demonstration collection through failure feedback, providing data to adapt the VLA executor to non-reset task switching. With a fine-tuned π_{0.5} executor, SHINE improves Instr. SR on LIBERO-Goal-Switch by 63.83% (absolute) over the original π_{0.5}. On Audio-Switch, SHINE improves Inter. SR by 41.19% (absolute) over the ASR+Agent baseline for spoken interaction.",
+      "description_zh": "当用户要求修改正在进行的任务时，机器人必须根据先前操作留下的状态进行计划，并在不重置环境的情况下切换任务。现有的视觉-语言-动作（VLA）任务切换方法通常缺乏语音交互，而音频调节机器人系统在解释交互历史和物理约束方面仍然受到限制。我们介绍 Talk2Switch，这是一个基准测试，包括用于非重置任务切换的 LIBERO-Goal-Switch 和用于语音交互的 Audio-Switch。我们定义指令成功率 (Instr. SR)，衡量是否实现修订的目标以及满足所有指定的执行约束；以及交互成功率 (Inter. SR)，衡量正确的任务管理操作或对口头请求的回答。我们提出了 SHINE（用于交互和非重置执行的场景记忆线束），这是一种交互式代理线束，其措辞、规划、验证和恢复代理使用特定于角色的提示和共享时间索引场景内存来指导 VLA 执行器。我们进一步开发了递归自我改进（RSI）管道，通过故障反馈完善演示收集，提供数据以使VLA执行器适应非重置任务切换。通过微调 π_{0.5} 执行器，SHINE 改进了 Instr。 LIBERO-Goal-Switch 上的 SR 比原始 π_{0.5} 提高了 63.83%（绝对值）。在音频切换方面，SHINE 改进了 Inter。与语音交互的 ASR+Agent 基线相比，SR 提高了 41.19%（绝对值）。",
+      "authors": "Geyi Fan, Yuji Wang, Yi Su, Tong Zhang, Shilin Ma, Mu Lin, Peilang Zou, Yansong Tang",
+      "url": "https://huggingface.co/papers/2612.37610",
+      "score": 30,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "30",
+        "paperId": "2612.37610"
       }
     }
   ]
