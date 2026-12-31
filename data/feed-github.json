@@ -1,20 +1,38 @@
 {
   "source": "github",
-  "updatedAt": "2026-12-30T00:56:59.465Z",
-  "count": 11,
+  "updatedAt": "2026-12-31T00:38:37.282Z",
+  "count": 15,
   "items": [
+    {
+      "id": "cursor-plugins",
+      "title": "plugins",
+      "title_zh": "plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "description_zh": "Cursor plugin specification and official plugins",
+      "authors": "cursor",
+      "url": "https://github.com/cursor/plugins",
+      "score": 32665,
+      "meta": {
+        "source": "github",
+        "stars": "32,665",
+        "language": "TypeScript",
+        "repo": "cursor/plugins",
+        "owner": "cursor",
+        "repoName": "plugins"
+      }
+    },
     {
       "id": "0x0funky-agent-sprite-forge",
       "title": "agent-sprite-forge",
       "title_zh": "agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "description_zh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。",
+      "description_zh": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "authors": "0x0funky",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "score": 13031,
+      "score": 14763,
       "meta": {
         "source": "github",
-        "stars": "13,031",
+        "stars": "14,763",
         "language": "Python",
         "repo": "0x0funky/agent-sprite-forge",
         "owner": "0x0funky",
@@ -22,125 +40,17 @@
       }
     },
     {
-      "id": "BitterSecurity-Decepticon",
-      "title": "Decepticon",
-      "title_zh": "Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "description_zh": "红队自主黑客代理",
-      "authors": "BitterSecurity",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "score": 30406,
-      "meta": {
-        "source": "github",
-        "stars": "30,406",
-        "language": "Python",
-        "repo": "BitterSecurity/Decepticon",
-        "owner": "BitterSecurity",
-        "repoName": "Decepticon"
-      }
-    },
-    {
-      "id": "Thysrael-Horizon",
-      "title": "Horizon",
-      "title_zh": "Horizon",
-      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "description_zh": "📡 您的个人人工智能新闻雷达。噪音更少，信号更多。 | 使用人工智能构建你专属的新闻雷达",
-      "authors": "Thysrael",
-      "url": "https://github.com/Thysrael/Horizon",
-      "score": 23790,
-      "meta": {
-        "source": "github",
-        "stars": "23,790",
-        "language": "Python",
-        "repo": "Thysrael/Horizon",
-        "owner": "Thysrael",
-        "repoName": "Horizon"
-      }
-    },
-    {
-      "id": "thisnick-agent-wechat",
-      "title": "agent-wechat",
-      "title_zh": "agent-wechat",
-      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "description_zh": "用于桌面、CLI、API 和 AI 代理的开源微信客户端替代方案 (OpenClaw) · 开源微信客户端",
-      "authors": "thisnick",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "score": 5136,
-      "meta": {
-        "source": "github",
-        "stars": "5,136",
-        "language": "Rust",
-        "repo": "thisnick/agent-wechat",
-        "owner": "thisnick",
-        "repoName": "agent-wechat"
-      }
-    },
-    {
-      "id": "shinyobjectz-raea",
-      "title": "raea",
-      "title_zh": "raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-      "description_zh": "渲染任何引擎：告诉你的人工智能要做什么。视频、动态图形、3D 和游戏（如 React 和 TypeScript）在您自己的 GPU 上渲染。 Rust + Bevy、macOS、Linux 和 Windows。",
-      "authors": "shinyobjectz",
-      "url": "https://github.com/shinyobjectz/raea",
-      "score": 7795,
-      "meta": {
-        "source": "github",
-        "stars": "7,795",
-        "language": "TypeScript",
-        "repo": "shinyobjectz/raea",
-        "owner": "shinyobjectz",
-        "repoName": "raea"
-      }
-    },
-    {
-      "id": "infiniflow-ragflow",
-      "title": "ragflow",
-      "title_zh": "ragflow",
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "description_zh": "RAGFlow 是一个代理本机数据库：一个已发展为上下文基础设施的检索增强生成 (RAG) 引擎。",
-      "authors": "infiniflow",
-      "url": "https://github.com/infiniflow/ragflow",
-      "score": 96673,
-      "meta": {
-        "source": "github",
-        "stars": "96,673",
-        "language": "Go",
-        "repo": "infiniflow/ragflow",
-        "owner": "infiniflow",
-        "repoName": "ragflow"
-      }
-    },
-    {
-      "id": "Panniantong-Agent-Reach",
-      "title": "Agent-Reach",
-      "title_zh": "Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "description_zh": "让您的人工智能代理有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。",
-      "authors": "Panniantong",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "score": 130264,
-      "meta": {
-        "source": "github",
-        "stars": "130,264",
-        "language": "Python",
-        "repo": "Panniantong/Agent-Reach",
-        "owner": "Panniantong",
-        "repoName": "Agent-Reach"
-      }
-    },
-    {
       "id": "mattpocock-skills",
       "title": "skills",
       "title_zh": "skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。",
+      "description_zh": "Skills for Real Engineers. Straight from my .agents directory.",
       "authors": "mattpocock",
       "url": "https://github.com/mattpocock/skills",
-      "score": 360809,
+      "score": 362379,
       "meta": {
         "source": "github",
-        "stars": "360,809",
+        "stars": "362,379",
         "language": "Shell",
         "repo": "mattpocock/skills",
         "owner": "mattpocock",
@@ -148,17 +58,35 @@
       }
     },
     {
+      "id": "OpenBMB-VoxCPM",
+      "title": "VoxCPM",
+      "title_zh": "VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "description_zh": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "authors": "OpenBMB",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "score": 46700,
+      "meta": {
+        "source": "github",
+        "stars": "46,700",
+        "language": "Python",
+        "repo": "OpenBMB/VoxCPM",
+        "owner": "OpenBMB",
+        "repoName": "VoxCPM"
+      }
+    },
+    {
       "id": "pbakaus-impeccable",
       "title": "impeccable",
       "title_zh": "impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "description_zh": "编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。",
+      "description_zh": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "authors": "pbakaus",
       "url": "https://github.com/pbakaus/impeccable",
-      "score": 133021,
+      "score": 134001,
       "meta": {
         "source": "github",
-        "stars": "133,021",
+        "stars": "134,001",
         "language": "Rust",
         "repo": "pbakaus/impeccable",
         "owner": "pbakaus",
@@ -166,21 +94,165 @@
       }
     },
     {
-      "id": "HeyPuter-everything",
-      "title": "everything",
-      "title_zh": "everything",
-      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "description_zh": "我们正在从头开始重建和开源世界软件。",
-      "authors": "HeyPuter",
-      "url": "https://github.com/HeyPuter/everything",
-      "score": 17511,
+      "id": "BitterSecurity-Decepticon",
+      "title": "Decepticon",
+      "title_zh": "Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "description_zh": "Autonomous Hacking Agent for Red Team",
+      "authors": "BitterSecurity",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "score": 32090,
       "meta": {
         "source": "github",
-        "stars": "17,511",
+        "stars": "32,090",
+        "language": "Python",
+        "repo": "BitterSecurity/Decepticon",
+        "owner": "BitterSecurity",
+        "repoName": "Decepticon"
+      }
+    },
+    {
+      "id": "infiniflow-ragflow",
+      "title": "ragflow",
+      "title_zh": "ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "description_zh": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "authors": "infiniflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "score": 97206,
+      "meta": {
+        "source": "github",
+        "stars": "97,206",
+        "language": "Go",
+        "repo": "infiniflow/ragflow",
+        "owner": "infiniflow",
+        "repoName": "ragflow"
+      }
+    },
+    {
+      "id": "thisnick-agent-wechat",
+      "title": "agent-wechat",
+      "title_zh": "agent-wechat",
+      "description": "Paused. Updates: thisnick.me/updates",
+      "description_zh": "Paused. Updates: thisnick.me/updates",
+      "authors": "thisnick",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "score": 5776,
+      "meta": {
+        "source": "github",
+        "stars": "5,776",
+        "language": "HTML",
+        "repo": "thisnick/agent-wechat",
+        "owner": "thisnick",
+        "repoName": "agent-wechat"
+      }
+    },
+    {
+      "id": "coreyhaines31-marketingskills",
+      "title": "marketingskills",
+      "title_zh": "marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "description_zh": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "authors": "coreyhaines31",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "score": 69919,
+      "meta": {
+        "source": "github",
+        "stars": "69,919",
         "language": "JavaScript",
-        "repo": "HeyPuter/everything",
-        "owner": "HeyPuter",
-        "repoName": "everything"
+        "repo": "coreyhaines31/marketingskills",
+        "owner": "coreyhaines31",
+        "repoName": "marketingskills"
+      }
+    },
+    {
+      "id": "opendatalab-MinerU",
+      "title": "MinerU",
+      "title_zh": "MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "description_zh": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "authors": "opendatalab",
+      "url": "https://github.com/opendatalab/MinerU",
+      "score": 89715,
+      "meta": {
+        "source": "github",
+        "stars": "89,715",
+        "language": "Python",
+        "repo": "opendatalab/MinerU",
+        "owner": "opendatalab",
+        "repoName": "MinerU"
+      }
+    },
+    {
+      "id": "firecrawl-firecrawl",
+      "title": "firecrawl",
+      "title_zh": "firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "description_zh": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "authors": "firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "score": 226388,
+      "meta": {
+        "source": "github",
+        "stars": "226,388",
+        "language": "TypeScript",
+        "repo": "firecrawl/firecrawl",
+        "owner": "firecrawl",
+        "repoName": "firecrawl"
+      }
+    },
+    {
+      "id": "obra-superpowers",
+      "title": "superpowers",
+      "title_zh": "superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "description_zh": "An agentic skills framework & software development methodology that works.",
+      "authors": "obra",
+      "url": "https://github.com/obra/superpowers",
+      "score": 346125,
+      "meta": {
+        "source": "github",
+        "stars": "346,125",
+        "language": "Shell",
+        "repo": "obra/superpowers",
+        "owner": "obra",
+        "repoName": "superpowers"
+      }
+    },
+    {
+      "id": "physicsdolphin-nv-uefi-unlocker",
+      "title": "nv-uefi-unlocker",
+      "title_zh": "nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "description_zh": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "authors": "physicsdolphin",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "score": 5862,
+      "meta": {
+        "source": "github",
+        "stars": "5,862",
+        "language": "Rust",
+        "repo": "physicsdolphin/nv-uefi-unlocker",
+        "owner": "physicsdolphin",
+        "repoName": "nv-uefi-unlocker"
+      }
+    },
+    {
+      "id": "yushui2022-Moltskin-Browser",
+      "title": "Moltskin-Browser",
+      "title_zh": "Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "description_zh": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "authors": "yushui2022",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "score": 2806,
+      "meta": {
+        "source": "github",
+        "stars": "2,806",
+        "language": "Python",
+        "repo": "yushui2022/Moltskin-Browser",
+        "owner": "yushui2022",
+        "repoName": "Moltskin-Browser"
       }
     },
     {
@@ -188,13 +260,13 @@
       "title": "hermes-agent",
       "title_zh": "hermes-agent",
       "description": "The agent that grows with you",
-      "description_zh": "与您共同成长的代理商",
+      "description_zh": "The agent that grows with you",
       "authors": "NousResearch",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 277515,
+      "score": 278223,
       "meta": {
         "source": "github",
-        "stars": "277,515",
+        "stars": "278,223",
         "language": "Python",
         "repo": "NousResearch/hermes-agent",
         "owner": "NousResearch",
