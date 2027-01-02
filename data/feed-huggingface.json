@@ -1,231 +1,231 @@
 {
   "source": "huggingface",
-  "updatedAt": "2027-01-01T00:55:05.079Z",
+  "updatedAt": "2027-01-02T00:55:17.646Z",
   "count": 15,
   "items": [
     {
-      "id": "2612.36047",
-      "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
-      "title_zh": "pyKMC：自适应动力学蒙特卡罗的模块化框架",
-      "description": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic Monte Carlo (KMC) that builds its event catalog on the fly, without assuming a lattice or a predefined set of mechanisms. Local atomic environments are classified by the topology of their neighbor graphs using NAUTY, so that mechanisms discovered once are reused wherever the same environment recurs. Saddle points are found with the Activation-Relaxation Technique nouveau plugin (pARTn) for LAMMPS, symmetry-equivalent events are generated with the Symmetry Operation Finder, and cataloged events are mapped onto the current configuration with the Iterative Rotations and Assignments algorithm, then refined to capture local elastic distortions. Only events contributing significantly to the total rate are refined, basins of low-barrier states are resolved on the fly with a first-passage-time method, and calculations can be restricted to local active volumes. Event searches and refinements are distributed through an MPI manager-worker scheme, and a strategy-pattern architecture allows algorithms and energy backends to be swapped. We validate pyKMC against MD for vacancy diffusion in Fe and Cu, self-interstitial diffusion in Cu, vacancy clustering in Fe, and vacancy-interstitial recombination in Si, reaching millisecond time scales at a fraction of the computational cost of MD. On a Ni benchmark, pyKMC runs 39 times faster than its predecessor, the kinetic ART.",
-      "description_zh": "热激活过程的原子模拟，例如辐射损伤的退火，必须达到远远超出分子动力学 (MD) 所能达到的时间尺度。我们提出了 pyKMC，这是一个用于自适应非晶格动力学蒙特卡罗 (KMC) 的开源 Python 框架，它可以动态构建其事件目录，而无需假设晶格或一组预定义的机制。使用 NAUTY 按其邻居图的拓扑对本地原子环境进行分类，因此一旦发现的机制就可以在相同环境再次出现的地方重用。使用 LAMMPS 的激活松弛技术新插件 (pARTn) 找到鞍点，使用对称操作查找器生成对称等效事件，并使用迭代旋转和分配算法将编目事件映射到当前配置，然后进行细化��捕获局部弹性扭曲。只有对总速率有显着贡献的事件才会被细化，低势垒状态的盆地会通过首次通过时间方法即时解决，并且计算可以限制在局部活跃体积。事件搜索和细化通过 MPI 管理器-工作器方案进行分布，并且策略模式架构允许交换算法和能源后端。我们针对 MD 中的 Fe 和 Cu 中的空位扩散、Cu 中的自填隙扩散、Fe 中的空位聚类以及 Si 中的空位-间隙复合验证了 pyKMC，达到毫秒级的时间尺度，而其计算成本只是 MD 的一小部分。在 Ni 基准测试中，pyKMC 的运行速度比其前身 Kinetic ART 快 39 倍。",
-      "authors": "Hugo Moison, Liam Smyth, Stephen Kerr, Jake Boudreau, Eugène Sanscartier, Rohit Goswami, Marie-Ève Dussault, Yihang Liu, Md. Mijanur Rahman, T. J. Robotham, Miha Gunde, Kevin P. Boyle, Normand Mousseau, Laurent Karim Béland",
-      "url": "https://huggingface.co/papers/2612.36047",
-      "score": 0,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "0",
-        "paperId": "2612.36047"
-      }
-    },
-    {
-      "id": "2612.33914",
-      "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
-      "title_zh": "用于势能面探索的尺度归一化黎曼描述符度量",
-      "description": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded internal coordinates may fail when bonds break. Here, we present a Riemannian metric obtained by pulling symmetry-invariant descriptors back through their analytic Jacobians, regularized in closed form by Oracle Approximating Shrinkage. Any positive-definite metric preserves every stationary point, its Morse index and the barriers entering adaptive kinetic Monte Carlo. The basins of attraction, and with them the saddle a search reaches, depend on it. On two machine-learned interatomic potentials, Riemannian climbing-image nudged elastic bands reach 52/54 certified index-1 saddles with 0.56x (SOAP) to 0.71x (ACE) the Cartesian force calls, against 12/18 concerted saddles for Cartesian bands. With its hand-off measured in the same metric, off-path climbing-image NEB certifies 18/18. It also serves relaxation and multi-saddle search.",
-      "description_zh": "势能面上的弛豫、路径优化和鞍点搜索采取长度由度量设置的步骤。笛卡尔坐标权重刚性拉伸、软扭转和刚性旋转等，当键断裂时，键合内坐标可能会失败。在这里，我们提出了一种黎曼度量，该度量是通过将对称不变描述符拉回其解析雅克比矩阵而获得的，并通过 Oracle Approximating Shrinkage 以封闭形式进行正则化。任何正定度量都保留每个驻点、其莫尔斯指数以及进入自适应动力学蒙特卡罗的障碍。吸引力盆地以及搜索到达的鞍座都取决于它。在两个机器学习的原子间势上，黎曼攀爬图像推动的弹性带达到了 52/54 认证的指数 1 鞍座，笛卡尔力称为 0.56x (SOAP) 至 0.71x (ACE)，而笛卡尔带的协调鞍座为 12/18。 NEB 的偏离路径攀爬图像以相同的指标测量其交接情况，证明其得分为 18/18。它还提供放松和多鞍搜索。",
-      "authors": "Rohit Goswami",
-      "url": "https://huggingface.co/papers/2612.33914",
-      "score": 0,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "0",
-        "paperId": "2612.33914"
-      }
-    },
-    {
-      "id": "2612.47693",
-      "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
-      "title_zh": "ByteHand：2D 手势估计需要多少字节？",
-      "description": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of learned parameters, the space required to decode the weights and compute a prediction can itself account for a substantial fraction of a small model. We propose ByteHand, a method for 2D hand pose estimation from a single 64 X 64 RGB hand image. ByteHand predicts 21 joint locations under a shared storage budget for code and weights. To represent many hand orientations with few parameters, we reuse each appearance filter across rotations and reflections through circular correlation. We then score fingers individually and refine joint locations in local bone coordinates. On FreiHAND, PCK@0.1 measures the percentage of joints localized within 10% of the crop width. ByteHand scores 33.07% in 1,017 bytes and 55.44% in 16,374 bytes.",
-      "description_zh": "手势估计使用户能够通过手势与智能眼镜等可穿戴设备进行交互。随着越来越多的视觉任务在这些设备上本地运行，每个任务可用的存储空间变得有限。虽然紧凑网络减少了学习参数的数量，但解码权重和计算预测所需的空间本身就可以占小模型的很大一部分。我们提出了 ByteHand，一种根据单个 64 X 64 RGB 手部图像进行 2D 手部姿势估计的方法。 ByteHand 预测在代码和权重的共享存储预算下有 21 个联合位置。为了用很少的参数来表示许多手的方向，我们通过循环相关性在旋转和反射上重复使用每个外观过滤器。然后，我们单独对手指进行评分，并在局部骨骼坐标中细化关节位置。在 FreiHAND 上，PCK@0.1 测量位于作物宽度 10% 范围内的接缝百分比。 ByteHand 在 1,017 字节中得分为 33.07%，在 16,374 字节中得分为 55.44%。",
-      "authors": "Daniel Sungho Jung, Kyoung Mu Lee",
-      "url": "https://huggingface.co/papers/2612.47693",
-      "score": 0,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "0",
-        "paperId": "2612.47693"
-      }
-    },
-    {
-      "id": "2612.49042",
-      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-      "title_zh": "询问还是确认？人类和模拟用户如何回答人工智能代理的澄清问题",
-      "description": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general users, the three shares are 33%, 46% and 21%. We then give a sample of the same questions to LLM-based user simulators. People often leave the menu: they type their own answer or give none. Developers do so in 17% of the sampled questions and general users in 34%. Three Claude models acting as the user do so in at most 4%, even when told how often people do. This accounts for most of their surplus of first options. Once on the menu, Claude Opus 5.6 takes the first option about as often as people. The assistant bias of simulated users looks like siding with the agent, but it is mostly a user who never walks away. Asked for probabilities instead of an answer, Opus predicts which option a person will take better than fixed answer rates do. When an agent asks several questions at once, people mostly leave or keep the menu for all of them. A user simulator should therefore decide about the menu first, mostly once for all questions asked together, and only then choose options. The probabilities also rank an agent's interruptions by how likely a different answer is. Skipping the lowest-ranked quarter keeps 91% (developers) and 85% (general users) of those with a different answer. Evaluations with simulated users should report two baselines that need no model: the first-option rule and fixed answer rates.",
-      "description_zh": "当请求未明确指定时，基于大型语言模型 (LLM) 构建的人工智能代理会停止提出澄清问题。通常问题是多项选择菜单。代理自己编写选项，通常将其最喜欢的选项放在第一位，并可能将其标记为推荐。那么agent是询问还是确认呢？我们研究了特工在 SWE-chat 和 Agent Arena 两个公共日志中向 3,000 多人提出的 21,289 个此类问题的答案。在 59% 的问题中，与编码代理合作的开发人员会选择代理的第一个选项。 31% 的人回答了其他问题，剩下 10% 的人没有回答。对于一般用户来说，这三者的份额分别是33%、46%和21%。然后，我们向基于 LLM 的用户模拟器提供相同问题的样本。人们经常离开菜单：他们输入自己的答案或不给出任何答案。开发人员在 17% 的抽样问题中这样做，而普通用户则在 34% 中这样做。即使被告知人们这样做的频率，扮演用户的三个 Claude 模型最多也有 4% 会这样做。这解释了他���第一选择的大部分盈余。一旦出现在菜单上，Claude Opus 5.6 就会像人们一样频繁地选择第一个选项。模拟用户的助理偏向看起来像是站在代理一边，但实际上大多是一个永远不会走开的用户。当被问及概率而不是答案时，Opus 会比固定答案率更好地预测一个人会采取哪个选项。当客服人员同时问几个问题时，人们大多会留下或保留所有问题的菜单。因此，用户模拟器应该首先决定菜单，通常是针对一起提出的所有问题决定一次，然后才选择选项。概率还根据不同答案的可能性对座席的打扰进行排名。跳过排名最低的季度，91%（开发人员）和 85%（普通用户）的人会有不同的答案。对模拟用户的评估应报告两个不需要模型的基线：第一选项规则和固定答案率。",
-      "authors": "Zihan Chen, Di Zhu, Zixuan Li, Lei Nico Zheng",
-      "url": "https://huggingface.co/papers/2612.49042",
-      "score": 0,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "0",
-        "paperId": "2612.49042"
-      }
-    },
-    {
-      "id": "2612.29415",
-      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-      "title_zh": "DuplexKV：理解和学习全双工语音模型中的 KV 缓存驱逐",
-      "description": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belongs to the user or to the agent. Eviction under a budget can also leave the model taking the turn while the reply loses its content, a failure that the next-token loss tracks poorly because the loss scores a given reply token by token rather than the reply that the model generates under eviction. We propose DuplexKV, a lightweight L_0-Gate trained jointly with the backbone under a fixed cache budget with an L_0-regularized objective and combined with attention and recency at inference, together with Judged Eviction Tuning (JET), which tunes the gate on an LLM judge's verdicts about the replies the model generates. On the user interruption task of Full-Duplex-Bench, DuplexKV with JET attains the highest judge score among prior eviction policies on both backbones even at small budgets, responding to almost every interruption, and its advantage grows as conversations become longer.",
-      "description_zh": "全双工口语对话模型同时听和说，两个说话者的每个音频帧都会将键值状态附加到缓存中，因此其内存会随着会话时间的流逝而增长，即使在静音期间也是如此，而不仅仅是随着交换的语音量而增长。我们首先分析该缓存在两个全双工模型 MiniCPM-o 4.5 和 Raon-SpeechChat 上的保存情况。丢失代币的成本不仅取决于其新近度和累积的关注度，还取决于其内容以及代币属于用户还是代理。预算下的驱逐还可能导致模型在回复丢失其内容时轮流进行，这是下一个令牌丢失跟踪效果不佳的故障，因为损失按令牌对给定回复令牌进行评分，而不是模型在驱逐下生成的回复��我们提出了 DuplexKV，一种轻量级的 L_0-Gate，在固定缓存预算下与主干网络联合训练，具有 L_0 正则化目标，并结合推理时的注意力和新近度，以及判断驱逐调整 (JET)，它根据 LLM 法官对模型生成的回复的判决来调整门。在 Full-Duplex-Bench 的用户中断任务上，即使预算很小，带有 JET 的 DuplexKV 在两个主干上的先前驱逐策略中也获得了最高的判断分数，几乎响应了每次中断，并且随着会话时间的延长，其优势越来越大。",
-      "authors": "Jungwon Choi, Saehoon Kim, Byungseok Roh, Juho Lee",
-      "url": "https://huggingface.co/papers/2612.29415",
-      "score": 0,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "0",
-        "paperId": "2612.29415"
-      }
-    },
-    {
-      "id": "2612.44631",
-      "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
-      "title_zh": "使用 MISP 分析外国信息操纵和干扰 (FIMI) 以及虚假信息",
-      "description": "This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation. Evidence that a message circulated may tell us little about who coordinated its spread or what effect it had. The MISP standard lets analysts record these as separate questions and link each assessment to the evidence that supports or challenges it. Recent additions to MISP and its data libraries support this work from initial collection through review, correction and sharing with partners. We map guidance from the European External Action Service to MISP records and illustrate their use with examples from the Mueller report and VIGINUM's investigation of Rokh Solis. In a fictional case, we test whether a partner can trace a correction back to the original assessment and a reviewer's objection. In MISP 3.0.2, the Event JSON export preserved both source links and the link to the original assessment. The tested STIX 2.1 conversion lost all three. These results show why analysts need to check that recipients can reconstruct the reasoning behind a shared assessment.",
-      "description_zh": "本文展示了分析人员如何使用开源威胁情报平台 MISP 来调查外国信息操纵和干扰 (FIMI) 以及虚假信息。一条消息传播的证据可能无法告诉我们是谁协调了该消息的传播或它产生了什么影响。 MISP 标准允许分析师将这些记录为单独的问题，并将每个评估与支持或质疑它的证据联系起来。 MISP 及其数据库的最新新增内容支持这项工作，从最初的收集到审查、更正以及与合作伙伴共享。我们将欧洲对外行动服务局的指导映射到 MISP 记录，并通过 Mueller 报告和 VIGINUM 对 Rokh Solis 的调查中的示例说明其用途。在一个虚构的案例中，我们测试合作伙伴是否可以追溯到原始评估和审阅者的反对意见的更正。在 MISP 3.0.2 中，事件 JSON 导出保留了源链接和原始评估的链接。测试的 STIX 2.1 转换丢失了所有三个。这些结果说明了为什么分析师需要检查接收者是否能够重建共享评估背后的推理。",
-      "authors": "Alexandre Dulaunoy, Cédric Bonhomme",
-      "url": "https://huggingface.co/papers/2612.44631",
-      "score": 0,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "0",
-        "paperId": "2612.44631"
-      }
-    },
-    {
-      "id": "2612.46643",
-      "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
-      "title_zh": "VividWorld：可探索和动态 3D 世界的代理生成",
-      "description": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency across viewpoints and time through persistent geometry and motion, while remaining editable and extensible. Although spatial layout, asset modeling, and animation traditionally require substantial manual effort, recent advances in large multimodal models enable agents to automate these processes by operating 3D tools and inspecting rendered results. In this paper, we present VividWorld, a multi-agent framework for constructing freely explorable dynamic 3D worlds from a single text prompt. A planner agent first conducts subject-specific research and develops a shared world specification encompassing scene composition, navigable regions, visual quality requirements, and dynamic behaviors. To promote visual completeness throughout the navigable space, the framework allocates modeling detail according to asset visibility from reachable viewpoints. Guided by this specification and predefined reference designs, builder agents model and animate assets to promote spatial and temporal coherence. Independent reviewer agents evaluate rendered views, traversal sequences, and motion clips sampled throughout the navigable space, while a supervisor agent oversees the construction process and directs revisions based on their feedback. The resulting worlds can be freely explored, edited, and extended.",
-      "description_zh": "从文本生成可自由探索的动态世界需要长期的时空一致性。视频世界模型直接合成视觉观察结果，使得在长时间探索和反复重访时很难保持这种一致性。显式 3D 表示通过持久的几何图形和运动自然地支持跨视点和时间的一致性，同时保持可编辑和可扩展。尽管空间布局、资产建模和动画传统上需要大量的手动工作，但大型多模式模型的最新进展使代理能够通过操作 3D 工具和检查渲染结果来自动化这些过程。在本文中，我们提出了 VividWorld，一个多智能体框架，用于根据单个文本提示构建可自由探索的动态 3D 世界。规划代理首先进行特定主题的研究，并开发一个共享的世界规范，包括场景构成、可导航区域、视觉质量要求和动态行为。为了提高整个可导航空间的视觉完整性，该框架根据可到达视点的资产可见性来分配建模细节。在此规范和预定义参考设计的指导下，构建器代理对资产进行建模和动画处理，以促进空间和时间的一致性。独立审阅代理评估渲染视图、遍历序列和在整个可导航空间中采样的运动剪辑，而主管代理则监督构建过程并根据他们的反馈指导修改。由此产生的世界可以自由探索、编辑和扩展。",
-      "authors": "Zhengyuan Lin, Xiaojie Xu, Zhen Li, Yufei Zheng, Runyi Li, Yonghao Yu, Gongxuan Wang, Zian Meng, Yuanyang Yin, Chuanhao Li, Kaipeng Zhang",
-      "url": "https://huggingface.co/papers/2612.46643",
-      "score": 2,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "2",
-        "paperId": "2612.46643"
-      }
-    },
-    {
-      "id": "2612.41457",
-      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
-      "title_zh": "重新思考基础模型时代的场景图：从视觉关系到世界状态抽象",
-      "description": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey examines that question for scene graphs extracted at test time to reason or act, and for those used in training. We study scene graphs of images, text, videos, 3D scenes, and 4D sequences, how they represent space and time, and how they support downstream tasks. For each task, we ask whether a scene graph keeps all the information that the task needs, which we call state sufficiency, and how far published experiments show it. For construction, foundation models supply the vocabulary and the commonsense knowledge, whereas associating entities across observations and updating their states remain open. For use, controlled comparisons show that scene graphs contribute to retrieval, question answering, generation, and simulated navigation, and in the few studies that test it, a model that reads the scene graph alone scores lower than one that reads the raw input. The object states that manipulation needs come mostly from annotation or simulators, and no system yet learns to predict how a scene graph that it estimates itself changes under its own actions. For evaluation, existing metrics measure agreement with sparse annotation, and no standard protocol tests consistency across views or the correctness of updates. We conclude that explicit scene graphs remain worth maintaining for content that has to be checked independently of a foundation model, queried over time, edited, or reused across tasks.",
-      "description_zh": "引入场景图来描述图像中的对象以及它们之间的关系。此后，研究人员将它们扩展到从多个角度观察的环境、随时间变化的场景以及具体代理计划和行动的状态。多模态基础模型经过训练可以在没有显式场景图的情况下回答有关对象、其属性及其关系的问题，因此何时值得构建显式场景图并不明显。这项调查检查了在测试时提取的用于推理或行动的场景图以及训练中使用的场景图的问题。我们研究图像、文本、视频、3D 场景和 4D ���列的场景图，它们如何表示空间和时间，以及它们如何支持下游任务。对于每个任务，我们都会询问场景图是否保留了任务所需的所有信息（我们称之为状态充分性），以及已发表的实验表明了这一点。对于构建而言，基础模型提供词汇和常识知识，而跨观察关联实体并更新其状态仍然保持开放。对于使用而言，受控比较表明场景图有助于检索、问答、生成和模拟导航，并且在测试它的少数研究中，单独读取场景图的模型得分低于读取原始输入的模型。该对象指出，操作需求主要来自注释或模拟器，并且还没有系统学会预测它估计的场景图在其自身动作下如何变化。对于评估，现有指标衡量与稀疏注释的一致性，并且没有标准协议测试视图之间的一致性或更新的正确性。我们的结论是，对于必须独立于基础模型进行检查、随时间查询、编辑或跨任务重用的内容，显式场景图仍然值得维护。",
-      "authors": "Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai, Ranjay Krishna, Hao Fei",
-      "url": "https://huggingface.co/papers/2612.41457",
-      "score": 4,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "4",
-        "paperId": "2612.41457"
-      }
-    },
-    {
-      "id": "2612.49053",
-      "title": "Image Generation Is Not Pixel Reconstruction",
-      "title_zh": "图像生成不是像素重建",
-      "description": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unspecified allows a generative prior to operate on a coarser representation, reducing the number of tokens processed at each sampling step. How much spatial structure should a prior supply for a stochastic decoder to render diverse, scene-consistent images in one forward pass? Guided by the principle generate the scene, then render the details, we introduce GiR (Generative image Rendering), which leverages a single frozen visual encoder in two complementary roles. Its global token and average-pooled final features define a compact scene state modeled by an independently trained State Prior via Flow Matching. Its unpooled intermediate features supervise a one-pass stochastic Generative Renderer through a feature-space Energy Score, encouraging diverse realizations from a single reference photograph per state. On ImageNet-256, finer spatial grids improve rendering FID on encoded states, yet a coarse 4 * 4 grid achieves the best end-to-end generation FID among the grids tested. This finding suggests that a generative prior can benefit from leaving fine details to the renderer. With this compact representation, GiR-B achieves 2.31 FID using approximately one-fifth the FLOPs of an SD-VAE decoding pass alone. With the State Prior frozen, four epochs of renderer fine-tuning yield 2.02 FID on ImageNet-512. Project page: https://kamwoh.github.io/gir",
-      "description_zh": "大多数潜在图像生成器都会为像素重建学习模型表示，从而保留图像特定的精细细节。然而图像生成并不是像素重建，因为一旦建立了全局场景结构，这些细节的许多实现仍然是合理的。不指定精细细节允许生成器先对较粗略的表示进行操作，从而减少每个采样步骤处理的标记数量。为随机解码器提供多少空间结构才能在一次前向传递中渲染多样化的、场景一致的图像？在生成场景，然后渲染细节的原则的指导下，我们引入了 GiR（生成图像渲染），它利���单个冻结视觉编码器来发挥两个互补的作用。其全局令牌和平均池最终特征定义了一个紧凑的场景状态，该状态由独立训练的状态先验通过流匹配建模。其未池化的中间特征通过特征空间能量分数监督单通道随机生成渲染器，鼓励每个状态的单个参考照片实现不同的实现。在 ImageNet-256 上，更精细的空间网格可改善编码状态上的渲染 FID，而粗略的 4 * 4 网格可在测试的网格中实现最佳的端到端生成 FID。这一发现表明，将精细细节留给渲染器可以使生成先验受益。通过这种紧凑的表示，GiR-B 仅使用 SD-VAE 解码过程的大约五分之一的 FLOP 即可实现 2.31 FID。在状态先验冻结的情况下，渲染器微调的四个纪元在 ImageNet-512 上产生 2.02 FID。项目页面：https://kamwoh.github.io/gir",
-      "authors": "Kam Woh Ng, Zhong Ken Hew, Chee Seng Chan",
-      "url": "https://huggingface.co/papers/2612.49053",
-      "score": 2,
-      "meta": {
-        "source": "huggingface",
-        "upvotes": "2",
-        "paperId": "2612.49053"
-      }
-    },
-    {
-      "id": "2612.35352",
-      "title": "RoboVIF: Do Robots Follow What They Are Shown?",
-      "title_zh": "RoboVIF：机器人会遵循所显示的内容吗？",
-      "description": "A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words. We formally study visual instruction following (VIF): inferring the task requirements conveyed by a visual demonstration and fulfilling them in the agent's own environment. A robot can complete a familiar task without following the demonstration at all. The real test is whether changing the demonstration changes its behavior as intended---and whether that intent survives a change of scene. This calls for a benchmark that systematically varies both visual instructions and execution environments. We therefore introduce RoboVIF, a benchmark designed to put these abilities to the test across diverse robotic manipulation tasks. RoboVIF covers 22 robotic manipulation families of tasks, with over 10M distinct missions. By design, we pair each execution environment with multiple distinct visual instructions that specify different missions, so RoboVIF tests whether a policy follows the specified intent rather than relying on environment cues. RoboVIF also enables the robotics community to separately evaluate generalization to unseen environments and to missions not encountered during training. With evaluations of representative robot policies, RoboVIF provides the community with a shared testbed for advancing visual instruction following toward more general embodied intelligence.",
-      "description_zh": "演示可以传达要做什么以及如何做，包括难以用语言表达的空间和程序细节。我们正式研究视觉指令跟随（VIF）：推断通过视觉演示传达的任务要求并在代理自己的环境中实现它们。机器人无需遵循演示即可完成熟悉的任务。真正的考验是改变演示是否会改变其预期行为，以及该意图是否能够在场景变化后继续存在。这就需要一个能够系统地改变视觉指令和执行环境的基准。因此，我们推出了 RoboVIF，这是一个基准测试，旨在在不同的机器人操作任务中测试这些能力。 RoboVIF 涵盖 22 个机器人操作任务系列，具有超过 1000 万个不同的任务。根据设计，我们将每个执行环境与指定不同任务的多个不同的视觉指令配对，因此 RoboVIF 测试策略是否遵循指定的意图，而不是依赖环境提示。 RoboVIF 还使机器人社区能够单独评估对未见过的环境和训练期间未遇到的任务的泛化能力。���过对代表性机器人策略的评估，RoboVIF 为社区提供了一个共享测试平台，用于推进视觉指令向更通用的具体智能发展。",
-      "authors": "Yuyang Liu, Xueguang Lyu, Yang Gao",
-      "url": "https://huggingface.co/papers/2612.35352",
+      "id": "2612.49288",
+      "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+      "title_zh": "MatDuet：从生成视频模型中提取代理程序材料",
+      "description": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and continuous parameter fitting. We introduce MatDuet, which generates executable procedural shader programs from an image of a material and/or a text prompt. In our full pipeline, a finetuned video generator acts as a \"virtual gonioreflectometer\", converting the image or text prompt into an 81-frame sequence under prescribed illuminations and viewpoints. From this sequence, we select six frontal relightings and six oblique views that instantiate a plausible target material. MatDuet then alternates discrete and continuous optimization. A coding agent writes an executable Blender program and declares its continuous parameters, which a differentiable renderer fits to the virtual gonioreflectometer relightings while holding the program fixed. The resulting program, its rendered images, matching scores, and visual critique are fed back to the coding agent, allowing fitting residuals to guide subsequent program revisions. The output is resolution-independent Blender source code whose structure and parameters remain available for rendering and editing. Across synthetic materials, authored Blender and Substance materials, and real photographs, MatDuet reduces LPIPS by 9.3-26.1% relative to the strongest baseline on each dataset. Ablations analyze input augmentation, agentic search, differentiable refinement, and test-time scaling. Our code, data, and additional results are available at https://matduet-agent.github.io/.",
+      "description_zh": "程序材质是可编辑的程序，可以以任意分辨率生成表面外观，但创作它们需要大量的专业知识。自动生成它们是一个具有挑战性的问题，涉及离散程序设计和连续参数拟合。我们引入了 MatDuet，它可以根据材质图像和/或文本提示生成可执行的程序着色器程序。在我们的完整流程中，经过微调的视频生成器充当“虚拟测角反射计”，在规定的照明和视点下将图像或文本提示转换为 81 帧序列。从这个序列中，我们选择六个正面重新���明和六个倾斜视图来实例化合理的目标材料。然后 MatDuet 交替进行离散优化和连续优化。编码代理编写可执行的 Blender 程序并声明其连续参数，可微渲染器将其适合虚拟测角反射计重新照明，同时保持程序固定。生成的程序、其渲染图像、匹配分数和视觉评论会反馈给编码代理，从而允许拟合残差来指导后续程序修订。输出是与分辨率无关的 Blender 源代码，其结构和参数仍然可用于渲染和编辑。在合成材料、创作的 Blender 和 Substance 材料以及真实照片中，相对于每个数据集的最强基线，MatDuet 将 LPIPS 降低了 9.3-26.1%。消融分析输入增强、代理搜索、可微细化和测试时间缩放。我们的代码、数据和其他结果可在 https://matduet-agent.github.io/ 上获取。",
+      "authors": "Chong Zeng, Xuanda Yang, Lvmin Zhang, Miloš Hašan, Maneesh Agrawala",
+      "url": "https://huggingface.co/papers/2612.49288",
       "score": 1,
       "meta": {
         "source": "huggingface",
         "upvotes": "1",
-        "paperId": "2612.35352"
+        "paperId": "2612.49288"
       }
     },
     {
-      "id": "2611.02440",
-      "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
-      "title_zh": "从 Wild Vibe 编码会议中收获 SWE 基准",
-      "description": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring true task boundaries. We present SessionFarmer, an automated framework that harvests wild coding sessions into self-contained, executable software engineering (SWE) tasks. SessionFarmer aligns dialogues with commit history to consolidate related interactions into goal-centered work episodes, recovering each task's specification and execution environment. To ensure reliable evaluation, it pairs code-quality rubrics with unit tests refined through closed-loop calibration. With SessionFarmer, we construct CropChat (242 tasks across 61 public repositories) and CropEnterprise from proprietary enterprise logs. Controlled experiments and expert audits confirm that episode-level consolidation and test calibration yield faithful, non-redundant tasks and reliable verifiers. Across 12 model-harness configurations on CropChat, even the strongest setup reaches only 39.3% Pass@1, with performance sensitive to harness choice and rollout variance.",
-      "description_zh": "开发团队需要来自自己的存储库和工作流程的可重复任务来评估编码代理。虽然对话式开发人员与代理协作（“氛围编码”）留下了大量的交互日志，但这些原始记录在回合和会话中都是嘈杂且碎片化的，模糊了真正的任务边界。我们推出了 SessionFarmer，这是一个自动化框架，可将狂野的编码会话转化为独立的、可执行的软件工程 (SWE) 任务。 SessionFarmer 将对话与提交历史记录结合起来，将相关交互整合到以目标为中心的工作片段中，恢复每个任务的规范和执行环境。为了确保可靠的评估，它将代码质量的标准与通过闭环校准改进的单元测试配对。借助 SessionFarmer，我们根据专有企业日志构建 CropChat（跨 61 个公共存储库的 242 项任务）和 CropEnterprise。受控实验和专家审核证实，情节级整合和测试校准可以产生忠实、非冗余的任务和可靠的验证者。在 CropChat 上的 12 种模型线束配置中，即使是最强大的设置也只能达到 39.3% Pass@1，且性能对线束选择和推出差异很敏感。",
-      "authors": "Ao Lu, Yuanhao Zeng, Shaocheng Lan, Sijie Xu, Jiacheng Bao, Kuang Yan, Heng Lin, Kan Ren",
-      "url": "https://huggingface.co/papers/2611.02440",
-      "score": 5,
+      "id": "2612.41929",
+      "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+      "title_zh": "ACGaussian：3D 高斯泼溅的图集压缩对象语义",
+      "description": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, whereas generic vector codecs ignore the 3D structure shared by feature rows. In this paper, we develop ACGaussian, a post-hoc codec that reconstructs a semantic vector for every original Gaussian while leaving the geometry and downstream rendering interface unchanged. Concretely, we design a regional sharing strategy that exploits training-view mask proposals and alpha contributions to identify 3D shared regions. Concurrently, an independent pointwise autoencoder is employed to project source features into a low-dimensional latent space. Afterwards, we develop a semantic- and render-aware rate-distortion optimization to construct a structured dictionary comprising shared bases, assignment indices, and residual codewords for efficient compression. Unlike conventional generic vector codecs, our sharing strategy is constrained by both 3D adjacency and mask proposal support, thereby ensuring semantic consistency. Experiments on 3D-OVS show that our method reduces a lifted 3DGS carrier from 625.9 to 0.8 MB while retaining an mIoU of 86.2, compared with 86.7 for the source field.",
+      "description_zh": "语义 3D 高斯分布 (3DGS) 将高维特征附加到高斯基元，但也带来了严峻的挑战，例如过多的存储开销和有限的传输带宽。现有的紧致场方法通常会重新设计场构造，而通用矢量编解码器则忽略特征行共享的 3D 结构。在本文中，我们开发了ACGaussian，一种事后编解码器，它为每个原始高斯重建语义向量，同时保持几何和下游渲染接口不变。具体来说，我们设计了一个区域共享策略，利用训练视图掩模提案和 alpha 贡献来识别 3D 共享区域。同时，采用独立的逐点自动编码器将源特征投影到低维潜在空间中。之后，我们开发了语义和渲染感知的率失真优化，以构建一个包含共享库、分配索引和剩余码字的结构化字典，以实现高效压缩。与传统的通用矢量编解码器不同，我们的共享策略受到 3D 邻接和掩模提议支持的约束，从而确保语义一致性。 3D-OVS 实验表明，我们的方法将提升的 3DGS 载波从 625.9 MB 减少到 0.8 MB，同时保留 mIoU 为 86.2，而源场的 mIoU 为 86.7。",
+      "authors": "Xu Wang, Haojie Chen, Lingzhuo Liu, Qiudan Zhang, Yun Zhang",
+      "url": "https://huggingface.co/papers/2612.41929",
+      "score": 0,
       "meta": {
         "source": "huggingface",
-        "upvotes": "5",
-        "paperId": "2611.02440"
+        "upvotes": "0",
+        "paperId": "2612.41929"
       }
     },
     {
-      "id": "2612.47699",
-      "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
-      "title_zh": "多模态智能的数据基础：第 2 部分：为预训练和训练中构建语音、视听和具体数据",
-      "description": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked. Fifteen overview tables list 287 resource entries, counting a resource once in each category where it appears. A caption may identify a sound without locating its source. A simulator can check a spatial answer against saved state without showing that a physical robot can execute the action. The comparison traces which recordings and annotations pass between datasets: new labels do not remove overlap with a test recording, and common tools do not imply shared audio. These distinctions guide the choice of evaluation splits, the interpretation of redistribution terms and comparisons of training exposure across recordings and trajectories.",
-      "description_zh": "文字记录记录了所说内容，但可能无法识别说话者的身份。如果没有坐标系，机器人的动作可能会不明确。这项调查通过询问每个样本保留了什么、模型预测什么以及如何检查目标来比较预训练和训练中期的语音、视听和具体数据。十五个概览表列出了 287 个资源条目，在每个出现的类别中对资源计数一次。标题可以识别声音而不定位其来源。模拟器可以根据保存的状态检查空间答案，而无需显示物理机器人可以执行该动作。比较跟踪录音和注释在数据集之间传递：新标签不会消除与测试录音的重叠，通用工具并不意味着共享音频。这些区别指导了评估划分的选择、重新分配术语的解释以及跨记录和轨迹的训练暴露的比较。",
-      "authors": "Di Yin, Junru Lu, Xinyi Dai, Lingfeng Qiao, Yunjia Xi, Qinglong Zhang, Yun Liu, Haoyu Cao, Zhijun Chen",
-      "url": "https://huggingface.co/papers/2612.47699",
-      "score": 4,
+      "id": "2612.48018",
+      "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+      "title_zh": "记忆可能导致遗忘，而且应该：检索引起的对LLM主动干扰的抑制",
+      "description": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing memories that it brings up. We turn this principle into retrieval-induced inhibition (RII), a change to the attention of a trained model that needs no further training and no labels. Some attention heads look back at what followed the current words when they last appeared. While the model reads, RII records what these heads look at, and then lowers later attention to it. When every key in a list is updated 24 times, accuracy rises from 0.017 to 0.733 for Qwen2.5-7B and from 0.457 to 0.664 for Qwen2.5-72B. On questions about revised facts, RII improves ten of fourteen models, by up to 0.48. The gains extend to paraphrased updates and to benchmarks made by others, and exceed those of published training-free methods. The cost falls on valid facts that resemble the changed ones. A check without labels warns of models in which RII would also inhibit current values. Code: https://github.com/AryaFayyazi/RII.",
+      "description_zh": "当文本中的事实发生变化时，语言模型应该给出最新值，但它通常给出旧值。事实改变得越频繁，这种主动干预就变得越糟糕，而提示几乎没有什么帮助。人类的记忆有一个补救办法：检索一个记忆会抑制它所带来的竞争记忆。我们将这一原理转化为检索诱导抑制（RII），即对经过训练的模型进行注意力的改变，无需进一步训练，也无需标签。一些注意力头会回顾当前单词最后一次出现时的内容。当模型读取时，RII 会记录这些头看到的内容，然后降低对它的关注。当列表中的每个键更新 24 次时，Qwen2.5-7B 的准确度从 0.017 上升到 0.733，Qwen2.5-72B 的准确度从 0.457 上升到 0.664。在有关修正事实的问题上，RII 改进了 14 个模型中的 10 个，最高可达 0.48。这些收益延伸到释义更新和其他人制定的基准，并且超过了已发布的免培训方法的收益。成本取决于与已更改的事实类似的有效事实。没有标签的检查会警告 RII 也会抑制当前值的模型。代码：https://github.com/AryaFayyazi/RII。",
+      "authors": "Arya Fayyazi, Saeid Shokoufa, Seyedarmin Azizi, Erfan Baghaei Portaghloo, Mehdi Kamal, Massoud Pedram",
+      "url": "https://huggingface.co/papers/2612.48018",
+      "score": 0,
       "meta": {
         "source": "huggingface",
-        "upvotes": "4",
-        "paperId": "2612.47699"
+        "upvotes": "0",
+        "paperId": "2612.48018"
       }
     },
     {
-      "id": "2612.39124",
-      "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
-      "title_zh": "多模态智能的数据基础：第 1 部分为预训练和训练中构建文本和视觉数据",
-      "description": "Training corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain its values but lose their units. Keeping a search result in an agent's context does not require training the model to predict that result. We survey how such decisions shape text and visual data for pretraining and mid-training, including continued pretraining and annealing. For text, we examine web pages, specialist documents, books, code, and synthetic corpora, followed by multilingual alignment, long-context examples, and interaction trajectories. For vision, we trace how interleaved documents and videos are collected and how captions, spatial annotations, and multi-image tasks are derived from them. Within each category, we distinguish reuse of source material from reuse of methods, reconstruct the common processing steps, and compare the targets and verification procedures of individual datasets. These distinctions clarify what corpus statistics alone cannot establish: whether synthetic text adds independent evidence, whether evaluation data have been excluded, which material can be redistributed, and the model's exposure to each modality.",
-      "description_zh": "来自相同来源的训练语料库可以提供不同的监督。将表格提取为散文可能会保留其值，但会丢失其单位。将搜索结果保留在代理的上下文中不需要训练模型来预测该结果。我们调查了此类决策如何塑造预训练和训练中期的文本和视觉数据，包括持续的预训练和退火。对于文本，我们检查网页、专业文档、书籍、代码和合成语料库，然后进行多语言对齐、长上下文示例和交互轨迹。对于视���，我们追踪交错的文档和视频是如何收集的，以及如何从中派生出标题、空间注释和多图像任务。在每个类别中，我们区分源材料的重用和方法的重用，重建常见的处理步骤，并比较各个数据集的目标和验证程序。这些区别澄清了仅靠语料库统计无法确定的内容：合成文本是否添加了独立证据、评估数据是否已被排除、哪些材料可以重新分配以及模型对每种模态的暴露程度。",
-      "authors": "Di Yin, Junru Lu, Xinyi Dai, Lingfeng Qiao, Yunjia Xi, Qinglong Zhang, Yun Liu, Zhijun Chen",
-      "url": "https://huggingface.co/papers/2612.39124",
-      "score": 8,
+      "id": "2612.49973",
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "title_zh": "ABForge：推进LLM实验推理从验证目标到受控消融设计",
+      "description": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that sees only the task input drafts an answer, and an auditor that sees the full paper critiques it. We train Qwen-3-8B on these traces with SFT and then GRPO with task-specific rewards, yielding ABForge-8B. To evaluate both tasks, we introduce Ablation-Eval, a benchmark of 1,000 expert-annotated instances with target-specific rubrics. On a 200-instance evaluation subset, ABForge-8B improves objective identification from 45.8 to 59.2 and experiment synthesis from 51.8 to 67.8, outperforming all evaluated open-source models released before it, including much larger ones. It also improves over the base model on the external AbGen and AblationBench benchmarks. Removing the audit loop lowers experiment synthesis by 10.3 points. These results point to paper-grounded post-training as a path toward LLMs that design reliable experiments.",
+      "description_zh": "消融研究测试方法的哪些组成部分对其结果负责。设计一个需要两个决定：测试什么，以及如何通过仅改变目标因素的受控比较来测试它。我们将这些决策制定为两项任务：消融目标识别和消融实验综合，并提出 ABForge，这是这两项任务的后培训框架。 ABForge 从论文中重建完整的消融规范，恢复消融部分遗漏的基线和协议，并通过审核循环综合推理痕迹：仅看到任务输入的生成器起草答案，看到完整论文的审核员对其进行批评。我们使用 SFT 在这些轨迹上训练 Qwen-3-8B，然后使用特定任务奖励的 GRPO 训练，产生 ABForge-8B。为了评估这两项任务，我们引入了 Ablation-Eval，这是一个由 1000 个专家注释的实例组成的基准，具有特定目标的评价标准。在 200 个实例的评估子集中，ABForge-8B 将客观识别从 45.8 提高到 59.2，实验综合从 51.8 提高到 67.8，优于之前发布的所有评估的开源模型，包括更大的模型。它还改进了外部 AbGen 和 AblationBench 基准的基本模型。删除审核循环会使实验综合降低 10.3 个点。这些结果表明，以论文为基础的后期培训是通往设计可靠实验的LLM的一条途径。",
+      "authors": "Cai Xu, Zheyuan Yang, Yilun Zhao",
+      "url": "https://huggingface.co/papers/2612.49973",
+      "score": 21,
       "meta": {
         "source": "huggingface",
-        "upvotes": "8",
-        "paperId": "2612.39124"
+        "upvotes": "21",
+        "paperId": "2612.49973"
       }
     },
     {
-      "id": "2612.46094",
-      "title": "Weight-Space Programming as Compilation",
-      "title_zh": "作为编译的权重空间编程",
-      "description": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduce wsp-compiler, an open-source framework for deterministic weight-space programming that separates writing readable Python logic from generating PyTorch weights, using neither gradient descent nor LLM-written floats. From a compilation perspective, the main WSP tasks reduce to simple deterministic operations: splicing, fingerprinting, AST lowering, and pruning. On eight WeightBench tasks, wsp-compiler reaches a 0.962 mean score with zero interference and zero forward passes, outperforming frontier LLM baselines, while matching or exceeding prior baselines across six control and game benchmarks. Beyond existing benchmarks, the compiler produces formally verified looped Transformers (including exact A* search, plain Python programs, and a 3-layer RISC CPU) whose compiled FFN rules can be symbolically decompiled back into readable form. It further bridges compilation with gradient-based learning in both directions: backpropagating through frozen compiled planners so a small vision network learns obstacles and terrain without terrain labels, and compiling nonlinear backpropagation with momentum itself into a frozen Transformer's forward pass. Finally, extending splicing to a pretrained LLM (Qwen2.5-0.5B) yields a single-neuron safety LoRA that refuses 99% of unseen biosecurity prompts while leaving normal text generation intact.",
-      "description_zh": "最近关于权重空间编程（WSP）的工作要求前沿LLM直接读取、编辑或编写神经网络权重，就像它们是代码一样。由于这依赖于反复推出的闭源模型，因此该过程不透明、昂贵，并且没有正式的保证。我们引入了 wsp-compiler，这是一个用于确定性权重空间编程的开源框架，它将编写可读的 Python 逻辑与生成 PyTorch 权重分开，既不使用梯度下降，也不使用 LLM 编写的浮点数。从编译的角度来看，主要的 WSP 任务简化为简单的确定性操作：拼接、指纹识别、AST 降低和修剪。在 8 个 WeightBench 任务中，wsp-compiler 在零干扰和零前向传递的情况下达到了 0.962 的平均分数，优于前沿 LLM 基线，同时在六个控制和游戏基准中匹配或超过之前的基线。除了现有的基准之外，编译器还生成经过正式验证的循环 Transformer（包括精确的 A* 搜索、纯 Python 程序和 3 层 RISC CPU），其编译的 FFN 规则可以符号方式反编译回可读形式。它进一步在两个方向上将编译与基于梯度的学习联系起来：通过冻结的编译规划器进行反向传播，以便小型视觉网络在没有地形标签的情况下学习障碍物和地形，并将具有动量本身的非线性反向传播编译到冻结的 Transformer 的前向传递中。最后，将剪接扩展到预训练的 LLM (Qwen2.5-0.5B) 会产生单神经元安全 LoRA，它拒绝 99% 的看不见的生物安全提示，同时保持正常文本生成完好无损。",
-      "authors": "Ahmed Bahloul",
-      "url": "https://huggingface.co/papers/2612.46094",
-      "score": 4,
+      "id": "2612.39189",
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "title_zh": "MetaEnv：学习构建原生代理世界",
+      "description": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared human-centered conventions to motivate experience transfer across environments. MetaEnv draws on adaptation experience at two complementary levels: it distills general principles reflecting differences between agents and humans in their capabilities and constraints, and retrieves environment-specific experiences based on similarity to the target environment, combining experience with local exploration to construct environment-specific adapters. Theoretically, we analyze the gain from experience transfer and the expressiveness of MetaEnv adapters. We evaluate MetaEnv across a diverse set of benchmarks spanning various real-world scenarios. Compared with a range of baselines, MetaEnv consistently achieves state-of-the-art performance.",
+      "description_zh": "虽然许多人工智能代理研究都询问代理如何适应现实世界，但这个世界并不一定非常适合人工智能代理。我们提出了另一种观点，即世界本身可以适应以更好地支持人工智能代理。我们引入了代理世界优化（Agentic World Optimization），这是一种新的优化范式，可以使以人为本的环境的互连生态系统适应人工智能代理的独特功能和约束。作为在现有的以人为本的环境中实现这一范式的第一步，我们引入了 MetaEnv，这是一个体验引导的框架，它使用共享的以人为中心的约定来激励跨环境的体验传递。 MetaEnv 在两个互补的层面上借鉴适应经验：它提炼出反映智能体和人类之间能力和约束差异的一般原则，并根据与目标环境的相似性检索特定于环境的经验，将经验与局部探索相结合来构建特定于环境的适配器。理论上，我们分析了经验迁移的增益和 MetaEnv 适配器的表达能力。我们通过涵盖各种现实场景的各种基准来评估 MetaEnv。与一系列基线相比，MetaEnv 始终实现最先进的性能。",
+      "authors": "Zihao Li, Sirui Chen, Xuying Ning, Tianxin Wei, Xiyuan Yang, Jingrui He",
+      "url": "https://huggingface.co/papers/2612.39189",
+      "score": 24,
       "meta": {
         "source": "huggingface",
-        "upvotes": "4",
-        "paperId": "2612.46094"
+        "upvotes": "24",
+        "paperId": "2612.39189"
       }
     },
     {
-      "id": "2612.46057",
-      "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
-      "title_zh": "从像素到声音——迈向原生全模态理解",
-      "description": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native architecture remains underexplored. We introduce NEO-Omni, a native omni-modal model that enables cross-modal interactions to emerge directly from audio, visual, and textual tokens within a unified encoder-free backbone. We further interleave audio and video tokens in temporal order and extend Native RoPE to align them on a shared timeline. With an estimated 81B additional training tokens, NEO-Omni develops auditory perception from scratch through a progressive training recipe, advancing from speech-text alignment to general audio understanding and audio-visual reasoning. We evaluate NEO-Omni at two scales, 2B and 9B, across diverse multimodal tasks. NEO-Omni-9B outperforms the encoder-free Gemma 4 12B Unified on all 10 audio and audio-video understanding benchmarks by an average of 9.58 points. Even the compact NEO-Omni-2B surpasses it on 8 of 10 benchmarks, including all 6 audio-video benchmarks. NEO-Omni-9B also remains competitive with similarly sized encoder-based dense models, highlighting the potential of native omni-modal modeling.",
-      "description_zh": "全模态理解需要对特定模态信息和跨模态关系进行联合建模。虽然现有模型通常依赖于单独的模态编码器，但如何在本机架构中捕获细粒度的时间和语义关系仍有待探索。我们引入了 NEO-Omni，这是一种原生全模态模型，可以在统一的无编码器主干中直接从音频、视觉和文本标记中产生跨模态交互。我们进一步按时间顺序交错音频和视频标记，并扩展 Native RoPE 以在共享时间轴上对齐它们。 NEO-Omni 预计需要 81B 个额外训练令牌，通过渐进式训练方案从头开始开发听觉感知，从语音文本对齐推进到一般音频理解和视听推理。我们在不同的多模式任务中以 2B 和 9B 两个尺度评估 NEO-Omni。 NEO-Omni-9B 在所有 10 个音频和音视频理解基准上平均优于无编码器 Gemma 4 12B Unified 9.58 分。即使是紧凑型 NEO-Omni-2B 在 10 个基准测试中的 8 个上也超越了它，包括所有 6 个音频视频基准测试。 NEO-Omni-9B 还与类似大小的基于编码器的密集模型保持竞争，凸显了原生全模态建模的潜力。",
-      "authors": "Ningning Wang, Zhiyuan Han, Wenwen Tong, Hewei Guo, Haiwen Diao, Jiahao Wang, Lewei Lu, Ziwei Liu, Beier Zhu, Xun Yang",
-      "url": "https://huggingface.co/papers/2612.46057",
-      "score": 9,
+      "id": "2612.48539",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "title_zh": "ReconViaGen-Agent：增强开放权重 VLM 以实现可编辑场景重建",
+      "description": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate. We argue that such objects should be generated by a dedicated 3D model, so that the VLM can focus on the room structure, objects with moving parts, materials and lighting. Based on this insight, we introduce ReconViaGen-Agent, a framework that improves the scene reconstruction capability of open-weight VLMs without changing their weights. To learn accurate object placement in real scenes, we construct ReconSceneNet, which pairs real RGB-D observations with complete meshes and geometrically verified poses for 61,062 object instances from over 1,000 indoor scenes. We use it to fine-tune the pose branch of ReconViaGen-Occ, an object model that generates posed meshes from RGB-D views and achieves state-of-the-art surface accuracy on SCANnotate++ and ADT Static. Geometric alignment then refines the mesh poses against the input views, and a coding agent builds the rest of the scene around the aligned meshes with per-object error feedback. On ScanNet++ rooms, ReconViaGen-Agent improves the rendering quality and depth accuracy of both DeepSeek-V4.1-Flash and Mistral 5 Flash.",
+      "description_zh": "编码代理可以将室内场景重建为可执行程序，其中每个对象、材质和灯光都保持可编辑。然而，开放权重视觉语言模型（VLM）在几何精度方面仍然落后于封闭模型。从头开始对每个对象进行编码会使任务变得更加困难，因为刚性的自由形式对象很难用代码表达，并且需要进行多次渲染和比较编辑才能近似。我们认为此类对象应该由专用的 3D 模型生成，以便 VLM 可以专注于房间结构、具有移动部件的对象、材料和照明。基于这一见解，我们引入了 ReconViaGen-Agent，这是一个框架，可以在不改变权重的情况下提高开放权重 VLM 的场景重建能力。为了学习真实场景中准确的对象放置，我们构建了 ReconSceneNet，它将真实的 RGB-D 观察结果与来自 1,000 多个室内场景的 61,062 个对象实例的完整网格和几何验证的姿势配对。我们用它来微调 ReconViaGen-Occ 的姿势分支，ReconViaGen-Occ 是一个对象模型，可从 RGB-D 视图生成姿势网格，并在 SCANnotate++ 和 ADT Static 上实现最先进的表面精度。然后，几何对齐根据输入视图细化网格姿势，编码代理通过每个对象的错误反馈围绕对齐的网格构建场景的其余部分。在 ScanNet++ 房间上，ReconViaGen-Agent 提高了 DeepSeek-V4.1-Flash 和 Mistral 5 Flash 的渲染质量和深度精度。",
+      "authors": "Yingbo Xiao, Zhenyu Li, Bin Hu, Liujia Ma, Zhengwentai Sun, Mutian Xu, Yuantao Chen, Jiahao Chang, Xiaoguang Han",
+      "url": "https://huggingface.co/papers/2612.48539",
+      "score": 1,
       "meta": {
         "source": "huggingface",
-        "upvotes": "9",
-        "paperId": "2612.46057"
+        "upvotes": "1",
+        "paperId": "2612.48539"
+      }
+    },
+    {
+      "id": "2612.51060",
+      "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+      "title_zh": "ARM-FAT：针对对抗攻击的自适应顶点混合联合对抗训练",
+      "description": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates a clean data representation loss and a robustness representation loss with an AVmixup loss term that is dynamically scaled by an adaptive coefficient based on cosine similarity. To validate its efficacy, ARM-FAT is extensively evaluated against state-of-the-art adversarial training methods across multiple datasets (MNIST, Fashion-MNIST, CIFAR-10, CIFAR-100), various deep learning architectures, diverse aggregation algorithms (FedAvg, FedProx), and varying client densities under both IID and non-IID settings. The experimental results demonstrate that ARM-FAT systematically outperforms or remains highly competitive with existing defense baselines against a wide spectrum of adversarial attacks. Ultimately, ARM-FAT presents a highly scalable and robust defense framework, ensuring the reliability of FL systems in real-world scenarios. The official implementation of ARM-FAT is available at https://github.com/Skyress1/ARM-FAT.",
+      "description_zh": "对数据隐私的日益关注推动联邦学习（FL）成为领先的分布式机器学习范例，消除了对集中式数据池的需求。然而，FL 系统的分布式和异构性质引入了严重的安全漏洞，特别是使其极易受到对抗性攻击。为了应对这些威胁，本研究提出了一种名为自适应顶点混合联合对抗训练（ARM-FAT）的新型防御机制。基于 AVmixup 算法，所提出的 ARM-FAT 方法将干净数据表示损失和鲁棒性表示损失与 AVmixup 损失项相结合，AVmixup 损失项由基于余弦相似性的自适应系数动态缩放。为了验证其功效，针对多个数据集（MNIST、Fashion-MNIST、CIFAR-10、CIFAR-100）、各种深度学习架构、各种聚合算法（FedAvg、FedProx）以及 IID 和非 IID 设置下的不同客户端密度，对 ARM-FAT 进行了广泛的评估。实验结果表明，针对各种对抗性攻击，ARM-FAT 系统地优于现有防御基线，或保持高度竞争力。最终，ARM-FAT 提供了一个高度可扩展且强大的防御框架，确保 FL 系统在现实场景中的可靠性。 ARM-FAT 的官方实现位于 https://github.com/Skyress1/ARM-FAT。",
+      "authors": "Eyüpcan Çelik, Mehmet Kemal Güllü",
+      "url": "https://huggingface.co/papers/2612.51060",
+      "score": 2,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "2",
+        "paperId": "2612.51060"
+      }
+    },
+    {
+      "id": "2612.49350",
+      "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+      "title_zh": "PAVE：配对不对称视图，用于高效、统一的医学图像表示学习",
+      "description": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both. In the masked view, the student encodes only visible patches, and a lightweight predictor estimates prototype distributions for masked patches. In the full-context view, the student matches patch predictions to teacher targets interpolated at corresponding grid locations. Under frozen probing, PAVE significantly outperforms the DINOv3 recipe on all four single-modality benchmarks spanning MRI, CT, ultrasound, and chest X-ray, cutting peak GPU memory by 60% and step time by 22% at 768 times 768. For joint multi-modal adaptation, PAVE-MoE mitigates cross-modal interference by progressively shifting expert routing from modality identity to token content. Cross-modal anatomical correspondence emerges from within-modality SSL losses alone. Deep-layer CT routing profiles most closely match their MRI counterparts for 8 of 11 AMOS22 abdominal structures. Trained jointly on 65 datasets, one PAVE-MoE encoder surpasses four modality-specific PAVE encoders with 47.5% fewer parameters in total, and significantly outperforms the DINOv3 recipe on seven of eight benchmarks, including all six segmentation tasks. Our code is available at https://github.com/Yiming-M/PAVE",
+      "description_zh": "DINOv3 的多作物配方使其持续的自我监督学习 (SSL) 在高分辨率医学图像上成本高昂。我们引入了 PAVE（用于高效持续 SSL 的配对非对称视图），它消除了局部裁剪，并将蒙版全局视图与重叠的全上下文视图配对，为两者重复使用教师补丁目标的一个网格。在屏蔽视图中，学生仅对可见补丁进行编码，轻量级预测器估计屏蔽补丁的原型分布。在全上下文视图中，学生将补丁预测与在相应网格位置插值的教师目标进行匹配。在冻结探测下，PAVE 在 MRI、CT、超声波和胸部 X 射线的所有四个单模态基准测试中显着优于 DINOv3 方案，将峰值 GPU 内存削减 60%，将步骤时间缩短 22%（768 乘以 768）。对于联合多模态适应，PAVE-MoE 通过逐步将专家路由从模态身份转移到令牌内容来减轻跨模态干扰。跨模态解剖学对应仅源自模态内 SSL 损失。 11 个 AMOS22 腹部结构中的 8 个的深层 CT 走线剖面与 MRI 对应剖面最接近。在 65 个数据集上联合训练后，一种 PAVE-MoE 编码器超过了四种特定模态的 PAVE 编码器，参数总数减少了 47.5%，并且在八个基准测试中的七个（包括所有六个分割任务）上显着优于 DINOv3 配方。我们的代码可以在 https://github.com/Yiming-M/PAVE 获取",
+      "authors": "Yiming Ma, Vicky Goh, Sebastien Ourselin, Michela Antonelli",
+      "url": "https://huggingface.co/papers/2612.49350",
+      "score": 1,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "1",
+        "paperId": "2612.49350"
+      }
+    },
+    {
+      "id": "2612.49429",
+      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "title_zh": "塞尔维亚议会 2013-2022 年：2,150.7 小时的演讲以及每个单词和每个字母的时间",
+      "description": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the official stenographic record, or the text of ParlaMint for days whose record is not on the site of the Assembly. Text and sound are paired by the date of the sitting and aligned with the CAWN Etalon Aligner (ECA), which uses no trained model and no GPU; every word and every letter has a start and an end. A whole day is laid on its sound first, and a day goes on only if at least 95% of its words outside voting find a place. We describe what was left out and why: 283.2 hours, of which the largest part is the speech of the chair, whose formulaic sentences in the record often differ from what was said. We report the checks that were run on the published set, the corrections of speaker data, and the limits of the set.",
+      "description_zh": "我们呈现了一套时长 2,150.7 小时的塞尔维亚议会演讲，共 457,865 段，取自 2013 年 8 月 30 日至 2022 年 12 月 26 日期间塞尔维亚共和国国民议会 419 个开会日的内容。该集合仅包含塞尔维亚语 ParlaSpeech 语料库中没有的日期并保留其列，因此两者可以一起使用。该文本是官方速记记录，或者是议会网站上没有记录的日期的 ParlaMint 文本。文本和声音根据就座日期进行配对，并通过 CAWN Etalon Aligner (ECA) 进行对齐，该工具不使用经过训练的模型，也不使用 GPU；每个单词和每个字母都有开始和结束。一整天的时间首先放在它的声音上，只有当至少 95% 的投票之外的文字找到一个地方时，这一天才会继续。我们描述一下遗漏的内容以及原因：283.2小时，其中最大的部分是主席的讲话，其记录中的公式化句子常常与所说的不同。我们报告对已发布的集合运行的检查、说话者数据的更正以及集合的限制。",
+      "authors": "Dejan Čugalj",
+      "url": "https://huggingface.co/papers/2612.49429",
+      "score": 2,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "2",
+        "paperId": "2612.49429"
+      }
+    },
+    {
+      "id": "2612.51119",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "title_zh": "需要两个：通过主动和被动接管从重演的机器人故障中学习",
+      "description": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and earlier corrections, and repeat with the updated policy. Across 50 RoboTwin 2.0 tasks, two rounds raise π_{0.5} success from 70.68% to 83.28% on Clean and from 43.74% to 57.14% on Random. On five physical tasks, average success rises from 14% to 67% in Round 1 and 84% in Round 2.",
+      "description_zh": "一次失败的试验揭示了愿景-语言-行动（VLA）政策的困境，但没有提供更好行动的例子。我们引入 RoboITT，这是一种训练后方法，可以在两个点重放失败的试验。主动接管可以在出现第一个可见错误之前进行预防。反应性接管教导在错误发生时进行恢复。我们重置并重播到所选状态。在模拟中，冻结的策略或程序提供新的行动。在硬件上，由策略或人员接管。我们掩盖重播的动作和局部缺陷，在演示和早期修正的同时对剩余部分进行训练，并重复更新的策略。在 50 个 RoboTwin 2.0 任务中，两轮将 Clean 的 π_{0.5} 成功率从 70.68% 提高到 83.28%，将 Random 的成功率从 43.74% 提高到 57.14%。在五项体力任务中，第一轮的平均成功率从 14% 上升至 67%，第二轮的平均成功率从 84% 上升。",
+      "authors": "Zengyi Wo, Yukang Cao, Shiyu Zhang, Zeyu Lou, Chengjing Yuan, Wende Tan, ZY Cui, Jingkang Yang, Shiqi Yang, Liang Wang, Chenyang Si",
+      "url": "https://huggingface.co/papers/2612.51119",
+      "score": 20,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "20",
+        "paperId": "2612.51119"
+      }
+    },
+    {
+      "id": "2612.47860",
+      "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+      "title_zh": "HiBlock：学习扩散大语言模型中跨域泛化的分层块大小策略",
+      "description": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different domains naturally favour different block size strategies and no single size performs best across all domains. Recent adaptive block-size methods attempt to address this by adding heuristic rules that extend block boundaries to certain predefined tokens or newline characters. However, these methods rely on external rules and prompt-specific cues, thereby not enabling dLLMs to explicitly learn adaptive block-size selection ability for cross-domain generalisation. To address this, we propose HiBlock, a Hierarchical Block-size policy learning framework via Group Relative Policy Optimization (GRPO). HiBlock comprises a high-level policy that selects a block-size action and a low-level policy that generates the response under the selected block size, transforming block size from a predefined hyperparameter into a learnable action. During post-training, HiBlock explores diverse block-size actions across GRPO rollouts, while during inference, the learnt policy selects a block size for each input task before response generation. Experiments on 13 benchmarks show its effectiveness in dLLM cross-domain generalisation.",
+      "description_zh": "扩散大语言模型（dLLM）的最新进展可以在单域设置中实现基于块的高效生成，其中块具有固定大小，并且每个块内的标记被联合去噪。然而，直接将固定大小的块解码扩展到多域场景具有挑战性，因为不同的域自然倾向于不同的块大小策略，并且没有单一大小在所有域中都表现最佳。最近的自适应块大小方法试图通过添加启发式规则来解决这个问题，这些规则将块边界扩展到某些预定义的标记或换行符。然而，这些方法依赖于外部规则和特定于提示的线索，因此无法使 dLLM 显式学习跨域泛化的自适应块大小选择能力。为了解决这个问题，我们提出了 HiBlock，这是一种通过组相对策略优化（GRPO）的分层块大小策略学习框架。 HiBlock 包含一个选择块大小操作的高级策略和一个在所选块大小下生成响应的低级策略，将块大小从预定义的超参数转换为可学习的操作。在训练后，HiBlock 探索 GRPO 部署中的各种块大小操作，而在推理过程中，学习的策略在响应生成之前为每个输入任务选择块大小。 13 个基准测试的实验表明了其在 dLLM 跨领域泛化方面的有效性。",
+      "authors": "Yan Jiang, Yanran Tang, Ruihong Qiu, Zi Huang",
+      "url": "https://huggingface.co/papers/2612.47860",
+      "score": 3,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "3",
+        "paperId": "2612.47860"
+      }
+    },
+    {
+      "id": "2612.50249",
+      "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+      "title_zh": "经典算子的回归：LLM时代的医学图像分割",
+      "description": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions, and adjusts boundaries with classical operators. (2) LLM-Guided Refinement: We design an iterative process that locates which of these three stages fails, and guides the LLM to revise its operators and formulas, while the coefficients are fitted by numerical optimization. (3) Complexity-Regularized Selection: We introduce an objective that balances accuracy against algorithm complexity, measured by the magnitude of its coefficients, and suppresses the formula terms whose accuracy gain cannot outweigh the complexity they add. At inference, the resulting algorithms require neither neural networks nor LLM calls. Remarkably, ReClassic matches or exceeds seven deep networks in Dice on ultrasound, microscopy, and laparoscopic images, while running at 15 to 32 ms per image on a single CPU thread. With one to five annotated images, it surpasses all seven networks on every dataset, and achieves the highest average Dice among all methods. These results suggest that, in the LLM era, classical operators can return as an accurate, transparent, and lightweight solution for medical image segmentation.",
+      "description_zh": "深度神经网络在医学图像分割中占据主导地位已有十年，但其分割知识隐含在数百万个参数中，使得每个决策都难以追踪和纠正。经典运算符将这些知识明确地表达为公式，但由于每个公式都必须手动设计而被搁置。我们认为，它们不仅受到表达能力的限制，还受到人类探索缓慢的限制，这是大型语言模型（LLM）现在可以缓解的瓶颈。为此，我们提出了 ReClassic，一个 LLM 引导的分割框架，可以从经典算子中发现算法。我们的贡献是三重的。 （1）分割作为算法搜索：我们将分割制定为算法搜索，其中每个算法提取证据，形成区域，并使用经典算子调整边界。 (2)LLM-Guided Refinement：我们设计了一个迭代过程，定位这三个阶段中哪一个阶段失败了，并指导LLM修改其算子和公式，同时通过数值优化来拟合系数。 (3) 复杂性正则化选择：我们引入了一个目标，该目标可以平衡精度与算法复杂性（通过其系数的大小来衡量），并抑制精度增益不能超过其增加的复杂性的公式项。推理时，生成的算法既不需要神经网络，也不需要 LLM 调用。值得注意的是，ReClassic 在超声波、显微镜和腹腔镜图像上与 Dice 中的七个深度网络相匹配或超过，同时在单个 CPU 线程上每张图像的运行时间为 15 到 32 毫秒。通过一到五个带注释的图像，它在每个数据集上都超过了所有七个网络，并在所有方法中实现了最高的平均 Dice。这些结果表明，在 LLM 时代，经典算子可以作为准确、透明且轻量级的医学图像分割解决方案回归。",
+      "authors": "Qing Xu, Zhen Chen",
+      "url": "https://huggingface.co/papers/2612.50249",
+      "score": 2,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "2",
+        "paperId": "2612.50249"
+      }
+    },
+    {
+      "id": "2612.47348",
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "title_zh": "CausalMix：使用语言模型对混合因果发现进行基准测试",
+      "description": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used. We formalize hybrid causal discovery as graph recovery from semantic information, numerical evidence, or both. To measure the contribution of each source, we introduce CausalMix, a simulation and evaluation suite that lets us vary one source while holding the other fixed.\n  We benchmark seven LLMs on 31 causal graphs. Adding samples to metadata raises GPT-6-Astra's mean directed-edge F_1 from 53.32% to 62.63%, above the 59.48% achieved by GIES, the strongest data-only method evaluated on every graph. On the 21 graphs where both methods use the same full sample budget, GPT-6-Astra trails GIES with metadata alone (59.18% versus 69.61%) but outperforms it with samples (74.65%). GPT-6-Astra leads on small graphs and rivals classical methods on mid-sized graphs. Its accuracy drops sharply on large graphs, where only one of 11 full-budget prompts fits its context window.\n  To understand how GPT-6-Astra uses numerical evidence, we examine its predictions when labels are hidden or misleading. With anonymous labels, interventional samples help GPT-6-Astra distinguish cause from effect. When we change causal relationships but keep variable names fixed, GPT-6-Astra rejects most obsolete edges yet recovers only 52.13% of new edges. These findings motivate four open problems in building models that can reason over large datasets and recognize when numerical evidence warrants revising prior knowledge.",
+      "description_zh": "经典的因果发现方法从数值数据推断结构。大型语言模型（LLM）还可以利用有关变量和因果机制的先验知识。组合这些来源是否可以改善图形恢复？当变量名称和样本显示相同的图表时，仅靠正确的预测无法揭示模型使用的来源。我们将混合因果发现形式化为从语义信息、数字证据或两者中进行图恢复。为了衡量每个来源的贡献，我们引入了 CausalMix，这是一种模拟和评估套件，可让我们在保持另一个来源固定的同时改变一个来源。\n  我们在 31 个因果图上对 7 个LLM进行了基准测试。将样本添加到元数据中可以将 GPT-6-Astra 的平均有向边 F_1 从 53.32% 提高到 62.63%，高于 GIES 所达到的 59.48%，GIES 是在每个图上评估的最强的纯数据方法。在两种方法都使用相同的完整样本预算的 21 个图表中，GPT-6-Astra 在仅使用元数据时落后于 GIES（59.18% 对 69.61%），但在使用样本时表现优于 GIES（74.65%）。 GPT-6-Astra 在小型图上领先，在中型图上可与经典方法相媲美。它的准确性在大型图表上急剧下降，其中 11 个完整预算提示中只有一个适合其上下文窗口。\n  为了了解 GPT-6-Astra 如何使用数字证据，我们在标签被隐藏或误导时检查其预测。通过匿名标签，介入样本可以帮助 GPT-6-Astra 区分因果关系。当我们改变因果关系但保持变量名称固定时，GPT-6-Astra 会拒绝大多数过时的边，但仅恢复 52.13% 的新边。这些发现引发了构建模型时的四个开放问题，这些模型可以对大型数据集进行推理，并识别何时需要数字证据来修改先验知识。",
+      "authors": "Yuen Chen, Hari Sundaram, Han Zhao",
+      "url": "https://huggingface.co/papers/2612.47348",
+      "score": 3,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "3",
+        "paperId": "2612.47348"
+      }
+    },
+    {
+      "id": "2609.37656",
+      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "title_zh": "追踪证据：通过视觉语言推理实现忠实的代币归属",
+      "description": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLM's response by assigning scores that rank image and prompt tokens by how much the model relies on them, such that removing higher-ranked tokens causes the likelihood of the generated response to drop more rapidly. However, existing token-attribution methods have been developed mainly for text-based language models, and our empirical study reveals two challenges when complex multimodal sources are involved. First, the joint image-text attribution can underrepresent visual evidence relative to text, obscuring the image regions supporting the response. Second, visual evidence may influence the generated response through multiple intermediate reasoning paths, while existing methods trace only a limited subset of these paths, causing important visual contributions to be underestimated. Motivated by these insights, we introduce VTrace, a multimodal token-attribution framework that traces input contributions through intermediate reasoning and calibrates attribution scores across modalities. VTrace constructs pairwise attributions that highlight token-specific contributions and aggregates all forward attribution paths in closed form to account for both direct and indirect contributions. Cross-modal calibration then rescales image and text attribution scores using modality contributions estimated from response-likelihood changes, enabling a unified ranking of input tokens. Evaluations against seven baselines across six visual reasoning benchmarks demonstrate the superior attribution faithfulness. Project page: https://vtrace-attribution.github.io/.",
+      "description_zh": "大型视觉语言模型（LVLM）表现出强大的推理能力，但支持生成的响应的视觉和文本证据仍然难以识别。忠实的令牌归因通过分配分数来解释 LVLM 的响应，这些分数根据模型对图像和提示令牌的依赖程度对图像和提示令牌进行排名，这样删除排名较高的令牌会导致生成的响应的可能性更快地下降。然而，现有的标记归因方法主要是针对基于文本的语言模型而开发的，我们的实证研究揭示了涉及复杂的多模态源时的两个挑战。首先，联合图像-文本归因可能无法充分代表相对于文本的视��证据，从而模糊支持响应的图像区域。其次，视觉证据可能会通过多个中间推理路径影响生成的响应，而现有方法仅跟踪这些路径的有限子集，导致重要的视觉贡献被低估。受这些见解的启发，我们引入了 VTrace，这是一种多模式令牌归因框架，可通过中间推理跟踪输入贡献并校准跨模式的归因分数。 VTrace 构建成对归因，突出显示特定于代币的贡献，并以封闭形式聚合所有前向归因路径，以说明直接和间接贡献。然后，跨模态校准使用从响应可能性变化估计的模态贡献来重新调整图像和文本归因分数，从而实现输入标记的统一排名。针对六个视觉推理基准的七个基线的评估表明了卓越的归因忠实度。项目页面：https://vtrace-attribution.github.io/。",
+      "authors": "Bowen Yuan, Danny Wang, Ruihong Qiu, Zijian Wang, Zi Huang",
+      "url": "https://huggingface.co/papers/2609.37656",
+      "score": 2,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "2",
+        "paperId": "2609.37656"
+      }
+    },
+    {
+      "id": "2612.51192",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "title_zh": "DreamOne：仅视频梦想可以实现自我改进的统一世界行动模型",
+      "description": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts. These selected videos are then incorporated into test-time finetuning, without requiring additional action demonstrations or physical interactions. Extensive experiments in simulation and real-world Franka manipulation demonstrate that DreamOne substantially improves generalization to unseen tasks while preserving existing capabilities, with further gains from iterative self-improvement. We further show that video-only training exhibits favorable scaling behavior and enables efficient adaptation without action labels, suggesting a promising direction for training general multimodal models beyond WAMs.",
+      "description_zh": "我们的目标是释放世界动作模型（WAM）的全部潜力，将其丰富的物理交互和语言基础视频知识转移到机器人动作中，特别是泛化到看不见的任务。我们的方法基于两个见解：(1) 采用 WAM 来想象成功的视频未来也可以改善其动作预测，(2) 想象的视频的正确性比动作的正确性更容易评估，因为它可以通过多模态理解直接评估，而无需物理执行。基于这些见解，我们提出了 DreamOne，这是一个测试时的自我改进框架，它利用统一 WAM 的视频生成和理解功能来实现自我奖励的视频梦想。具体来说，DreamOne 为未见过的任务生成想象的未来轨迹，并使用视频理解来评估和选择成功的部署。然后将这些选定的视频纳入测试时微调，无需额外的动作演示或物理交互。大量的模拟实验和现实世界的 Franka 操作表明，DreamOne 极大地提高了对未见过的任务的泛化能力，同时保留了现有的能力，并通过迭代的自我改进获得了进一步的收益。我们进一步表明，纯视频训练表现出良好的缩放行为，并且无需动作标签即可实现高效适应，这为训练 WAM 之外的通用多模态模型提供了一个有前途的方向。",
+      "authors": "Junyu Zhang, Mingtong Zhang, Runpei Dong, Xialin He, Edison Zhu, Yuchen Zhou, Saurabh Gupta, C. Karen Liu, Dhruv Shah, Huan Zhang, Jiayuan Mao",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "score": 33,
+      "meta": {
+        "source": "huggingface",
+        "upvotes": "33",
+        "paperId": "2612.51192"
       }
     }
   ]
